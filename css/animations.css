@@ -1,0 +1,226 @@
+
+/* =========================================
+   EVERUS — CINEMATIC ANIMATIONS
+   Romantic atmosphere and floating petals
+========================================= */
+
+/* AMBIENT BACKGROUND */
+
+.opening-background {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.ambient-glow {
+    position: absolute;
+    width: 40rem;
+    height: 40rem;
+    border-radius: 50%;
+    filter: blur(100px);
+    opacity: 0.16;
+    animation: glowBreathing 12s ease-in-out infinite alternate;
+}
+
+.glow-one {
+    background: #A94F70;
+    top: -22rem;
+    left: -15rem;
+}
+
+.glow-two {
+    background: #B66A83;
+    right: -22rem;
+    bottom: -20rem;
+    animation-delay: -4s;
+}
+
+.glow-three {
+    width: 25rem;
+    height: 25rem;
+    background: #75435F;
+    top: 40%;
+    left: 35%;
+    opacity: 0.10;
+    animation-delay: -7s;
+}
+
+@keyframes glowBreathing {
+    from {
+        transform: scale(0.9);
+        opacity: 0.10;
+    }
+
+    to {
+        transform: scale(1.15);
+        opacity: 0.22;
+    }
+}
+
+/* OPENING ELEMENT REVEALS */
+
+.reveal-item {
+    opacity: 0;
+    transform: translateY(22px);
+    animation: revealUp 1.1s ease forwards;
+}
+
+.reveal-item:nth-child(1) {
+    animation-delay: 0.3s;
+}
+
+.reveal-item:nth-child(2) {
+    animation-delay: 0.6s;
+}
+
+.reveal-item:nth-child(3) {
+    animation-delay: 0.9s;
+}
+
+@keyframes revealUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* PETAL ATMOSPHERE */
+
+.petal-container {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.petal {
+    position: absolute;
+    top: -12%;
+    left: var(--left);
+    width: var(--size);
+    height: calc(var(--size) * 1.45);
+    opacity: 0;
+    background: linear-gradient(
+        135deg,
+        #F8D5DC 0%,
+        #D88BA1 55%,
+        #A95470 100%
+    );
+    border-radius: 100% 0 100% 0;
+    transform: rotate(var(--rotation));
+    filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.12));
+
+    animation:
+        petalFall var(--duration) linear var(--delay) infinite;
+}
+
+@keyframes petalFall {
+    0% {
+        opacity: 0;
+        transform: translate3d(0, -5vh, 0) rotate(0deg);
+    }
+
+    10% {
+        opacity: var(--opacity);
+    }
+
+    50% {
+        transform: translate3d(var(--drift), 50vh, 0)
+            rotate(180deg);
+    }
+
+    90% {
+        opacity: var(--opacity);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate3d(calc(var(--drift) * -0.5), 110vh, 0)
+            rotate(360deg);
+    }
+}
+
+/* DECORATIVE SPARKLES */
+
+.decoration-star {
+    display: inline-block;
+    animation: sparkle 4s ease-in-out infinite;
+}
+
+@keyframes sparkle {
+    0%, 100% {
+        opacity: 0.35;
+        transform: scale(0.8) rotate(0deg);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.2) rotate(25deg);
+    }
+}
+
+/* HEART PULSE */
+
+.name-heart,
+.button-heart,
+.footer-heart {
+    animation: heartBeat 2.5s ease-in-out infinite;
+}
+
+@keyframes heartBeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    15% {
+        transform: scale(1.16);
+    }
+
+    30% {
+        transform: scale(1);
+    }
+
+    45% {
+        transform: scale(1.12);
+    }
+}
+
+/* BUTTON ANIMATION */
+
+.enter-world-button {
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        background 0.35s ease;
+}
+
+.enter-world-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 35px rgba(217, 154, 170, 0.24);
+}
+
+.enter-world-button:active {
+    transform: scale(0.98);
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .ambient-glow,
+    .petal,
+    .decoration-star,
+    .name-heart,
+    .button-heart,
+    .footer-heart {
+        animation: none !important;
+    }
+
+    .reveal-item {
+        opacity: 1;
+        transform: none;
+        animation: none;
+    }
+}

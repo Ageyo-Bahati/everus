@@ -1,0 +1,343 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>This or That | EverUs</title>
+  <meta name="description" content="A playful This or That game for Simon and Leslie.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/memories.css">
+  <link rel="stylesheet" href="../css/this-or-that.css">
+
+<script>document.documentElement.style.visibility = 'hidden';</script>
+</head>
+
+<body>
+
+<div class="app-layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+
+    <div class="sidebar-brand">
+      <a href="../dashboard.html" class="brand-name">
+        Ever<span>Us</span><span class="brand-heart">♥</span>
+      </a>
+      <p>Our little world</p>
+    </div>
+
+    <div class="sidebar-couple">
+      <div class="couple-avatar">S <span>♥</span> L</div>
+      <div>
+        <strong>Simon & Leslie</strong>
+        <small>Two hearts, one story</small>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav">
+
+      <p class="nav-heading">OUR SPACE</p>
+
+      <a href="../dashboard.html" class="nav-link">
+        <span>⌂</span> Dashboard
+      </a>
+
+      <a href="../pages/our-story.html" class="nav-link">
+        <span>♡</span> Our Story
+      </a>
+
+      <a href="../pages/memories.html" class="nav-link">
+        <span>▧</span> Memories
+      </a>
+
+      <a href="../pages/calendar.html" class="nav-link">
+        <span>▦</span> Our Calendar
+      </a>
+
+      <a href="../pages/journal.html" class="nav-link">
+        <span>✎</span> Our Journal
+      </a>
+
+      <a href="../pages/dreams.html" class="nav-link">
+        <span>☆</span> Our Dreams
+      </a>
+
+      <p class="nav-heading">OUR LITTLE WORLD</p>
+
+      <a href="../pages/activities.html" class="nav-link">
+        <span>♡</span> Daily Activities
+      </a>
+
+      <a href="../pages/music.html" class="nav-link">
+        <span>♫</span> Music Room
+      </a>
+
+      <a href="../pages/games.html" class="nav-link active">
+        <span>♧</span> Our Games
+      </a>
+
+      <a href="../pages/reading.html" class="nav-link">
+        <span>▤</span> Reading Corner
+      </a>
+
+      <a href="../pages/agreements.html" class="nav-link">
+        <span>∞</span> Little Promises
+      </a>
+
+      <a href="../pages/love-letters.html" class="nav-link">
+        <span>✉</span> Love Letters
+      </a>
+
+      <a href="../pages/reasons.html" class="nav-link">
+        <span>♥</span> Reasons I Love You
+      </a>
+
+    </nav>
+
+    <div class="sidebar-bottom">
+      <a href="../pages/settings.html" class="nav-link">
+        <span>⚙</span> Settings
+      </a>
+      <p>Made with love, for us. ♥</p>
+    </div>
+
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content memories-main">
+
+    <header class="topbar">
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation">☰</button>
+
+      <div class="topbar-label">
+        <span>THIS OR THAT</span>
+        <small>A little game of choices</small>
+      </div>
+
+      <div class="topbar-heart">S <span>♥</span> L</div>
+
+    </header>
+
+    <!-- GAME PAGE -->
+    <section class="this-or-that-page">
+
+      <div class="tot-container">
+
+        <div class="tot-intro">
+          <span class="tot-eyebrow">A GAME FOR TWO</span>
+          <h1>This <span>or</span> That?</h1>
+          <p>
+            Two choices. One answer. Let's discover how well we know
+            each other's little preferences.
+          </p>
+        </div>
+
+        <!-- SETUP -->
+        <section class="tot-setup" id="setupScreen">
+
+          <div class="tot-section-heading">
+            <span class="tot-small-label">BEFORE WE BEGIN</span>
+            <h2>Let's set the mood.</h2>
+            <p>Choose how adventurous our little game should be.</p>
+          </div>
+
+          <div class="tot-difficulty-grid">
+
+            <label class="tot-difficulty-card">
+              <input type="radio" name="difficulty" value="sweet" checked>
+              <span class="tot-card-icon">🌷</span>
+              <strong>Sweet</strong>
+              <small>Soft choices, cute preferences and lovely little things.</small>
+            </label>
+
+            <label class="tot-difficulty-card">
+              <input type="radio" name="difficulty" value="playful">
+              <span class="tot-card-icon">✨</span>
+              <strong>Playful</strong>
+              <small>Funny dilemmas, unexpected choices and playful debates.</small>
+            </label>
+
+            <label class="tot-difficulty-card">
+              <input type="radio" name="difficulty" value="bold">
+              <span class="tot-card-icon">🔥</span>
+              <strong>Bold</strong>
+              <small>Flirty, daring and a little more personal.</small>
+            </label>
+
+          </div>
+
+          <div class="tot-rules-preview">
+            <div class="tot-rules-icon">♡</div>
+            <div>
+              <h3>Our little rules</h3>
+              <p>Be honest, don't judge, and enjoy discovering each other.</p>
+            </div>
+            <button type="button" id="openRules">Read rules</button>
+          </div>
+
+          <button type="button" class="tot-primary-btn" id="startGame">
+            Let's Play <span>→</span>
+          </button>
+
+        </section>
+
+        <!-- GAME -->
+        <section class="tot-game-screen hidden" id="gameScreen">
+
+          <div class="tot-game-top">
+            <div>
+              <span class="tot-small-label">CURRENT PLAYER</span>
+              <h2 id="currentPlayer">Simon</h2>
+            </div>
+
+            <div class="tot-round-counter">
+              <span>ROUND</span>
+              <strong id="roundNumber">01</strong>
+            </div>
+          </div>
+
+          <div class="tot-progress-track">
+            <div class="tot-progress-fill" id="progressFill"></div>
+          </div>
+
+          <div class="tot-turn-indicator">
+            <span class="tot-turn-dot"></span>
+            <span id="turnMessage">IT'S YOUR TURN</span>
+          </div>
+
+          <div class="tot-question-card">
+
+            <span class="tot-question-category" id="questionCategory">A LITTLE PREFERENCE</span>
+
+            <h2>Which would you choose?</h2>
+
+            <p class="tot-question-text" id="questionText">
+              Let's see what your heart picks.
+            </p>
+
+            <div class="tot-options">
+
+              <button type="button" class="tot-option" id="optionA">
+                <span class="tot-option-letter">A</span>
+                <span class="tot-option-text" id="optionAText">Option one</span>
+                <span class="tot-option-arrow">→</span>
+              </button>
+
+              <div class="tot-or-divider"><span>OR</span></div>
+
+              <button type="button" class="tot-option" id="optionB">
+                <span class="tot-option-letter">B</span>
+                <span class="tot-option-text" id="optionBText">Option two</span>
+                <span class="tot-option-arrow">→</span>
+              </button>
+
+            </div>
+
+            <p class="tot-choice-note" id="choiceNote">
+              Choose the one that feels most like you.
+            </p>
+
+          </div>
+
+          <div class="tot-feedback hidden" id="feedbackArea">
+            <span class="tot-feedback-icon">♥</span>
+            <h3 id="feedbackTitle">Lovely choice!</h3>
+            <p id="feedbackMessage"></p>
+            <button type="button" class="tot-primary-btn" id="nextTurn">
+              Next Question <span>→</span>
+            </button>
+          </div>
+
+          <div class="tot-game-footer">
+            <button type="button" class="tot-text-btn" id="endGame">
+              End game
+            </button>
+          </div>
+
+        </section>
+
+        <!-- COMPLETION -->
+        <section class="tot-complete-screen hidden" id="completeScreen">
+
+          <div class="tot-complete-icon">♡</div>
+          <span class="tot-small-label">A LITTLE MORE ABOUT US</span>
+          <h2>That was lovely!</h2>
+          <p>
+            Every choice tells a little story. Thank you for sharing
+            yours with each other.
+          </p>
+
+          <div class="tot-final-stats">
+            <div>
+              <strong id="totalQuestions">0</strong>
+              <span>Questions played</span>
+            </div>
+          </div>
+
+          <button type="button" class="tot-primary-btn" id="playAgain">
+            Play Again <span>↻</span>
+          </button>
+
+        </section>
+
+      </div>
+
+    </section>
+
+    <!-- RULES MODAL -->
+    <div class="tot-modal hidden" id="rulesModal">
+
+      <div class="tot-modal-backdrop" id="closeRulesBackdrop"></div>
+
+      <div class="tot-modal-content">
+
+        <button type="button" class="tot-modal-close"
+          id="closeRules" aria-label="Close rules">×</button>
+
+        <span class="tot-small-label">BEFORE WE PLAY</span>
+        <h2>Our little rules ♡</h2>
+
+        <p class="tot-rules-intro">
+          This is our space to laugh, learn and enjoy each other.
+        </p>
+
+        <ul>
+          <li>Take turns choosing your answer.</li>
+          <li>Choose what you genuinely prefer, not what you think the other person wants.</li>
+          <li>There are no wrong answers. Every choice is valid.</li>
+          <li>Be playful, be honest and respect each other's choices.</li>
+          <li>Feel free to explain why you picked your answer.</li>
+          <li>Most importantly, have fun together. ♥</li>
+        </ul>
+
+        <button type="button" class="tot-primary-btn" id="understoodRules">
+          Got it, let's play!
+        </button>
+
+      </div>
+    </div>
+
+  </main>
+
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/config.js"></script>
+<script src="../js/auth-guard.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/navigation.js"></script>
+<script src="../js/games/this-or-that.js"></script>
+
+</body>
+</html>

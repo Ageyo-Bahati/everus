@@ -1,0 +1,1281 @@
+
+/* =====================================================
+   EVERUS — CHECKERS
+   Complete page styling
+   Palette: Plum / Rose / Blush / Ivory
+   ===================================================== */
+
+.checkers-main {
+  --ck-plum: #593b48;
+  --ck-deep: #392934;
+  --ck-rose: #bd8298;
+  --ck-pink: #f4dce4;
+  --ck-blush: #fff2f5;
+  --ck-ivory: #fffaf7;
+  --ck-muted: #887b82;
+  --ck-border: #efdee4;
+
+  min-width: 0;
+  padding-bottom: 45px;
+  background:
+    radial-gradient(ellipse at 85% 5%, rgba(244, 191, 203, .16), transparent 32%),
+    #fffaf9;
+  color: #29252a;
+}
+
+.checkers-main .hidden {
+  display: none !important;
+}
+
+.checkers-content {
+  width: min(100%, 1120px);
+  margin: 0 auto;
+  padding: 30px clamp(16px, 3vw, 35px) 20px;
+}
+
+/* =====================================================
+   INTRODUCTION
+   ===================================================== */
+
+.checkers-welcome {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 30px;
+  padding: 38px 30px 43px;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 24px;
+  background:
+    radial-gradient(circle at 88% 15%, rgba(236, 177, 195, .24), transparent 28%),
+    radial-gradient(circle at 8% 100%, rgba(255,255,255,.08), transparent 35%),
+    linear-gradient(125deg, #392934 0%, #634455 55%, #79546a 100%);
+  color: white;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(67, 42, 57, .15);
+}
+
+.checkers-welcome::before,
+.checkers-welcome::after {
+  position: absolute;
+  border: 1px solid rgba(255,255,255,.09);
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+.checkers-welcome::before {
+  width: 230px;
+  height: 230px;
+  top: -125px;
+  right: -50px;
+}
+
+.checkers-welcome::after {
+  width: 160px;
+  height: 160px;
+  bottom: -115px;
+  left: -50px;
+}
+
+.checkers-back-link {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 27px;
+  color: #f3dce5;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color .2s ease;
+}
+
+.checkers-back-link:hover {
+  color: white;
+}
+
+.checkers-eyebrow {
+  position: relative;
+  z-index: 1;
+  display: block;
+  margin-bottom: 12px;
+  color: #f2bdce;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.checkers-welcome h1 {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 13px;
+  color: #fff9f8;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(37px, 6vw, 55px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -.8px;
+}
+
+.checkers-welcome > p {
+  position: relative;
+  z-index: 1;
+  max-width: 520px;
+  margin: 0 auto;
+  color: rgba(255,255,255,.82);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* =====================================================
+   SETUP PANEL
+   ===================================================== */
+
+.checkers-setup {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: clamp(23px, 4vw, 36px);
+  border: 1px solid var(--ck-border);
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0 12px 35px rgba(89,59,72,.065);
+}
+
+.checkers-panel-heading {
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.checkers-panel-heading > span {
+  display: inline-block;
+  margin-bottom: 11px;
+  color: #b47c91;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.4px;
+}
+
+.checkers-panel-heading h2 {
+  margin: 0 0 9px;
+  color: var(--ck-plum);
+  font-family: "Playfair Display", serif;
+  font-size: clamp(24px, 4vw, 30px);
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.checkers-panel-heading p {
+  margin: 0;
+  color: var(--ck-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* =====================================================
+   MODE CARDS
+   ===================================================== */
+
+.checkers-mode-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.checkers-mode-card {
+  position: relative;
+  display: flex;
+  min-height: 205px;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 23px;
+  overflow: hidden;
+  border: 1px solid #efdee4;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #fffaf9, #fff1f4);
+  color: var(--ck-plum);
+  text-align: left;
+  cursor: pointer;
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+
+.checkers-mode-card::after {
+  position: absolute;
+  right: -28px;
+  bottom: -50px;
+  width: 125px;
+  height: 125px;
+  border: 1px solid rgba(189,130,152,.13);
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+.checkers-mode-card:hover {
+  transform: translateY(-4px);
+  border-color: #d4a3b4;
+  box-shadow: 0 12px 25px rgba(89,59,72,.09);
+}
+
+.checkers-mode-card.active {
+  border: 2px solid #bd8298;
+  background: linear-gradient(145deg, #fff2f5, #fbe5ec);
+  box-shadow: 0 8px 22px rgba(189,130,152,.12);
+}
+
+.checkers-mode-icon {
+  display: flex !important;
+  width: 47px;
+  height: 47px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 17px;
+  border: 1px solid #edcfda;
+  border-radius: 14px;
+  background: white;
+  color: #86586e;
+  font-size: 14px !important;
+  font-weight: 700;
+}
+
+.checkers-mode-card strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #593b48;
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.checkers-mode-card small {
+  display: block;
+  max-width: 260px;
+  color: #887b82;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.checkers-mode-action {
+  display: block !important;
+  margin-top: auto;
+  padding-top: 17px;
+  color: #9a6179;
+  font-size: 11px !important;
+  font-weight: 700;
+}
+
+/* =====================================================
+   RULES NOTE
+   ===================================================== */
+
+.checkers-rules-note {
+  position: relative;
+  margin-top: 22px;
+  padding: 19px 21px 19px 24px;
+  border: 1px solid #f0e0e5;
+  border-left: 4px solid #bd8298;
+  border-radius: 13px;
+  background: #fff8fa;
+}
+
+.checkers-rules-note strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #593b48;
+  font-family: "Playfair Display", serif;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.checkers-rules-note p {
+  margin: 0;
+  color: #83747c;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* =====================================================
+   PRIMARY BUTTONS
+   ===================================================== */
+
+.checkers-start-button {
+  display: flex;
+  min-height: 49px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin: 24px auto 0;
+  padding: 13px 25px;
+  border: 1px solid #76536a;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #76536a, #593b48);
+  color: white;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: 0 6px 15px rgba(89,59,72,.16);
+  cursor: pointer;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.checkers-start-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 9px 20px rgba(89,59,72,.22);
+}
+
+.checkers-control-button {
+  display: inline-flex;
+  min-height: 43px;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 19px;
+  border: 1px solid #d9b9c5;
+  border-radius: 11px;
+  background: #fff1f5;
+  color: #76536a;
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.checkers-control-button:hover {
+  border-color: #bd8298;
+  background: #f9e4eb;
+}
+
+.checkers-control-button.secondary {
+  border-color: #eadde1;
+  background: white;
+  color: #76536a;
+}
+
+/* =====================================================
+   GAME HEADER
+   ===================================================== */
+
+.checkers-game {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.checkers-game-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+  padding: 22px 24px;
+  border: 1px solid #efdee4;
+  border-radius: 17px;
+  background: linear-gradient(120deg, #fff, #fff4f6);
+}
+
+.checkers-game-heading > div > span {
+  display: block;
+  margin-bottom: 7px;
+  color: #b47c91;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.checkers-game-heading h2 {
+  margin: 0;
+  color: #593b48;
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.checkers-exit-button {
+  flex-shrink: 0;
+  padding: 10px 15px;
+  border: 1px solid #eadde1;
+  border-radius: 10px;
+  background: white;
+  color: #866a78;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.checkers-exit-button:hover {
+  background: #fff0f4;
+  color: #593b48;
+}
+
+/* =====================================================
+   SCOREBOARD
+   ===================================================== */
+
+.checkers-scoreboard {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.checkers-player-card {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 13px;
+  padding: 16px 17px;
+  border: 1px solid #eadde1;
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 4px 13px rgba(89,59,72,.035);
+  transition: .2s ease;
+}
+
+.checkers-player-card.active {
+  border-color: #c58ca1;
+  background: linear-gradient(120deg, #fff1f5, #fff);
+  box-shadow: 0 5px 17px rgba(189,130,152,.12);
+}
+
+.checkers-player-piece {
+  width: 39px;
+  height: 39px;
+  flex-shrink: 0;
+  border: 3px solid rgba(255,255,255,.7);
+  border-radius: 50%;
+  box-shadow: 0 3px 8px rgba(0,0,0,.16), inset 0 -4px 0 rgba(0,0,0,.12);
+}
+
+.checkers-player-piece.red-piece {
+  background: linear-gradient(145deg, #f0b0c1, #c45b7d);
+}
+
+.checkers-player-piece.black-piece {
+  background: linear-gradient(145deg, #90798b, #433444);
+}
+
+.checkers-player-card > div:nth-child(2) {
+  min-width: 0;
+}
+
+.checkers-player-card strong {
+  display: block;
+  color: #593b48;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.checkers-player-card small {
+  display: block;
+  margin-top: 4px;
+  color: #96858d;
+  font-size: 10px;
+}
+
+.checkers-player-score {
+  margin-left: auto;
+  color: #76536a;
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+/* =====================================================
+   TURN PANEL
+   ===================================================== */
+
+.checkers-turn-panel {
+  display: flex;
+  min-height: 49px;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  margin-bottom: 18px;
+  padding: 12px 17px;
+  border: 1px solid #ecdce2;
+  border-radius: 12px;
+  background: #fff4f7;
+  color: #76536a;
+}
+
+.checkers-turn-dot {
+  width: 10px;
+  height: 10px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #c45b7d;
+  box-shadow: 0 0 0 4px rgba(196,91,125,.12);
+}
+
+.checkers-turn-panel p {
+  margin: 0;
+  color: #684b5b;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+/* =====================================================
+   CHECKERS BOARD
+   ===================================================== */
+
+.checkers-board-wrap {
+  width: min(100%, 570px);
+  margin: 0 auto;
+  padding: 12px;
+  border: 1px solid #d9c0ca;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #87667a, #533b4d);
+  box-shadow: 0 15px 35px rgba(60,39,53,.2);
+}
+
+.checkers-board {
+  display: grid;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  overflow: hidden;
+  border: 3px solid #493544;
+  border-radius: 5px;
+}
+
+.checkers-square {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  min-height: 0;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  cursor: default;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.checkers-square.light {
+  background: #f8e9e7;
+}
+
+.checkers-square.dark {
+  background: #946f83;
+  cursor: pointer;
+}
+
+.checkers-square.dark:hover {
+  filter: brightness(1.12);
+}
+
+.checkers-square.selected {
+  background: #d9a1b3;
+  box-shadow: inset 0 0 0 3px #fff;
+}
+
+.checkers-square.legal-move::after {
+  position: absolute;
+  width: 25%;
+  height: 25%;
+  border-radius: 50%;
+  background: rgba(255,255,255,.8);
+  content: "";
+  pointer-events: none;
+}
+
+.checkers-square.capture-move::after {
+  width: 42%;
+  height: 42%;
+  border: 3px solid white;
+  background: rgba(255,255,255,.15);
+}
+
+.checkers-piece {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  width: 77%;
+  height: 77%;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid rgba(255,255,255,.52);
+  border-radius: 50%;
+  box-shadow:
+    inset 0 -5px 0 rgba(0,0,0,.14),
+    0 3px 7px rgba(0,0,0,.23);
+  pointer-events: none;
+  transition: transform .15s ease;
+}
+
+.checkers-piece.red {
+  background: linear-gradient(145deg, #f3b9c7, #c2577a);
+}
+
+.checkers-piece.black {
+  border-color: rgba(255,255,255,.28);
+  background: linear-gradient(145deg, #90788d, #433344);
+}
+
+.checkers-piece.king::after {
+  display: flex;
+  width: 53%;
+  height: 53%;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid rgba(255,255,255,.85);
+  border-radius: 50%;
+  color: white;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(9px, 2vw, 16px);
+  font-weight: 700;
+  content: "K";
+}
+
+/* =====================================================
+   GAME MESSAGE AND CONTROLS
+   ===================================================== */
+
+.checkers-message {
+  max-width: 570px;
+  min-height: 45px;
+  margin: 16px auto 0;
+  padding: 13px 18px;
+  border: 1px solid #f0e0e5;
+  border-radius: 12px;
+  background: #fff8fa;
+  color: #806b75;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.8;
+  text-align: center;
+}
+
+.checkers-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 11px;
+  margin-top: 17px;
+}
+
+/* =====================================================
+   HOW TO PLAY
+   ===================================================== */
+
+.checkers-help {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  max-width: 680px;
+  margin: 27px auto 0;
+  padding: 21px 23px;
+  border: 1px solid #efdee4;
+  border-radius: 15px;
+  background: white;
+}
+
+.checkers-help::before {
+  display: flex;
+  width: 35px;
+  height: 35px;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+  background: #fff0f4;
+  color: #a35f7a;
+  font-family: "Playfair Display", serif;
+  font-size: 18px;
+  content: "?";
+}
+
+.checkers-help > div {
+  min-width: 0;
+}
+
+.checkers-help strong {
+  display: block;
+  margin-bottom: 6px;
+  color: #593b48;
+  font-family: "Playfair Display", serif;
+  font-size: 17px;
+}
+
+.checkers-help p {
+  margin: 0;
+  color: #887b82;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* =====================================================
+   ROUND RESULT
+   ===================================================== */
+
+.checkers-result {
+  max-width: 650px;
+  margin: 25px auto;
+  padding: 40px 28px;
+  border: 1px solid #efdee4;
+  border-radius: 23px;
+  background:
+    radial-gradient(circle at 50% 0%, #fff0f4, transparent 55%),
+    white;
+  box-shadow: 0 14px 35px rgba(89,59,72,.08);
+  text-align: center;
+}
+
+.checkers-result-icon {
+  display: flex;
+  width: 65px;
+  height: 65px;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 17px;
+  border: 1px solid #efd3dd;
+  border-radius: 50%;
+  background: #fff0f4;
+  color: #a35f7a;
+  font-size: 25px;
+}
+
+.checkers-result > span {
+  display: block;
+  margin-bottom: 10px;
+  color: #b47c91;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+}
+
+.checkers-result h2 {
+  margin: 0 0 12px;
+  color: #593b48;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(27px, 4vw, 36px);
+  font-weight: 600;
+}
+
+.checkers-result > p {
+  max-width: 430px;
+  margin: 0 auto;
+  color: #887b82;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.checkers-result-scores {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+  max-width: 390px;
+  margin: 25px auto;
+}
+
+.checkers-result-scores > div {
+  padding: 19px;
+  border: 1px solid #efdee4;
+  border-radius: 14px;
+  background: #fff8fa;
+}
+
+.checkers-result-scores small {
+  display: block;
+  margin-bottom: 8px;
+  color: #917e87;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.checkers-result-scores strong {
+  color: #593b48;
+  font-family: "Playfair Display", serif;
+  font-size: 28px;
+}
+
+.checkers-result-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+}
+
+.checkers-result-actions .checkers-start-button {
+  margin: 0;
+}
+
+/* =====================================================
+   EXIT MODAL
+   ===================================================== */
+
+.checkers-modal {
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.checkers-modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(39,27,36,.65);
+  backdrop-filter: blur(5px);
+}
+
+.checkers-modal-card {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 430px);
+  padding: 32px 27px;
+  border: 1px solid #f0dfe5;
+  border-radius: 21px;
+  background: #fffdfc;
+  box-shadow: 0 20px 65px rgba(0,0,0,.2);
+  text-align: center;
+}
+
+.checkers-modal-heart {
+  display: flex;
+  width: 49px;
+  height: 49px;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+  background: #fff0f4;
+  color: #a35f7a;
+  font-size: 21px;
+}
+
+.checkers-modal-card h2 {
+  margin: 0 0 10px;
+  color: #593b48;
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+}
+
+.checkers-modal-card p {
+  max-width: 310px;
+  margin: 0 auto;
+  color: #887b82;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.checkers-modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 23px;
+}
+
+.checkers-modal-actions .checkers-start-button {
+  margin: 0;
+}
+
+/* =====================================================
+   FOOTER
+   ===================================================== */
+
+.checkers-footer {
+  padding: 22px 18px 10px;
+  text-align: center;
+}
+
+.checkers-footer p {
+  margin: 0;
+  color: #a18b95;
+  font-family: "Caveat", cursive;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+/* =====================================================
+   ACCESSIBILITY
+   ===================================================== */
+
+.checkers-main button:focus-visible {
+  outline: 3px solid #bd8298;
+  outline-offset: 3px;
+}
+
+/* =====================================================
+   RESPONSIVE DESIGN
+   ===================================================== */
+
+@media (max-width: 700px) {
+  .checkers-content {
+    padding: 20px 15px;
+  }
+
+  .checkers-welcome {
+    padding: 32px 19px 35px;
+    border-radius: 19px;
+  }
+
+  .checkers-welcome h1 {
+    font-size: 39px;
+  }
+
+  .checkers-welcome > p {
+    font-size: 13px;
+  }
+
+  .checkers-mode-card {
+    min-height: 190px;
+    padding: 19px;
+  }
+
+  .checkers-game-heading {
+    padding: 17px;
+  }
+
+  .checkers-game-heading h2 {
+    font-size: 21px;
+  }
+
+  .checkers-board-wrap {
+    padding: 7px;
+    border-radius: 12px;
+  }
+
+  .checkers-piece {
+    border-width: 2px;
+  }
+}
+
+@media (max-width: 480px) {
+  .checkers-mode-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .checkers-mode-card {
+    min-height: 175px;
+  }
+
+  .checkers-setup {
+    padding: 22px 16px;
+  }
+
+  .checkers-scoreboard {
+    gap: 8px;
+  }
+
+  .checkers-player-card {
+    gap: 8px;
+    padding: 12px 9px;
+  }
+
+  .checkers-player-piece {
+    width: 30px;
+    height: 30px;
+  }
+
+  .checkers-player-card strong {
+    font-size: 11px;
+  }
+
+  .checkers-player-card small {
+    font-size: 9px;
+  }
+
+  .checkers-player-score {
+    font-size: 21px;
+  }
+
+  .checkers-game-heading {
+    align-items: flex-start;
+  }
+
+  .checkers-exit-button {
+    padding: 9px 11px;
+    font-size: 10px;
+  }
+
+  .checkers-help {
+    padding: 17px;
+  }
+
+  .checkers-modal-actions {
+    flex-direction: column;
+  }
+
+  .checkers-modal-actions button {
+    width: 100%;
+  }
+
+  .checkers-result {
+    padding: 30px 17px;
+  }
+}
+
+@media (max-width: 350px) {
+  .checkers-welcome h1 {
+    font-size: 33px;
+  }
+
+  .checkers-player-card {
+    gap: 6px;
+    padding: 10px 6px;
+  }
+
+  .checkers-player-piece {
+    width: 25px;
+    height: 25px;
+  }
+
+  .checkers-player-score {
+    font-size: 18px;
+  }
+}
+
+/* =========================================
+   CHECKERS BOARD ONLY — EVERUS
+   Does not modify shared page styling.
+   ========================================= */
+
+.checkers-board {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border: 4px solid #382720;
+  border-radius: 4px;
+  background: #382720;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.checkers-square {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  aspect-ratio: 1 / 1;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+}
+
+.checkers-square.light-square {
+  background: #f0dfc2;
+}
+
+.checkers-square.dark-square {
+  background: #79513b;
+}
+
+.checkers-square.selected {
+  box-shadow: inset 0 0 0 4px #e9c56f;
+}
+
+.checkers-square.legal-move {
+  box-shadow: inset 0 0 0 3px rgba(255, 226, 151, 0.85);
+}
+
+.checkers-move-hint {
+  width: 25%;
+  height: 25%;
+  border-radius: 50%;
+  background: rgba(255, 236, 185, 0.85);
+  pointer-events: none;
+}
+
+/* HUBBY — RED */
+
+.checkers-piece.red-piece {
+  background: radial-gradient(
+    circle at 32% 25%,
+    #ffb6a6,
+    #d34c5d 38%,
+    #941e39 75%,
+    #5e1429
+  );
+  border: 2px solid #64182b;
+  border-radius: 50%;
+  box-shadow:
+    inset 0 3px 5px rgba(255,255,255,.35),
+    inset 0 -4px 6px rgba(0,0,0,.35),
+    0 3px 0 #481323,
+    0 5px 7px rgba(0,0,0,.3);
+}
+
+/* WIFEY — BLACK */
+
+.checkers-piece.black-piece {
+  background: radial-gradient(
+    circle at 32% 25%,
+    #77717b,
+    #37313d 40%,
+    #17141d 78%,
+    #08070a
+  );
+  border: 2px solid #17121b;
+  border-radius: 50%;
+  box-shadow:
+    inset 0 3px 5px rgba(255,255,255,.2),
+    inset 0 -4px 6px rgba(0,0,0,.65),
+    0 3px 0 #08070a,
+    0 5px 7px rgba(0,0,0,.35);
+}
+
+/* KING CROWNS */
+
+.checkers-piece.king {
+  font-size: 0;
+}
+
+.checkers-piece.king::after {
+  content: "♛";
+  color: #f5d58a;
+  font-family: Georgia, serif;
+  font-size: clamp(17px, 3vw, 28px);
+  text-shadow: 0 2px 3px rgba(0,0,0,.6);
+}
+
+/* Small screens */
+
+@media (max-width: 600px) {
+  .checkers-board {
+    border-width: 2px;
+  }
+
+  .checkers-piece.king::after {
+    font-size: 17px;
+  }
+}
+
+/* =========================================
+   COMPUTER DIFFICULTY SELECTOR
+   ========================================= */
+
+.checkers-difficulty {
+  margin-top: 25px;
+  padding: 23px;
+  border: 1px solid #efdee4;
+  border-radius: 17px;
+  background: #fff9fb;
+}
+
+.checkers-difficulty .checkers-panel-heading {
+  margin-bottom: 18px;
+}
+
+.checkers-difficulty-options {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.checkers-difficulty-option {
+  display: flex;
+  min-width: 0;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 15px 12px;
+  border: 1px solid #ead9e0;
+  border-radius: 12px;
+  background: white;
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.checkers-difficulty-option:has(input:checked) {
+  border-color: #bd8298;
+  background: #fff0f4;
+  box-shadow: 0 4px 12px rgba(189,130,152,.1);
+}
+
+.checkers-difficulty-option input {
+  flex-shrink: 0;
+  margin-top: 3px;
+  accent-color: #76536a;
+}
+
+.checkers-difficulty-option span {
+  display: block;
+  min-width: 0;
+}
+
+.checkers-difficulty-option strong {
+  display: block;
+  margin-bottom: 5px;
+  color: #593b48;
+  font-size: 13px;
+}
+
+.checkers-difficulty-option small {
+  display: block;
+  color: #887b82;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   LABELS ON EVERY CHECKER PIECE
+   ========================================= */
+
+.checkers-piece {
+  overflow: hidden;
+}
+
+.checkers-piece .checkers-piece-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  color: #fffaf5;
+  font-family: "DM Sans", sans-serif;
+  font-size: clamp(8px, 1.45vw, 12px);
+  font-weight: 800;
+  letter-spacing: .4px;
+  text-shadow: 0 1px 2px rgba(0,0,0,.65);
+  pointer-events: none;
+}
+
+.checkers-piece.red-piece .checkers-piece-label {
+  color: #fff;
+}
+
+.checkers-piece.black-piece .checkers-piece-label {
+  color: #f5eaf3;
+}
+
+/* Crown remains visible on kings */
+.checkers-piece.king {
+  position: relative;
+}
+
+.checkers-piece.king::after {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f5d58a;
+  font-family: Georgia, serif;
+  font-size: clamp(15px, 2.5vw, 23px);
+  content: "♛";
+  text-shadow: 0 2px 3px rgba(0,0,0,.7);
+}
+
+@media (max-width: 600px) {
+  .checkers-difficulty-options {
+    grid-template-columns: 1fr;
+  }
+
+  .checkers-difficulty-option {
+    padding: 12px;
+  }
+
+  .checkers-piece .checkers-piece-label {
+    font-size: 8px;
+  }
+}

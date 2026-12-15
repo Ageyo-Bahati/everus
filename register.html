@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff9f5">
+
+    <title>Welcome to EverUs</title>
+    <meta name="description" content="A private little world for two hearts.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/register.css">
+</head>
+
+<body>
+    <main class="auth-shell">
+        <section class="auth-brand">
+            <a href="index.html" class="brand">
+                ever<span>us</span>
+            </a>
+
+            <div class="brand-message">
+                <span class="eyebrow">A WORLD MADE FOR TWO</span>
+                <h1>Two hearts.<br>One little world.</h1>
+                <p>A private space for your memories, dreams, conversations and everything that makes your story yours.</p>
+            </div>
+
+            <div class="brand-footer">
+                <span>SIMON & LESLIE</span>
+                <span>YOUR STORY, TOGETHER.</span>
+            </div>
+        </section>
+
+        <section class="auth-panel">
+            <div class="auth-content">
+
+                <a href="index.html" class="mobile-brand">ever<span>us</span></a>
+
+                <div id="statusMessage" class="status-message" role="status" aria-live="polite" hidden></div>
+
+                <!-- LOGIN -->
+                <section class="auth-view" id="loginView">
+                    <span class="eyebrow">WELCOME BACK</span>
+                    <h2>Come back to your world.</h2>
+                    <p class="intro">Sign in to continue where your story left off.</p>
+
+                    <form id="loginForm">
+                        <label for="loginEmail">Email address</label>
+                        <input id="loginEmail" type="email" autocomplete="email" required placeholder="you@example.com">
+
+                        <label for="loginPassword">Password</label>
+                        <input id="loginPassword" type="password" autocomplete="current-password" required placeholder="Your password">
+
+                        <button class="primary-button" type="submit" id="loginButton">Sign in</button>
+                    </form>
+
+                    <button class="text-button" type="button" id="forgotPasswordButton">Forgot your password?</button>
+
+                    <p class="switch-copy">New to EverUs?
+                        <button class="inline-button" type="button" data-show="signupView">Create an account</button>
+                    </p>
+                </section>
+
+                <!-- SIGN UP -->
+                <section class="auth-view" id="signupView" hidden>
+                    <span class="eyebrow">BEGIN YOUR STORY</span>
+                    <h2>Create your account.</h2>
+                    <p class="intro">Your own secure account is the first step towards your shared space.</p>
+
+                    <form id="signupForm">
+                        <label for="signupName">Your name</label>
+                        <input id="signupName" type="text" autocomplete="name" minlength="2" maxlength="60" required placeholder="Your name">
+
+                        <label for="signupEmail">Email address</label>
+                        <input id="signupEmail" type="email" autocomplete="email" required placeholder="you@example.com">
+
+                        <label for="signupPassword">Create a password</label>
+                        <input id="signupPassword" type="password" autocomplete="new-password" minlength="8" required placeholder="At least 8 characters">
+
+                        <label for="signupPasswordConfirm">Confirm password</label>
+                        <input id="signupPasswordConfirm" type="password" autocomplete="new-password" minlength="8" required placeholder="Enter your password again">
+
+                        <button class="primary-button" type="submit" id="signupButton">Create my account</button>
+                    </form>
+
+                    <p class="fine-print">We'll send you an email to verify your address before you create or join a couple space.</p>
+
+                    <p class="switch-copy">Already have an account?
+                        <button class="inline-button" type="button" data-show="loginView">Sign in</button>
+                    </p>
+                </section>
+
+                <!-- EMAIL VERIFICATION -->
+                <section class="auth-view" id="verifyView" hidden>
+                    <span class="eyebrow">ONE LITTLE STEP</span>
+                    <h2>Check your inbox.</h2>
+                    <p class="intro">We've sent a verification link to:</p>
+                    <p class="email-highlight" id="verificationEmail"></p>
+                    <p class="body-copy">Open that email and confirm your address. Once verified, return here to create or join your EverUs space.</p>
+
+                    <button class="primary-button" type="button" id="resendVerificationButton">Resend verification email</button>
+                    <button class="text-button" type="button" data-show="loginView">Back to sign in</button>
+                </section>
+
+                <!-- COUPLE SETUP -->
+                <section class="auth-view" id="setupView" hidden>
+                    <span class="eyebrow">YOUR SHARED WORLD</span>
+                    <h2>Let's bring you together.</h2>
+                    <p class="intro">Your account is ready. Create a new space or join your partner's existing one.</p>
+
+                    <div class="setup-card">
+                        <h3>Create our space</h3>
+                        <p>Start your shared world and invite your partner.</p>
+
+                        <form id="createCoupleForm">
+                            <label for="coupleName">Name of your space</label>
+                            <input id="coupleName" type="text" maxlength="80" value="Our Little World" required>
+
+                            <label for="createDisplayName">Your name in EverUs</label>
+                            <input id="createDisplayName" type="text" minlength="2" maxlength="60" required>
+
+                            <button class="primary-button" type="submit" id="createCoupleButton">Create our space</button>
+                        </form>
+                    </div>
+
+                    <div class="setup-divider"><span>OR</span></div>
+
+                    <div class="setup-card">
+                        <h3>Join your partner</h3>
+                        <p>Already have an invitation code? Enter it here.</p>
+
+                        <form id="joinCoupleForm">
+                            <label for="joinDisplayName">Your name in EverUs</label>
+                            <input id="joinDisplayName" type="text" minlength="2" maxlength="60" required>
+
+                            <label for="invitationCode">Invitation code</label>
+                            <input id="invitationCode" type="text" minlength="8" maxlength="20" autocomplete="off" required placeholder="Enter your invitation code">
+
+                            <button class="secondary-button" type="submit" id="joinCoupleButton">Join our space</button>
+                        </form>
+                    </div>
+
+                    <button class="text-button signout-button" type="button" id="signOutButton">Sign out</button>
+                </section>
+
+                <!-- INVITATION SUCCESS -->
+                <section class="auth-view" id="invitationView" hidden>
+                    <span class="eyebrow">YOUR WORLD HAS BEGUN</span>
+                    <h2>Now invite your person.</h2>
+                    <p class="intro">Your couple space has been created. Share this private invitation code with your partner.</p>
+
+                    <div class="invitation-code" id="invitationCodeDisplay"></div>
+                    <p class="fine-print" id="invitationExpiry"></p>
+
+                    <button class="primary-button" type="button" id="copyInvitationButton">Copy invitation code</button>
+                    <a href="dashboard.html" class="secondary-link">Enter EverUs</a>
+                </section>
+
+                <!-- RECOVERY -->
+                <section class="auth-view" id="recoveryView" hidden>
+                    <span class="eyebrow">A FRESH START</span>
+                    <h2>Choose a new password.</h2>
+                    <p class="intro">Create a new password for your EverUs account.</p>
+
+                    <form id="recoveryForm">
+                        <label for="newPassword">New password</label>
+                        <input id="newPassword" type="password" minlength="8" autocomplete="new-password" required>
+
+                        <label for="confirmNewPassword">Confirm new password</label>
+                        <input id="confirmNewPassword" type="password" minlength="8" autocomplete="new-password" required>
+
+                        <button class="primary-button" type="submit" id="recoveryButton">Update password</button>
+                    </form>
+                </section>
+
+                <!-- ALREADY PAIRED -->
+                <section class="auth-view" id="pairedView" hidden>
+                    <span class="eyebrow">WELCOME HOME</span>
+                    <h2>Your world is waiting.</h2>
+                    <p class="intro">You're already connected to your EverUs space.</p>
+                    <a href="dashboard.html" class="primary-link">Enter our world</a>
+                </section>
+
+                <footer class="auth-footer">
+                    <span>EVERUS</span>
+                    <span>A LITTLE WORLD, JUST FOR TWO.</span>
+                </footer>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/config.js"></script>
+    <script src="js/register.js"></script>
+</body>
+</html>

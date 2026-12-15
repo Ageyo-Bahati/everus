@@ -1,0 +1,421 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Daily Activities | EverUs</title>
+    <meta name="description" content="Share the little things, everyday moments and activities that make our world special.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/activities.css">
+    <link rel="stylesheet" href="../css/memories.css">
+
+<script>document.documentElement.style.visibility = 'hidden';</script>
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-brand">
+            <a href="../dashboard.html" class="brand-name">
+                Ever<span>Us</span><span class="brand-heart">♥</span>
+            </a>
+            <p>Our little world</p>
+        </div>
+
+        <div class="sidebar-couple">
+            <div class="couple-avatar">S <span>♥</span> L</div>
+            <div>
+                <strong>Simon & Leslie</strong>
+                <small>Two hearts, one story</small>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <p class="nav-heading">OUR SPACE</p>
+
+            <a href="../dashboard.html" class="nav-link">
+                <span>⌂</span> Dashboard
+            </a>
+
+            <a href="our-story.html" class="nav-link">
+                <span>♡</span> Our Story
+            </a>
+
+            <a href="memory.html" class="nav-link">
+                <span>▧</span> Memories
+            </a>
+
+            <a href="calendar.html" class="nav-link">
+                <span>▦</span> Our Calendar
+            </a>
+
+            <a href="journal.html" class="nav-link">
+                <span>✎</span> Our Journal
+            </a>
+
+            <a href="dreams.html" class="nav-link">
+                <span>☆</span> Our Dreams
+            </a>
+
+            <p class="nav-heading">OUR LITTLE WORLD</p>
+
+            <a href="activities.html" class="nav-link active">
+                <span>♡</span> Daily Activities
+            </a>
+
+            <a href="music.html" class="nav-link">
+                <span>♫</span> Music Room
+            </a>
+
+            <a href="games.html" class="nav-link">
+                <span>♧</span> Our Games
+            </a>
+
+            <a href="reading.html" class="nav-link">
+                <span>▤</span> Reading Corner
+            </a>
+
+            <a href="agreements.html" class="nav-link">
+                <span>∞</span> Little Promises
+            </a>
+
+            <a href="love-notes.html" class="nav-link">
+                <span>♡</span> Love Letters
+            </a>
+
+            <a href="reasons.html" class="nav-link">
+                <span>♥</span> Reasons I Love You
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="settings.html" class="nav-link">
+                <span>⚙</span> Settings
+            </a>
+            <p>Made with love, for us. ♥</p>
+        </div>
+
+    </aside>
+
+    <main class="main-content activities-main">
+
+        <header class="topbar">
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+                ☰
+            </button>
+
+            <div class="topbar-label">
+                <span>DAILY ACTIVITIES</span>
+                <small>Little moments, shared every day</small>
+            </div>
+
+            <div class="topbar-heart">S <span>♥</span> L</div>
+
+        </header>
+
+        <div class="activities-container">
+
+            <!-- HERO -->
+
+            <section class="activities-hero">
+
+                <span class="activities-eyebrow">OUR EVERYDAY LIFE</span>
+
+                <h1>Little Things We Do Together</h1>
+
+                <p>
+                    Every little activity becomes a beautiful memory when
+                    we share it. Let's make ordinary days feel special.
+                </p>
+
+                <span class="script-note">A little more us, every day. ♥</span>
+
+            </section>
+
+            <!-- STATISTICS -->
+
+            <section class="activities-stats">
+
+                <article class="activity-stat">
+                    <span class="stat-label">Total Activities</span>
+                    <strong id="totalActivities">0</strong>
+                    <small>Everything we've planned</small>
+                </article>
+
+                <article class="activity-stat">
+                    <span class="stat-label">Completed</span>
+                    <strong id="completedActivities">0</strong>
+                    <small>Moments we've enjoyed</small>
+                </article>
+
+                <article class="activity-stat">
+                    <span class="stat-label">Upcoming</span>
+                    <strong id="upcomingActivities">0</strong>
+                    <small>Things to look forward to</small>
+                </article>
+
+                <article class="activity-stat">
+                    <span class="stat-label">In Progress</span>
+                    <strong id="activeActivities">0</strong>
+                    <small>Currently on our list</small>
+                </article>
+
+            </section>
+
+            <!-- QUICK CATEGORIES -->
+
+            <section class="activities-section">
+
+                <div class="activities-section-header">
+                    <div>
+                        <h2>Our Little Activities</h2>
+                        <p>Choose a category and find something lovely to do.</p>
+                    </div>
+
+                    <button class="activity-primary-btn" id="openActivityModal">
+                        + Add Activity
+                    </button>
+                </div>
+
+                <div class="activity-categories" id="activityCategories">
+
+                    <button class="activity-category" data-category="Date Night">
+                        <span class="activity-category-icon">♡</span>
+                        <span>
+                            <strong>Date Nights</strong>
+                            <small>Special time together</small>
+                        </span>
+                    </button>
+
+                    <button class="activity-category" data-category="Fun">
+                        <span class="activity-category-icon">✧</span>
+                        <span>
+                            <strong>Fun & Games</strong>
+                            <small>Laugh and enjoy</small>
+                        </span>
+                    </button>
+
+                    <button class="activity-category" data-category="Learning">
+                        <span class="activity-category-icon">✎</span>
+                        <span>
+                            <strong>Learning</strong>
+                            <small>Grow together</small>
+                        </span>
+                    </button>
+
+                    <button class="activity-category" data-category="Romance">
+                        <span class="activity-category-icon">♥</span>
+                        <span>
+                            <strong>Romance</strong>
+                            <small>Keep love alive</small>
+                        </span>
+                    </button>
+
+                </div>
+
+            </section>
+
+            <!-- ACTIVITY COLLECTION -->
+
+            <section class="activities-section">
+
+                <div class="activities-section-header">
+                    <div>
+                        <h2>Our Activity List</h2>
+                        <p>All the little things we plan to do together.</p>
+                    </div>
+                </div>
+
+                <div class="activities-toolbar">
+
+                    <input
+                        type="search"
+                        class="activity-search"
+                        id="activitySearch"
+                        placeholder="Search our activities..."
+                        aria-label="Search activities"
+                    >
+
+                    <div class="activity-filters" id="activityFilters">
+
+                        <button class="activity-filter active" data-filter="all">
+                            All
+                        </button>
+
+                        <button class="activity-filter" data-filter="upcoming">
+                            Upcoming
+                        </button>
+
+                        <button class="activity-filter" data-filter="active">
+                            In Progress
+                        </button>
+
+                        <button class="activity-filter" data-filter="completed">
+                            Completed
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="activities-list" id="activitiesList"></div>
+
+                <div class="activities-empty" id="activitiesEmpty">
+
+                    <div class="activities-empty-icon">♡</div>
+
+                    <h3>Our little list is waiting</h3>
+
+                    <p>
+                        We haven't added any activities yet.
+                        Let's start filling our days with beautiful moments.
+                    </p>
+
+                    <button class="activity-primary-btn" id="emptyAddActivity">
+                        + Add Our First Activity
+                    </button>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</div>
+
+<!-- ADD / EDIT ACTIVITY MODAL -->
+
+<div class="activity-modal" id="activityModal">
+
+    <div class="activity-modal-overlay" id="closeActivityOverlay"></div>
+
+    <div class="activity-modal-content">
+
+        <div class="activity-modal-header">
+
+            <div>
+                <h2 id="activityModalTitle">Add an Activity</h2>
+                <p>A little plan for the two of us.</p>
+            </div>
+
+            <button
+                type="button"
+                class="activity-modal-close"
+                id="closeActivityModal"
+                aria-label="Close modal"
+            >×</button>
+
+        </div>
+
+        <form class="activity-form" id="activityForm">
+
+            <input type="hidden" id="activityId">
+
+            <div class="activity-form-group">
+                <label for="activityTitle">Activity Name</label>
+                <input
+                    type="text"
+                    id="activityTitle"
+                    placeholder="e.g. Have a movie night"
+                    maxlength="100"
+                    required
+                >
+            </div>
+
+            <div class="activity-form-group">
+                <label for="activityCategory">Category</label>
+                <select id="activityCategory" required>
+                    <option value="">Choose a category</option>
+                    <option value="Date Night">Date Night</option>
+                    <option value="Fun">Fun & Games</option>
+                    <option value="Learning">Learning</option>
+                    <option value="Romance">Romance</option>
+                    <option value="Adventure">Adventure</option>
+                    <option value="Communication">Communication</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="activity-form-group">
+                <label for="activityDescription">Description</label>
+                <textarea
+                    id="activityDescription"
+                    placeholder="Tell us a little more about this activity..."
+                    maxlength="500"
+                ></textarea>
+            </div>
+
+            <div class="activity-form-group">
+                <label for="activityDate">Planned Date</label>
+                <input type="date" id="activityDate">
+            </div>
+
+            <div class="activity-form-group">
+                <label for="activityStatus">Status</label>
+                <select id="activityStatus" required>
+                    <option value="upcoming">Upcoming</option>
+                    <option value="active">In Progress</option>
+                    <option value="completed">Completed</option>
+                </select>
+            </div>
+
+            <div class="activity-form-group">
+                <label for="activityAddedBy">Added By</label>
+                <select id="activityAddedBy" required>
+                    <option value="Simon">Simon</option>
+                    <option value="Leslie">Leslie</option>
+                    <option value="Both">Both of Us</option>
+                </select>
+            </div>
+
+            <div class="activity-form-actions">
+
+                <button
+                    type="button"
+                    class="activity-secondary-btn"
+                    id="cancelActivity"
+                >
+                    Cancel
+                </button>
+
+                <button type="submit" class="activity-primary-btn">
+                    Save Activity
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+<!-- NOTIFICATION -->
+
+<div class="activity-toast" id="activityToast" role="status"></div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/config.js"></script>
+<script src="../js/auth-guard.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/navigation.js"></script>
+<script src="../js/activities.js"></script>
+
+</body>
+</html>

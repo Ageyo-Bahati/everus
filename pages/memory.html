@@ -1,0 +1,445 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Our Memories | EverUs</title>
+  <meta name="description" content="A beautiful collection of Simon and Leslie's favourite memories.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/memories.css">
+
+<script>document.documentElement.style.visibility = 'hidden';</script>
+</head>
+
+<body>
+
+  <div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+      <div class="sidebar-brand">
+        <a href="../dashboard.html" class="brand-name">
+          Ever<span>Us</span><span class="brand-heart">♥</span>
+        </a>
+        <p>Our little world</p>
+      </div>
+
+      <div class="sidebar-couple">
+        <div class="couple-avatar">S <span>♥</span> L</div>
+        <div>
+          <strong>Simon & Leslie</strong>
+          <small>Two hearts, one story</small>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+
+        <p class="nav-heading">OUR SPACE</p>
+
+        <a href="../dashboard.html" class="nav-link">
+          <span>⌂</span> Dashboard
+        </a>
+
+        <a href="our-story.html" class="nav-link">
+          <span>♡</span> Our Story
+        </a>
+
+        <a href="memory.html" class="nav-link active">
+          <span>▧</span> Memories
+        </a>
+
+        <a href="calendar.html" class="nav-link">
+          <span>▦</span> Our Calendar
+        </a>
+
+        <a href="journal.html" class="nav-link">
+          <span>✎</span> Our Journal
+        </a>
+
+        <a href="dreams.html" class="nav-link">
+          <span>☆</span> Our Dreams
+        </a>
+
+        <p class="nav-heading">OUR LITTLE WORLD</p>
+
+        <a href="activities.html" class="nav-link">
+          <span>♡</span> Daily Activities
+        </a>
+
+        <a href="music.html" class="nav-link">
+          <span>♫</span> Music Room
+        </a>
+
+        <a href="games.html" class="nav-link">
+          <span>♟</span> Our Games
+        </a>
+
+        <a href="reading.html" class="nav-link">
+          <span>▤</span> Reading Corner
+        </a>
+
+        <a href="agreements.html" class="nav-link">
+          <span>∞</span> Little Promises
+        </a>
+
+        <a href="love-notes.html" class="nav-link">
+          <span>✉</span> Love Letters
+        </a>
+
+        <a href="reasons.html" class="nav-link">
+          <span>♥</span> Reasons I Love You
+        </a>
+
+      </nav>
+
+      <div class="sidebar-bottom">
+        <a href="settings.html" class="nav-link">
+          <span>⚙</span> Settings
+        </a>
+        <p>Made with love, for us. ♥</p>
+      </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content memories-main">
+
+      <header class="topbar">
+
+        <button class="menu-toggle" id="menuToggle"
+          aria-label="Open navigation">☰</button>
+
+        <div class="topbar-label">
+          <span>OUR MEMORIES</span>
+          <small>Little moments, forever memories</small>
+        </div>
+
+        <div class="topbar-heart">S <span>♥</span> L</div>
+
+      </header>
+
+      <!-- HERO -->
+      <section class="memories-hero">
+
+        <div class="memories-hero-content">
+
+          <span class="memories-eyebrow">OUR PRIVATE SCRAPBOOK</span>
+
+          <h1>Moments we'll keep <span>forever.</span></h1>
+
+          <p>
+            Every picture tells a story. Every video holds a feeling.
+            Here, we keep the little pieces of us.
+          </p>
+
+          <button class="upload-memory-button" id="openMemoryForm">
+            <span>＋</span> Add a memory
+          </button>
+
+        </div>
+
+        <div class="memories-hero-decoration">♥</div>
+
+      </section>
+
+      <!-- STATS -->
+      <section class="memory-stats">
+
+        <div class="memory-stat">
+          <span class="stat-icon">▧</span>
+          <div>
+            <strong id="totalMemories">0</strong>
+            <small>Memories</small>
+          </div>
+        </div>
+
+        <div class="memory-stat">
+          <span class="stat-icon">▣</span>
+          <div>
+            <strong id="totalPhotos">0</strong>
+            <small>Photos</small>
+          </div>
+        </div>
+
+        <div class="memory-stat">
+          <span class="stat-icon">▷</span>
+          <div>
+            <strong id="totalVideos">0</strong>
+            <small>Videos</small>
+          </div>
+        </div>
+
+        <div class="memory-stat">
+          <span class="stat-icon">♡</span>
+          <div>
+            <strong id="totalAlbums">0</strong>
+            <small>Albums</small>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- ALBUMS -->
+      <section class="albums-section">
+
+        <div class="memories-section-heading">
+          <div>
+            <span class="memories-section-eyebrow">OUR COLLECTIONS</span>
+            <h2>Memory albums</h2>
+          </div>
+
+          <button class="text-action" id="createAlbumButton">
+            + New album
+          </button>
+        </div>
+
+        <div class="albums-grid" id="albumsGrid">
+
+          <div class="album-card album-all" data-album="all">
+            <div class="album-cover">
+              <span>♡</span>
+            </div>
+            <div class="album-details">
+              <strong>All our memories</strong>
+              <small>Everything we've shared</small>
+            </div>
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- GALLERY -->
+      <section class="gallery-section" id="gallerySection">
+
+        <div class="memories-section-heading gallery-heading">
+          <div>
+            <span class="memories-section-eyebrow">THE LITTLE THINGS</span>
+            <h2>Our scrapbook</h2>
+            <p>Every moment is worth remembering.</p>
+          </div>
+
+          <button class="slideshow-button" id="startSlideshow">
+            ▷ Slideshow
+          </button>
+        </div>
+
+        <div class="gallery-toolbar">
+
+          <div class="gallery-filters">
+
+            <button class="gallery-filter active" data-filter="all">
+              All
+            </button>
+
+            <button class="gallery-filter" data-filter="photo">
+              Photos
+            </button>
+
+            <button class="gallery-filter" data-filter="video">
+              Videos
+            </button>
+
+          </div>
+
+          <select id="memorySort" aria-label="Sort memories">
+            <option value="newest">Newest first</option>
+            <option value="oldest">Oldest first</option>
+          </select>
+
+        </div>
+
+        <div class="memories-gallery" id="memoriesGallery">
+
+          <div class="empty-memories" id="emptyMemories">
+
+            <div class="empty-memory-icon">♡</div>
+
+            <h3>Your story deserves to be remembered.</h3>
+
+            <p>
+              Your first photos, funny videos, special moments
+              and everything in between will live here.
+            </p>
+
+            <button class="upload-memory-button"
+              id="emptyUploadButton">
+              Add your first memory
+            </button>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- ADD MEMORY MODAL -->
+      <div class="memory-modal" id="memoryModal">
+
+        <div class="memory-modal-backdrop" id="closeMemoryBackdrop"></div>
+
+        <div class="memory-modal-content">
+
+          <div class="modal-heading">
+            <div>
+              <span class="memories-section-eyebrow">SAVE THIS MOMENT</span>
+              <h2>Add a memory</h2>
+            </div>
+
+            <button class="modal-close" id="closeMemoryForm"
+              aria-label="Close">×</button>
+          </div>
+
+          <form id="memoryForm">
+
+            <label for="memoryFiles">Choose photos or videos</label>
+
+            <input
+              type="file"
+              id="memoryFiles"
+              accept="image/*,video/*"
+              multiple
+              required
+            >
+
+            <div class="memory-preview" id="memoryPreview">
+              <p>Your selected memories will appear here.</p>
+            </div>
+
+            <label for="memoryCaption">A little story behind it</label>
+
+            <textarea
+              id="memoryCaption"
+              placeholder="What makes this moment special?"
+              rows="3"
+            ></textarea>
+
+            <label for="memoryDate">When did it happen?</label>
+
+            <input type="date" id="memoryDate">
+
+            <label for="memoryAlbum">Choose an album</label>
+
+            <select id="memoryAlbum">
+              <option value="all">All our memories</option>
+            </select>
+
+            <div class="modal-actions">
+
+              <button type="button" class="cancel-button"
+                id="cancelMemory">
+                Cancel
+              </button>
+
+              <button type="submit" class="save-memory-button">
+                Save memory ♥
+              </button>
+
+            </div>
+
+          </form>
+
+        </div>
+
+      </div>
+
+      <!-- CREATE ALBUM MODAL -->
+      <div class="memory-modal" id="albumModal">
+
+        <div class="memory-modal-backdrop" id="closeAlbumBackdrop"></div>
+
+        <div class="memory-modal-content album-modal-content">
+
+          <div class="modal-heading">
+            <div>
+              <span class="memories-section-eyebrow">OUR COLLECTIONS</span>
+              <h2>Create an album</h2>
+            </div>
+
+            <button class="modal-close" id="closeAlbumForm"
+              aria-label="Close">×</button>
+          </div>
+
+          <form id="albumForm">
+
+            <label for="albumName">Album name</label>
+
+            <input
+              type="text"
+              id="albumName"
+              placeholder="e.g. Our favourite days"
+              maxlength="40"
+              required
+            >
+
+            <label for="albumDescription">Description</label>
+
+            <textarea
+              id="albumDescription"
+              placeholder="What memories belong here?"
+              rows="3"
+            ></textarea>
+
+            <div class="modal-actions">
+
+              <button type="button" class="cancel-button"
+                id="cancelAlbum">
+                Cancel
+              </button>
+
+              <button type="submit" class="save-memory-button">
+                Create album ♥
+              </button>
+
+            </div>
+
+          </form>
+
+        </div>
+
+      </div>
+
+      <!-- PHOTO VIEWER -->
+      <div class="memory-viewer" id="memoryViewer">
+
+        <button class="viewer-close" id="closeViewer">×</button>
+
+        <button class="viewer-arrow viewer-previous"
+          id="previousMemory">‹</button>
+
+        <div class="viewer-content" id="viewerContent"></div>
+
+        <button class="viewer-arrow viewer-next"
+          id="nextMemory">›</button>
+
+        <div class="viewer-caption" id="viewerCaption"></div>
+
+      </div>
+
+      <footer class="memories-footer">
+        <p>Every moment with you is a memory worth keeping. ♥</p>
+      </footer>
+
+    </main>
+
+  </div>
+
+  
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/config.js"></script>
+<script src="../js/auth-guard.js"></script>
+<script src="../js/main.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/memories.js"></script>
+
+</body>
+</html>

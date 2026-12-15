@@ -1,0 +1,389 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Reading Corner | EverUs</title>
+  <meta name="description" content="A shared library for Simon and Leslie. Stories, intimacy, psychology, comics and building a future together.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/reading.css">
+  <link rel="stylesheet" href="../css/memories.css">
+
+<script>document.documentElement.style.visibility = 'hidden';</script>
+</head>
+
+<body>
+  <div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        <a href="../dashboard.html" class="brand-name">
+          Ever<span>Us</span><span class="brand-heart">♥</span>
+        </a>
+        <p>Our little world</p>
+      </div>
+
+      <div class="sidebar-couple">
+        <div class="couple-avatar">S <span>♥</span> L</div>
+        <div>
+          <strong>Simon & Leslie</strong>
+          <small>Two hearts, one story</small>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <p class="nav-heading">OUR SPACE</p>
+
+        <a href="../dashboard.html" class="nav-link"><span>⌂</span> Dashboard</a>
+        <a href="our-story.html" class="nav-link"><span>♡</span> Our Story</a>
+        <a href="memory.html" class="nav-link"><span>▧</span> Memories</a>
+        <a href="calendar.html" class="nav-link"><span>▦</span> Our Calendar</a>
+        <a href="journal.html" class="nav-link"><span>✎</span> Our Journal</a>
+        <a href="dreams.html" class="nav-link"><span>☆</span> Our Dreams</a>
+
+        <p class="nav-heading">OUR LITTLE WORLD</p>
+
+        <a href="activities.html" class="nav-link"><span>♡</span> Daily Activities</a>
+        <a href="music.html" class="nav-link"><span>♫</span> Music Room</a>
+        <a href="games.html" class="nav-link"><span>♧</span> Our Games</a>
+        <a href="reading.html" class="nav-link active"><span>▤</span> Reading Corner</a>
+        <a href="agreements.html" class="nav-link"><span>∞</span> Little Promises</a>
+        <a href="love-notes.html" class="nav-link"><span>✉</span> Love Letters</a>
+        <a href="reasons.html" class="nav-link"><span>♥</span> Reasons I Love You</a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <a href="settings.html" class="nav-link"><span>⚙</span> Settings</a>
+        <p>Made with love, for us. ♥</p>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content reading-main">
+
+      <!-- TOPBAR -->
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+        <div class="topbar-label">
+          <span>OUR READING CORNER</span>
+          <small>Two minds, one little library</small>
+        </div>
+        <div class="topbar-heart">S <span>♥</span> L</div>
+      </header>
+
+      <!-- HERO -->
+      <section class="reading-hero">
+        <div class="reading-hero-content">
+          <span class="reading-eyebrow">OUR PRIVATE LIBRARY</span>
+          <h1>Between the pages, <span>we grow.</span></h1>
+          <p>
+            A little place for beautiful stories, deeper conversations,
+            new discoveries and ideas that bring us closer to the life
+            we're building together.
+          </p>
+          <div class="reading-hero-actions">
+            <a href="#bookLibrary" class="reading-primary-button">Explore our library</a>
+            <button class="reading-secondary-button" id="openAddBook">+ Add a book</button>
+          </div>
+        </div>
+
+        <div class="reading-hero-art">
+          <div class="reading-book-decoration reading-book-one"></div>
+          <div class="reading-book-decoration reading-book-two"></div>
+          <div class="reading-book-decoration reading-book-three"></div>
+          <div class="reading-hero-note">
+            <span>OUR NEXT CHAPTER</span>
+            <strong>Written<br>together.</strong>
+          </div>
+        </div>
+      </section>
+
+      <!-- STATS -->
+      <section class="reading-stats">
+        <div class="reading-stat">
+          <span class="reading-stat-icon">▤</span>
+          <div><strong id="totalBooks">0</strong><small>Books in our library</small></div>
+        </div>
+        <div class="reading-stat">
+          <span class="reading-stat-icon">◷</span>
+          <div><strong id="readingBooks">0</strong><small>Currently reading</small></div>
+        </div>
+        <div class="reading-stat">
+          <span class="reading-stat-icon">✓</span>
+          <div><strong id="completedBooks">0</strong><small>Books completed</small></div>
+        </div>
+        <div class="reading-stat">
+          <span class="reading-stat-icon">＋</span>
+          <div><strong id="customBooks">0</strong><small>Books we've added</small></div>
+        </div>
+      </section>
+
+      <!-- READING FEATURE -->
+      <section class="reading-feature-section">
+        <div class="reading-section-heading">
+          <div>
+            <span class="reading-section-eyebrow">A THOUGHT FOR US</span>
+            <h2>More than just reading.</h2>
+          </div>
+        </div>
+
+        <div class="reading-feature-card">
+          <div class="reading-feature-copy">
+            <span>OUR SHARED JOURNEY</span>
+            <h3>Let's become the people our dreams require.</h3>
+            <p>
+              Learn how to love better, communicate honestly,
+              understand intimacy, manage money and build a future
+              where both of us can thrive.
+            </p>
+            <a href="#bookLibrary">Discover something new →</a>
+          </div>
+          <div class="reading-feature-decoration">
+            <span>One page</span>
+            <strong>At a<br>time.</strong>
+          </div>
+        </div>
+      </section>
+
+      <!-- LIBRARY -->
+      <section class="reading-library-section" id="bookLibrary">
+        <div class="reading-section-heading">
+          <div>
+            <span class="reading-section-eyebrow">THE COLLECTION</span>
+            <h2>Our little library.</h2>
+            <p>Every book opens a door to something new.</p>
+          </div>
+          <button class="reading-add-button" id="libraryAddBook">+ Add a book</button>
+        </div>
+
+        <div class="reading-toolbar">
+          <div class="reading-search">
+            <span>⌕</span>
+            <input type="search" id="bookSearch" placeholder="Find a book, author or topic..." autocomplete="off">
+          </div>
+          <select id="bookSort" aria-label="Sort books">
+            <option value="recommended">Recommended</option>
+            <option value="title">Title A–Z</option>
+            <option value="author">Author A–Z</option>
+            <option value="newest">Recently added</option>
+          </select>
+        </div>
+
+        <div class="reading-categories" id="bookCategories">
+          <button class="reading-category active" data-category="all">All books</button>
+          <button class="reading-category" data-category="intimacy">Intimacy & Sexuality</button>
+          <button class="reading-category" data-category="relationships">Psychology & Relationships</button>
+          <button class="reading-category" data-category="comics">Comics & Graphic Novels</button>
+          <button class="reading-category" data-category="finance">Building Wealth Together</button>
+          <button class="reading-category" data-category="growth">Personal Growth</button>
+          <button class="reading-category" data-category="custom">Our Added Books</button>
+        </div>
+
+        <div class="reading-status-toolbar">
+          <span>Reading status:</span>
+          <button class="reading-status-filter active" data-status="all">All</button>
+          <button class="reading-status-filter" data-status="want">Want to read</button>
+          <button class="reading-status-filter" data-status="reading">Reading</button>
+          <button class="reading-status-filter" data-status="completed">Completed</button>
+        </div>
+
+        <div class="reading-results-heading">
+          <span id="libraryResultsCount">Preparing our collection...</span>
+          <span>Curated for Simon & Leslie</span>
+        </div>
+
+        <div class="reading-books-grid" id="booksGrid">
+          <div class="reading-loading">
+            <div class="reading-spinner"></div>
+            <p>Opening our little library...</p>
+          </div>
+        </div>
+
+        <div class="reading-empty hidden" id="libraryEmpty">
+          <div class="reading-empty-icon">▤</div>
+          <h3>No books found.</h3>
+          <p>Nothing matches this search yet. Try another category or reset your filters.</p>
+          <button class="reading-primary-button" id="emptyResetFilters">Reset filters</button>
+        </div>
+      </section>
+
+      <!-- READING GOAL -->
+      <section class="reading-goal-section">
+        <div class="reading-goal-card">
+          <div class="reading-goal-copy">
+            <span class="reading-section-eyebrow">OUR LITTLE CHALLENGE</span>
+            <h2>12 books. A thousand new ideas.</h2>
+            <p>Let's make time for learning, sharing thoughts and discovering something new together.</p>
+          </div>
+          <div class="reading-goal-progress">
+            <div>
+              <strong id="goalCompleted">0</strong>
+              <span>/</span>
+              <strong id="goalTarget">12</strong>
+            </div>
+            <small>BOOKS COMPLETED</small>
+            <div class="reading-goal-track">
+              <div id="readingGoalFill"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="reading-footer">
+        <p>Our story is still being written. ♥</p>
+      </footer>
+    </main>
+  </div>
+
+  <!-- ADD BOOK MODAL -->
+  <div class="reading-modal" id="addBookModal">
+    <div class="reading-modal-backdrop" id="closeAddBookBackdrop"></div>
+    <div class="reading-modal-content">
+      <div class="reading-modal-heading">
+        <div>
+          <span class="reading-section-eyebrow">EXPAND OUR LIBRARY</span>
+          <h2>Add a new book.</h2>
+          <p>Every good collection begins with a new discovery.</p>
+        </div>
+        <button class="reading-modal-close" id="closeAddBook" aria-label="Close">×</button>
+      </div>
+
+      <form id="addBookForm">
+        <label for="newBookTitle">Book title *</label>
+        <input type="text" id="newBookTitle" placeholder="Enter the book title" required>
+
+        <label for="newBookAuthor">Author *</label>
+        <input type="text" id="newBookAuthor" placeholder="Enter the author's name" required>
+
+        <div class="reading-form-row">
+          <div>
+            <label for="newBookCategory">Category *</label>
+            <select id="newBookCategory" required>
+              <option value="">Choose category</option>
+              <option value="intimacy">Intimacy & Sexuality (18+)</option>
+              <option value="relationships">Psychology & Relationships</option>
+              <option value="comics">Comics & Graphic Novels</option>
+              <option value="finance">Building Wealth Together</option>
+              <option value="growth">Personal Growth</option>
+            </select>
+          </div>
+          <div>
+            <label for="newBookStatus">Reading status</label>
+            <select id="newBookStatus">
+              <option value="want">Want to read</option>
+              <option value="reading">Currently reading</option>
+              <option value="completed">Completed</option>
+            </select>
+          </div>
+        </div>
+
+        <label>Book cover</label>
+        <div class="reading-cover-upload" id="coverUploadArea">
+          <input type="file" id="newBookCover" accept="image/jpeg,image/png,image/webp" hidden>
+          <div id="coverPlaceholder">
+            <span>＋</span>
+            <strong>Choose a book cover</strong>
+            <small>Upload an image from your device</small>
+          </div>
+          <img src="" alt="Book cover preview" id="coverPreview" class="hidden">
+        </div>
+
+        <button type="button" class="reading-remove-cover hidden" id="removeCover">Remove cover</button>
+
+        <label for="newBookDescription">Book description</label>
+        <textarea id="newBookDescription" rows="4" placeholder="What is this book about? Why should we read it?"></textarea>
+
+        <label for="newBookPriority">Reading priority</label>
+        <select id="newBookPriority">
+          <option value="normal">Normal</option>
+          <option value="high">High priority</option>
+          <option value="must-read">Must read together</option>
+        </select>
+
+        <div class="reading-modal-actions">
+          <button type="button" class="reading-cancel-button" id="cancelAddBook">Cancel</button>
+          <button type="submit" class="reading-save-button">Add to our library ♥</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- BOOK DETAILS MODAL -->
+  <div class="reading-modal" id="bookDetailsModal">
+    <div class="reading-modal-backdrop" id="closeBookDetailsBackdrop"></div>
+    <div class="reading-modal-content reading-details-content">
+      <button class="reading-modal-close" id="closeBookDetails" aria-label="Close">×</button>
+      <div id="bookDetailsContent"></div>
+    </div>
+  </div>
+
+  <!-- DELETE CONFIRMATION -->
+  <div class="reading-modal" id="deleteBookModal">
+    <div class="reading-modal-backdrop" id="closeDeleteBackdrop"></div>
+    <div class="reading-modal-content reading-confirmation">
+      <span class="reading-confirmation-icon">!</span>
+      <h2>Remove this book?</h2>
+      <p>Are you sure you want to remove this book from our shared library?</p>
+      <div class="reading-modal-actions">
+        <button type="button" class="reading-cancel-button" id="cancelDeleteBook">Keep book</button>
+        <button type="button" class="reading-delete-button" id="confirmDeleteBook">Delete book</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- READER PANEL -->
+  <section class="book-reader" id="bookReader" aria-hidden="true">
+    <header class="book-reader-header">
+      <button type="button" class="reader-close-button" id="closeReader" aria-label="Close reader">← Back to library</button>
+      <div class="reader-book-heading">
+        <strong id="readerBookTitle">Book title</strong>
+        <small id="readerBookAuthor">By Seymoh</small>
+      </div>
+      <div class="reader-controls">
+        <button type="button" id="readerFontDecrease" aria-label="Decrease text size">A−</button>
+        <button type="button" id="readerFontIncrease" aria-label="Increase text size">A+</button>
+      </div>
+    </header>
+
+    <div class="book-reader-body">
+      <aside class="reader-sidebar">
+        <span class="reader-sidebar-label">CONTENTS</span>
+        <nav id="readerContents" aria-label="Book chapters"></nav>
+      </aside>
+
+      <article class="reader-page" id="readerPage">
+        <div class="reader-page-content" id="readerContent"></div>
+      </article>
+    </div>
+
+    <footer class="book-reader-footer">
+      <button type="button" id="readerPrevious">Previous chapter</button>
+      <div class="reader-progress-wrap">
+        <span id="readerProgressText">Chapter 1</span>
+        <progress id="readerProgress" value="1" max="3"></progress>
+      </div>
+      <button type="button" id="readerNext">Next chapter</button>
+      <button type="button" id="readerFinish" class="reader-finish-button">Finish book</button>
+    </footer>
+  </section>
+
+  <div class="reading-toast" id="readingToast" role="status" aria-live="polite"></div>
+
+  <!-- SCRIPTS -->
+  
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/config.js"></script>
+<script src="../js/auth-guard.js"></script>
+<script src="../js/main.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/reading.js"></script>
+</body>
+</html>

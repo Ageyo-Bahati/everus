@@ -1,0 +1,717 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Little World | EverUs</title>
+    <meta name="description" content="A beautiful little world made for Simon and Leslie. Our memories, music, games, dreams and forever.">
+    <meta name="theme-color" content="#fff9f5">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Prevent dashboard content flashing before authentication -->
+    <script>
+        document.documentElement.style.visibility = "hidden";
+    </script>
+</head>
+
+<body class="dashboard-page">
+
+    <!-- MOBILE OVERLAY -->
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+
+    <!-- SIDEBAR NAVIGATION -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-brand">
+            <a href="dashboard.html">
+                ever<span>us</span>
+                <small>OUR LITTLE WORLD</small>
+            </a>
+        </div>
+
+        <div class="sidebar-couple">
+            <div class="couple-avatar">
+                S <span>♥</span> L
+            </div>
+
+            <p>Simon & Leslie</p>
+            <small>Two hearts, one story.</small>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <span class="nav-label">OUR WORLD</span>
+
+            <a href="dashboard.html">
+                <span class="nav-icon">⌂</span>
+                <span>Our Home</span>
+            </a>
+
+            <a href="pages/our-story.html">
+                <span class="nav-icon">♡</span>
+                <span>Our Story</span>
+            </a>
+
+            <a href="pages/memory.html">
+                <span class="nav-icon">▧</span>
+                <span>Memories</span>
+            </a>
+
+            <a href="pages/calendar.html">
+                <span class="nav-icon">▦</span>
+                <span>Our Calendar</span>
+            </a>
+
+            <a href="pages/journal.html">
+                <span class="nav-icon">✎</span>
+                <span>Our Journal</span>
+            </a>
+
+            <a href="pages/dreams.html">
+                <span class="nav-icon">☆</span>
+                <span>Our Dreams</span>
+            </a>
+
+            <a href="pages/activities.html">
+                <span class="nav-icon">☼</span>
+                <span>Daily Activities</span>
+            </a>
+
+            <span class="nav-label">OUR CONNECTION</span>
+
+            <a href="pages/music.html">
+                <span class="nav-icon">♫</span>
+                <span>Music Room</span>
+            </a>
+
+            <a href="pages/games.html">
+                <span class="nav-icon">♟</span>
+                <span>Our Games</span>
+            </a>
+
+            <a href="pages/reading.html">
+                <span class="nav-icon">▤</span>
+                <span>Reading Corner</span>
+            </a>
+
+            <a href="pages/agreements.html">
+                <span class="nav-icon">♧</span>
+                <span>Little Promises</span>
+            </a>
+
+            <a href="pages/love-notes.html">
+                <span class="nav-icon">✉</span>
+                <span>Love Letters</span>
+            </a>
+
+            <a href="pages/reasons.html">
+                <span class="nav-icon">♥</span>
+                <span>Reasons I Love You</span>
+            </a>
+
+            <span class="nav-label">PERSONALISE</span>
+
+            <a href="pages/settings.html">
+                <span class="nav-icon">⚙</span>
+                <span>Settings</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-footer">
+            <span>Made with love</span>
+            <strong>Simon ♥ Leslie</strong>
+        </div>
+
+    </aside>
+
+    <!-- MAIN DASHBOARD -->
+    <main class="dashboard-main">
+
+        <!-- TOP NAVIGATION -->
+        <header class="dashboard-topbar">
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+            >
+                ☰
+            </button>
+
+            <div class="topbar-breadcrumb">
+                <span>EverUs</span>
+                <span>/</span>
+                <strong>Our Home</strong>
+            </div>
+
+            <div class="topbar-actions">
+
+                <div class="today-date" id="todayDate">
+                    Our special little day
+                </div>
+
+                <a href="pages/settings.html" class="topbar-profile" aria-label="Settings">
+                    S <span>♥</span>
+                </a>
+
+            </div>
+
+        </header>
+
+        <!-- WELCOME HERO -->
+        <section class="welcome-section">
+
+            <div class="welcome-content">
+
+                <span class="welcome-eyebrow">
+                    WELCOME TO OUR LITTLE WORLD
+                </span>
+
+                <h1>
+                    Hello, <em>my love.</em>
+                </h1>
+
+                <p class="welcome-names">
+                    Simon <span>♥</span> Leslie
+                </p>
+
+                <p class="welcome-description">
+                    A little place for our love, our laughter,
+                    our memories and all the beautiful things
+                    we're yet to experience together.
+                </p>
+
+                <a href="pages/memory.html" class="welcome-button">
+                    Explore our world
+                    <span>→</span>
+                </a>
+
+            </div>
+
+            <div class="welcome-decoration">
+
+                <div class="welcome-orbit orbit-one"></div>
+                <div class="welcome-orbit orbit-two"></div>
+
+                <div class="welcome-heart">
+                    <span>♥</span>
+                </div>
+
+                <div class="welcome-decoration-caption">
+                    OUR LOVE. OUR FOREVER.
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- RELATIONSHIP OVERVIEW -->
+        <section class="relationship-overview">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-eyebrow">A LITTLE BIT OF FOREVER</span>
+                    <h2>Our journey together</h2>
+                </div>
+            </div>
+
+            <div class="relationship-card">
+
+                <div class="journey-icon">∞</div>
+
+                <div class="journey-information">
+
+                    <span>EVERY MOMENT COUNTS</span>
+
+                    <h3 id="daysTogether">
+                        Our story keeps growing
+                    </h3>
+
+                    <p id="journeyMessage">
+                        Every day is another beautiful page in our story.
+                    </p>
+
+                </div>
+
+                <div class="journey-date">
+                    <span>OUR JOURNEY</span>
+                    <strong id="relationshipStartDate">
+                        Forever begins here
+                    </strong>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- TODAY'S LOVE NOTE -->
+        <section class="love-note-section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-eyebrow">A LITTLE REMINDER</span>
+                    <h2>Today's love note</h2>
+                </div>
+
+                <span class="section-decoration">♥</span>
+            </div>
+
+            <div class="daily-love-card">
+
+                <div class="love-note-decoration">“</div>
+
+                <div class="daily-love-content">
+
+                    <span>A MESSAGE FOR MY FAVOURITE PERSON</span>
+
+                    <p id="dailyLoveMessage">
+                        In a world full of beautiful things,
+                        you will always be my favourite.
+                        Thank you for being you, my love.
+                    </p>
+
+                    <div class="love-note-signature">
+                        Forever yours, Simon.
+                    </div>
+
+                </div>
+
+                <div class="love-note-footer">
+                    <span>MADE WITH LOVE</span>
+                    <span>SIMON ♥ LESLIE</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SPECIAL DATES -->
+        <section class="special-dates-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-eyebrow">DATES WORTH CELEBRATING</span>
+                    <h2>Our special dates</h2>
+                </div>
+
+                <a href="pages/calendar.html" class="section-link">
+                    View calendar →
+                </a>
+
+            </div>
+
+            <div class="special-dates-grid">
+
+                <article class="special-date-card birthday-card">
+
+                    <div class="date-icon">🎂</div>
+
+                    <div class="date-information">
+                        <span>SIMON'S BIRTHDAY</span>
+                        <h3>17 July</h3>
+                        <p class="date-countdown" data-date="2027-07-17">
+                            Birthday celebration
+                        </p>
+                    </div>
+
+                    <span class="date-heart">♥</span>
+
+                </article>
+
+                <article class="special-date-card birthday-card">
+
+                    <div class="date-icon">🎂</div>
+
+                    <div class="date-information">
+                        <span>LESLIE'S BIRTHDAY</span>
+                        <h3>12 October</h3>
+                        <p class="date-countdown" data-date="2027-10-12">
+                            Birthday celebration
+                        </p>
+                    </div>
+
+                    <span class="date-heart">♥</span>
+
+                </article>
+
+                <!-- ANNIVERSARY COUNTDOWN -->
+                <article class="special-date-card anniversary-card">
+
+                    <div class="date-icon">∞</div>
+
+                    <div class="date-information">
+                        <span>OUR ANNIVERSARY</span>
+                        <h3>1 July</h3>
+                        <p class="date-countdown" id="anniversaryCountdown">
+                            Counting down to our special day ❤️
+                        </p>
+                    </div>
+
+                    <span class="date-heart">♥</span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- OUR LITTLE WORLD -->
+        <section class="little-world-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-eyebrow">EVERYTHING THAT MAKES US, US</span>
+                    <h2>Our little world</h2>
+                    <p>All our favourite things, together in one place.</p>
+                </div>
+
+            </div>
+
+            <div class="world-grid">
+
+                <a href="pages/memory.html" class="world-card memories-card">
+                    <div class="world-card-icon">▧</div>
+                    <div class="world-card-content">
+                        <span>OUR COLLECTION</span>
+                        <h3>Memories</h3>
+                        <p>Our photos, videos, albums and unforgettable moments.</p>
+                    </div>
+                    <span class="world-card-arrow">→</span>
+                </a>
+
+                <a href="pages/music.html" class="world-card music-card">
+                    <div class="world-card-icon">♫</div>
+                    <div class="world-card-content">
+                        <span>OUR SOUNDTRACK</span>
+                        <h3>Music Room</h3>
+                        <p>Songs, playlists, dedications and listening together.</p>
+                    </div>
+                    <span class="world-card-arrow">→</span>
+                </a>
+
+                <a href="pages/games.html" class="world-card games-card">
+                    <div class="world-card-icon">♟</div>
+                    <div class="world-card-content">
+                        <span>LET'S HAVE FUN</span>
+                        <h3>Our Games</h3>
+                        <p>Love quizzes, challenges, strategy and playful competition.</p>
+                    </div>
+                    <span class="world-card-arrow">→</span>
+                </a>
+
+                <a href="pages/our-story.html" class="world-card story-card">
+                    <div class="world-card-icon">♡</div>
+                    <div class="world-card-content">
+                        <span>CHAPTERS OF US</span>
+                        <h3>Our Story</h3>
+                        <p>Our beginning, our journey and everything ahead.</p>
+                    </div>
+                    <span class="world-card-arrow">→</span>
+                </a>
+
+                <a href="pages/calendar.html" class="world-card calendar-card">
+                    <div class="world-card-icon">▦</div>
+                    <div class="world-card-content">
+                        <span>NEVER FORGET</span>
+                        <h3>Our Calendar</h3>
+                        <p>Birthdays, anniversaries, plans and reminders.</p>
+                    </div>
+                    <span class="world-card-arrow">→</span>
+                </a>
+
+                <a href="pages/journal.html" class="world-card journal-card">
+                    <div class="world-card-icon">✎</div>
+                    <div class="world-card-content">
+                        <span>WORDS FROM OUR HEARTS</span>
+                        <h3>Our Journal</h3>
+                        <p>Thoughts, daily reflections and shared experiences.</p>
+                    </div>
+                    <span class="world-card-arrow">→</span>
+                </a>
+
+                <a href="pages/dreams.html" class="world-card dreams-card">
+                    <div class="world-card-icon">☆</div>
+                    <div class="world-card-content">
+                        <span>BUILDING OUR FUTURE</span>
+                        <h3>Our Dreams</h3>
+                        <p>Goals, plans, adventures and milestones.</p>
+                    </div>
+                    <span class="world-card-arrow">→</span>
+                </a>
+
+                <a href="pages/activities.html" class="world-card activities-card">
+                    <div class="world-card-icon">☼</div>
+                    <div class="world-card-content">
+                        <span>EVERYDAY CONNECTION</span>
+                        <h3>Daily Activities</h3>
+                        <p>Little challenges and things we can do together.</p>
+                    </div>
+                    <span class="world-card-arrow">→</span>
+                </a>
+
+                <a href="pages/reading.html" class="world-card reading-card">
+                    <div class="world-card-icon">▤</div>
+                    <div class="world-card-content">
+                        <span>STORIES FOR TWO</span>
+                        <h3>Reading Corner</h3>
+                        <p>Romantic stories, chapters and beautiful adventures.</p>
+                    </div>
+                    <span class="world-card-arrow">→</span>
+                </a>
+
+                <a href="pages/agreements.html" class="world-card promises-card">
+                    <div class="world-card-icon">♧</div>
+                    <div class="world-card-content">
+                        <span>WHAT WE BELIEVE IN</span>
+                        <h3>Little Promises</h3>
+                        <p>Our agreements, commitments and relationship values.</p>
+                    </div>
+                    <span class="world-card-arrow">→</span>
+                </a>
+
+                <a href="pages/love-notes.html" class="world-card letters-card">
+                    <div class="world-card-icon">✉</div>
+                    <div class="world-card-content">
+                        <span>WORDS OF AFFECTION</span>
+                        <h3>Love Letters</h3>
+                        <p>Sweet messages, letters and surprises for each other.</p>
+                    </div>
+                    <span class="world-card-arrow">→</span>
+                </a>
+
+                <a href="pages/reasons.html" class="world-card reasons-card">
+                    <div class="world-card-icon">♥</div>
+                    <div class="world-card-content">
+                        <span>A THOUSAND LITTLE THINGS</span>
+                        <h3>Reasons I Love You</h3>
+                        <p>All the little and big reasons we adore each other.</p>
+                    </div>
+                    <span class="world-card-arrow">→</span>
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- RECENTLY SHARED -->
+        <section class="recently-shared-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-eyebrow">LITTLE THINGS WE SHARE</span>
+                    <h2>Recently shared</h2>
+                    <p>A glimpse of what's happening in our world.</p>
+                </div>
+
+                <a href="pages/activities.html" class="section-link">
+                    See everything →
+                </a>
+
+            </div>
+
+            <div class="recent-shared-grid">
+
+                <article class="recent-shared-card">
+                    <div class="recent-icon">▧</div>
+                    <div>
+                        <span>MEMORIES</span>
+                        <h3>Our latest moments</h3>
+                        <p id="recentMemory">Our next beautiful memory belongs here.</p>
+                    </div>
+                </article>
+
+                <article class="recent-shared-card">
+                    <div class="recent-icon">✉</div>
+                    <div>
+                        <span>LOVE NOTES</span>
+                        <h3>A message from the heart</h3>
+                        <p id="recentLoveNote">A sweet message waiting to be shared.</p>
+                    </div>
+                </article>
+
+                <article class="recent-shared-card">
+                    <div class="recent-icon">♫</div>
+                    <div>
+                        <span>MUSIC</span>
+                        <h3>Our latest song</h3>
+                        <p id="recentSong">Our soundtrack is waiting to be written.</p>
+                    </div>
+                </article>
+
+                <article class="recent-shared-card">
+                    <div class="recent-icon">♟</div>
+                    <div>
+                        <span>GAMES</span>
+                        <h3>Our latest game</h3>
+                        <p id="recentGame">Who will win our next little competition?</p>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- OUR DREAMS AND PLANS -->
+        <section class="goals-overview-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-eyebrow">DREAMING TOGETHER</span>
+                    <h2>Our dreams and plans</h2>
+                </div>
+
+                <a href="pages/dreams.html" class="section-link">
+                    View our dreams →
+                </a>
+
+            </div>
+
+            <div class="goals-overview-card">
+
+                <div class="goals-overview-icon">☆</div>
+
+                <div class="goals-overview-content">
+
+                    <h3>A future we're building together</h3>
+
+                    <p>
+                        Every little plan, every shared dream,
+                        every milestone. Let's make our future beautiful.
+                    </p>
+
+                    <div class="goals-progress-track">
+                        <div class="goals-progress-fill" id="goalsProgress"></div>
+                    </div>
+
+                    <span id="goalsProgressLabel">
+                        Our next adventure starts here.
+                    </span>
+
+                </div>
+
+                <a href="pages/dreams.html" class="goals-action">
+                    Explore →
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- DAILY CONNECTION -->
+        <section class="daily-connection-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-eyebrow">A MOMENT FOR US</span>
+                    <h2>Our daily connection</h2>
+                    <p>Little things that keep two hearts close.</p>
+                </div>
+
+            </div>
+
+            <div class="daily-connection-grid">
+
+                <article class="connection-card">
+                    <div class="connection-card-icon">♡</div>
+                    <span>HOW ARE YOU FEELING?</span>
+                    <h3>Our daily mood</h3>
+                    <p>
+                        Share how your day is going and check in
+                        with each other.
+                    </p>
+                    <a href="pages/activities.html">Check in together →</a>
+                </article>
+
+                <article class="connection-card">
+                    <div class="connection-card-icon">✧</div>
+                    <span>ONE LITTLE CHALLENGE</span>
+                    <h3>Today's love challenge</h3>
+                    <p id="dailyChallenge">
+                        Tell each other one thing you appreciate
+                        about the other person.
+                    </p>
+                    <a href="pages/activities.html">Discover activities →</a>
+                </article>
+
+                <article class="connection-card">
+                    <div class="connection-card-icon">✉</div>
+                    <span>A LITTLE SURPRISE</span>
+                    <h3>Send some love</h3>
+                    <p>
+                        Make your partner smile with a sweet
+                        message or a little letter.
+                    </p>
+                    <a href="pages/love-notes.html">Write a love note →</a>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- FUTURE TOGETHER -->
+        <section class="forever-section">
+
+            <div class="forever-decoration">♥</div>
+
+            <span>OUR LOVE. OUR LAUGHTER. OUR FOREVER.</span>
+
+            <h2>
+                The best part of our story<br>
+                is still being written.
+            </h2>
+
+            <p>
+                Here's to every memory we've made,
+                every dream we're chasing and every
+                beautiful day still waiting for us.
+            </p>
+
+            <div class="forever-signature">
+                Forever yours, Simon.
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="dashboard-footer">
+
+            <div>
+                <strong>everus</strong>
+                <p>Our love. Our laughter. Our forever.</p>
+            </div>
+
+            <span>Made with ♥ for Simon & Leslie</span>
+
+        </footer>
+
+    </main>
+
+    <!-- SUPABASE AUTHENTICATION -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/config.js"></script>
+    <script src="js/auth-guard.js"></script>
+
+    <!-- EXISTING JAVASCRIPT -->
+    <script src="js/main.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,569 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Sweet Match | EverUs</title>
+  <meta name="description" content="A sweet little matching game for Simon and Leslie.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/memories.css">
+  <link rel="stylesheet" href="../css/sweet-match.css">
+
+<script>document.documentElement.style.visibility = 'hidden';</script>
+</head>
+
+<body>
+
+  <div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+      <div class="sidebar-brand">
+        <a href="../dashboard.html" class="brand-name">
+          Ever<span>Us</span><span class="brand-heart">♥</span>
+        </a>
+        <p>Our little world</p>
+      </div>
+
+      <div class="sidebar-couple">
+        <div class="couple-avatar">S <span>♥</span> L</div>
+        <div>
+          <strong>Simon & Leslie</strong>
+          <small>Two hearts, one story</small>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+
+        <p class="nav-heading">OUR SPACE</p>
+
+        <a href="../dashboard.html" class="nav-link">
+          <span>⌂</span> Dashboard
+        </a>
+
+        <a href="../pages/our-story.html" class="nav-link">
+          <span>♡</span> Our Story
+        </a>
+
+        <a href="../pages/memories.html" class="nav-link">
+          <span>▧</span> Memories
+        </a>
+
+        <a href="../pages/calendar.html" class="nav-link">
+          <span>▦</span> Our Calendar
+        </a>
+
+        <a href="../pages/journal.html" class="nav-link">
+          <span>✎</span> Our Journal
+        </a>
+
+        <a href="../pages/dreams.html" class="nav-link">
+          <span>☆</span> Our Dreams
+        </a>
+
+        <p class="nav-heading">OUR LITTLE WORLD</p>
+
+        <a href="../pages/activities.html" class="nav-link">
+          <span>♡</span> Daily Activities
+        </a>
+
+        <a href="../pages/music.html" class="nav-link">
+          <span>♫</span> Music Room
+        </a>
+
+        <a href="../pages/games.html" class="nav-link active">
+          <span>♧</span> Our Games
+        </a>
+
+        <a href="../pages/reading.html" class="nav-link">
+          <span>▤</span> Reading Corner
+        </a>
+
+        <a href="../pages/agreements.html" class="nav-link">
+          <span>∞</span> Little Promises
+        </a>
+
+        <a href="../pages/love-letters.html" class="nav-link">
+          <span>✉</span> Love Letters
+        </a>
+
+        <a href="../pages/reasons.html" class="nav-link">
+          <span>♥</span> Reasons I Love You
+        </a>
+
+      </nav>
+
+      <div class="sidebar-bottom">
+        <a href="../pages/settings.html" class="nav-link">
+          <span>⚙</span> Settings
+        </a>
+        <p>Made with love, for us. ♥</p>
+      </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content memories-main">
+
+      <!-- TOPBAR -->
+      <header class="topbar">
+
+        <button class="menu-toggle" id="menuToggle"
+          aria-label="Open navigation">☰</button>
+
+        <div class="topbar-label">
+          <span>OUR GAMES</span>
+          <small>Sweet Match</small>
+        </div>
+
+        <div class="topbar-heart">S <span>♥</span> L</div>
+
+      </header>
+
+      <!-- SWEET MATCH PAGE -->
+      <section class="sweet-page">
+
+        <div class="sweet-container">
+
+          <!-- INTRO -->
+          <div class="sweet-intro">
+
+            <a href="../pages/games.html" class="sweet-back-link">
+              <span>←</span> Back to Our Games
+            </a>
+
+            <span class="sweet-eyebrow">A LITTLE FUN FOR TWO</span>
+
+            <h1>Sweet <span>Match</span></h1>
+
+            <p>
+              Match the little things, create beautiful combinations
+              and collect points in this sweet little puzzle.
+            </p>
+
+          </div>
+
+          <!-- GAME MODE SELECTION -->
+          <section class="sweet-mode-section" id="sweetModeSection">
+
+            <div class="sweet-section-heading">
+              <span class="sweet-small-label">CHOOSE YOUR EXPERIENCE</span>
+              <h2>How would you like to play?</h2>
+              <p>A little solo fun or a friendly competition between two hearts.</p>
+            </div>
+
+            <div class="sweet-mode-grid">
+
+              <!-- SOLO -->
+              <article class="sweet-mode-card">
+
+                <div class="sweet-mode-icon solo-icon">
+                  <span>✦</span>
+                </div>
+
+                <span class="sweet-mode-label">PLAY AT YOUR OWN PACE</span>
+
+                <h3>Solo Practice</h3>
+
+                <p>
+                  Match the tiles, complete levels and beat your
+                  own high score.
+                </p>
+
+                <button class="sweet-mode-button" id="soloModeButton">
+                  Play Solo <span>→</span>
+                </button>
+
+              </article>
+
+              <!-- MULTIPLAYER -->
+              <article class="sweet-mode-card multiplayer-card">
+
+                <div class="sweet-mode-icon couple-icon">
+                  <span>♥</span>
+                </div>
+
+                <span class="sweet-mode-label">A LITTLE FRIENDLY COMPETITION</span>
+
+                <h3>Play Together</h3>
+
+                <p>
+                  Simon vs Leslie. Play from separate devices
+                  and discover who can score the most points.
+                </p>
+
+                <div class="sweet-online-label">
+                  <span class="sweet-status-dot"></span>
+                  ONLINE MULTIPLAYER
+                </div>
+
+                <button class="sweet-mode-button multiplayer-button"
+                  id="multiplayerModeButton">
+                  Play Together <span>→</span>
+                </button>
+
+              </article>
+
+            </div>
+
+          </section>
+
+          <!-- GAME SETUP -->
+          <section class="sweet-setup hidden" id="sweetSetup">
+
+            <div class="sweet-setup-heading">
+
+              <button class="sweet-back-button" id="backToModes">
+                ← Game modes
+              </button>
+
+              <span class="sweet-small-label">GET READY</span>
+
+              <h2>Choose your difficulty</h2>
+
+              <p>Every level brings a new little challenge.</p>
+
+            </div>
+
+            <div class="sweet-difficulty-grid">
+
+              <label class="sweet-difficulty-option">
+                <input type="radio" name="sweetDifficulty"
+                  value="easy" checked>
+
+                <span class="sweet-difficulty-card">
+                  <span class="sweet-difficulty-number">01</span>
+                  <strong>Sweet & Easy</strong>
+                  <small>Relax and enjoy the game.</small>
+                </span>
+              </label>
+
+              <label class="sweet-difficulty-option">
+                <input type="radio" name="sweetDifficulty"
+                  value="medium">
+
+                <span class="sweet-difficulty-card">
+                  <span class="sweet-difficulty-number">02</span>
+                  <strong>Getting Tricky</strong>
+                  <small>A little more challenge.</small>
+                </span>
+              </label>
+
+              <label class="sweet-difficulty-option">
+                <input type="radio" name="sweetDifficulty"
+                  value="hard">
+
+                <span class="sweet-difficulty-card">
+                  <span class="sweet-difficulty-number">03</span>
+                  <strong>Extra Sweet</strong>
+                  <small>For the serious players.</small>
+                </span>
+              </label>
+
+            </div>
+
+            <div class="sweet-setup-footer">
+
+              <p>Match three or more identical tiles to score points.</p>
+
+              <button class="sweet-primary-button" id="startSweetGame">
+                START PLAYING <span>→</span>
+              </button>
+
+            </div>
+
+          </section>
+
+          <!-- MULTIPLAYER LOBBY -->
+          <section class="sweet-lobby hidden" id="sweetLobby">
+
+            <button class="sweet-back-button" id="backFromLobby">
+              ← Game modes
+            </button>
+
+            <span class="sweet-small-label">TWO PLAYERS. ONE CHALLENGE.</span>
+
+            <h2>Let's play together</h2>
+
+            <p>
+              Simon and Leslie will each play on their own device.
+              Your scores will be compared once the game is connected.
+            </p>
+
+            <div class="sweet-player-grid">
+
+              <div class="sweet-player-card">
+                <span class="sweet-player-avatar">S</span>
+                <strong>Simon</strong>
+                <small>Player One</small>
+              </div>
+
+              <div class="sweet-vs">VS</div>
+
+              <div class="sweet-player-card">
+                <span class="sweet-player-avatar leslie-avatar">L</span>
+                <strong>Leslie</strong>
+                <small>Player Two</small>
+              </div>
+
+            </div>
+
+            <div class="sweet-lobby-notice">
+              <span class="sweet-notice-dot"></span>
+              Multiplayer connection will be activated with our
+              shared online game backend.
+            </div>
+
+            <button class="sweet-primary-button" id="startMultiplayerSetup">
+              CONTINUE <span>→</span>
+            </button>
+
+          </section>
+
+          <!-- ACTIVE GAME -->
+          <section class="sweet-game hidden" id="sweetGame">
+
+            <div class="sweet-game-header">
+
+              <div>
+                <span class="sweet-small-label" id="sweetGameModeLabel">
+                  SOLO PRACTICE
+                </span>
+
+                <h2>Make your matches</h2>
+
+                <p id="sweetGameInstruction">
+                  Swap neighbouring tiles to match three or more.
+                </p>
+              </div>
+
+              <button class="sweet-text-button" id="exitSweetGame">
+                Exit game
+              </button>
+
+            </div>
+
+            <!-- GAME STATS -->
+            <div class="sweet-stats">
+
+              <div class="sweet-stat">
+                <span>Score</span>
+                <strong id="sweetScore">0</strong>
+              </div>
+
+              <div class="sweet-stat">
+                <span>Moves left</span>
+                <strong id="sweetMoves">25</strong>
+              </div>
+
+              <div class="sweet-stat">
+                <span>Level</span>
+                <strong id="sweetLevel">1</strong>
+              </div>
+
+              <div class="sweet-stat">
+                <span>Target</span>
+                <strong id="sweetTarget">500</strong>
+              </div>
+
+            </div>
+
+            <!-- PROGRESS -->
+            <div class="sweet-progress-section">
+
+              <div class="sweet-progress-heading">
+                <span>Level progress</span>
+                <strong id="sweetProgressText">0 / 500</strong>
+              </div>
+
+              <div class="sweet-progress-track">
+                <div class="sweet-progress-fill" id="sweetProgressFill"></div>
+              </div>
+
+            </div>
+
+            <!-- GAME BOARD -->
+            <div class="sweet-board-wrapper">
+
+              <div class="sweet-board-heading">
+                <span>YOUR LITTLE PUZZLE</span>
+                <span id="sweetBoardStatus">Match three or more</span>
+              </div>
+
+              <div class="sweet-board"
+                id="sweetBoard"
+                role="grid"
+                aria-label="Sweet Match puzzle board">
+              </div>
+
+            </div>
+
+            <!-- GAME FOOTER -->
+            <div class="sweet-game-footer">
+
+              <p>
+                A little patience, a little strategy and lots of sweet matches.
+              </p>
+
+              <button class="sweet-secondary-button" id="restartSweetGame">
+                Restart level
+              </button>
+
+            </div>
+
+          </section>
+
+          <!-- LEVEL COMPLETE -->
+          <section class="sweet-complete hidden" id="sweetComplete">
+
+            <div class="sweet-complete-content">
+
+              <span class="sweet-small-label">LEVEL COMPLETED</span>
+
+              <div class="sweet-complete-icon">✦</div>
+
+              <h2>Sweet success!</h2>
+
+              <p>
+                You did it. Every little match brought you closer
+                to the next challenge.
+              </p>
+
+              <div class="sweet-results">
+
+                <div class="sweet-result">
+                  <span>Your score</span>
+                  <strong id="sweetFinalScore">0</strong>
+                </div>
+
+                <div class="sweet-result">
+                  <span>Moves used</span>
+                  <strong id="sweetFinalMoves">0</strong>
+                </div>
+
+                <div class="sweet-result">
+                  <span>Level</span>
+                  <strong id="sweetFinalLevel">1</strong>
+                </div>
+
+              </div>
+
+              <div class="sweet-complete-actions">
+
+                <button class="sweet-primary-button" id="nextSweetLevel">
+                  NEXT LEVEL <span>→</span>
+                </button>
+
+                <button class="sweet-secondary-button" id="replaySweetGame">
+                  Play Again
+                </button>
+
+              </div>
+
+            </div>
+
+          </section>
+
+          <!-- GAME OVER -->
+          <section class="sweet-game-over hidden" id="sweetGameOver">
+
+            <div class="sweet-game-over-content">
+
+              <span class="sweet-small-label">END OF THIS ROUND</span>
+
+              <h2>Good try!</h2>
+
+              <p>
+                Every little challenge makes you better.
+                Ready to give it another go?
+              </p>
+
+              <div class="sweet-results">
+
+                <div class="sweet-result">
+                  <span>Final score</span>
+                  <strong id="sweetOverScore">0</strong>
+                </div>
+
+                <div class="sweet-result">
+                  <span>Target score</span>
+                  <strong id="sweetOverTarget">500</strong>
+                </div>
+
+              </div>
+
+              <div class="sweet-complete-actions">
+
+                <button class="sweet-primary-button" id="trySweetAgain">
+                  TRY AGAIN <span>→</span>
+                </button>
+
+                <button class="sweet-secondary-button" id="sweetOverHome">
+                  Game modes
+                </button>
+
+              </div>
+
+            </div>
+
+          </section>
+
+        </div>
+
+      </section>
+
+    </main>
+
+  </div>
+
+  <!-- EXIT CONFIRMATION -->
+  <div class="sweet-modal hidden" id="sweetExitModal">
+
+    <div class="sweet-modal-backdrop" id="sweetExitBackdrop"></div>
+
+    <div class="sweet-modal-content">
+
+      <span class="sweet-small-label">LEAVING SO SOON?</span>
+
+      <h2>End this round?</h2>
+
+      <p>Your current progress will be lost if you leave.</p>
+
+      <div class="sweet-modal-actions">
+
+        <button class="sweet-secondary-button" id="cancelSweetExit">
+          Keep Playing
+        </button>
+
+        <button class="sweet-danger-button" id="confirmSweetExit">
+          Exit Game
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- SHARED SCRIPTS -->
+  
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/config.js"></script>
+<script src="../js/auth-guard.js"></script>
+<script src="../js/main.js"></script>
+  <script src="../js/navigation.js"></script>
+
+  <!-- GAME SCRIPT -->
+  <script src="../js/games/sweet-match.js"></script>
+
+</body>
+</html>

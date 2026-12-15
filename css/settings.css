@@ -1,0 +1,1121 @@
+
+/* =========================================
+   EVERUS SETTINGS
+   Page-specific styles only
+========================================= */
+
+.settings-main {
+    min-width: 0;
+}
+
+.settings-page {
+    --settings-plum: #593b48;
+    --settings-deep: #241321;
+    --settings-rose: #f4bfcb;
+    --settings-blush: #f8e8e9;
+    --settings-ivory: #fff9f5;
+    --settings-muted: #8b7b82;
+    --settings-border: #eee3e5;
+
+    position: relative;
+    isolation: isolate;
+    width: 100%;
+    min-height: 100vh;
+    padding: 42px clamp(20px, 5vw, 64px) 65px;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 94% 4%, rgba(244, 191, 203, .22), transparent 27%),
+        radial-gradient(circle at 3% 40%, rgba(89, 59, 72, .045), transparent 30%),
+        #fffaf8;
+    color: #332832;
+    font-family: "DM Sans", sans-serif;
+}
+
+.settings-page *,
+.settings-page *::before,
+.settings-page *::after {
+    box-sizing: border-box;
+}
+
+.settings-page button,
+.settings-page input {
+    font: inherit;
+}
+
+.settings-welcome {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 220px;
+    padding: 38px 45px;
+    margin-bottom: 34px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 22px;
+    background:
+        radial-gradient(circle at 85% 30%, rgba(244,191,203,.17), transparent 27%),
+        linear-gradient(120deg, #241321 0%, #493044 58%, #674653 100%);
+    color: #fff9f5;
+    box-shadow: 0 18px 45px rgba(48, 26, 43, .12);
+}
+
+.settings-welcome > div:first-child {
+    position: relative;
+    z-index: 2;
+    max-width: 590px;
+}
+
+.settings-eyebrow {
+    display: block;
+    margin-bottom: 13px;
+    color: #b47e91;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.3px;
+    line-height: 1.5;
+}
+
+.settings-welcome .settings-eyebrow {
+    color: #e9aebb;
+}
+
+.settings-welcome h1 {
+    margin: 0;
+    color: #fff9f5;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(34px, 5vw, 51px);
+    font-weight: 500;
+    line-height: 1.15;
+}
+
+.settings-welcome h1 em {
+    color: #f4bfcb;
+    font-weight: 500;
+}
+
+.settings-welcome p {
+    max-width: 480px;
+    margin: 15px 0 0;
+    color: rgba(255,249,245,.72);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.settings-welcome-decoration {
+    position: absolute;
+    top: 50%;
+    right: 8%;
+    width: 190px;
+    height: 190px;
+    transform: translateY(-50%);
+    opacity: .8;
+}
+
+.settings-orbit {
+    position: absolute;
+    inset: 12px;
+    border: 1px solid rgba(244,191,203,.35);
+    border-radius: 50%;
+}
+
+.orbit-two {
+    inset: 31px;
+    border-color: rgba(255,249,245,.2);
+}
+
+.settings-orbit-heart {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    color: #f4bfcb;
+    font-size: 48px;
+}
+
+.settings-layout {
+    display: grid;
+    grid-template-columns: 205px minmax(0, 1fr);
+    align-items: start;
+    gap: 32px;
+}
+
+.settings-side-nav {
+    position: sticky;
+    top: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 20px 12px;
+    border: 1px solid var(--settings-border);
+    border-radius: 16px;
+    background: rgba(255,255,255,.78);
+}
+
+.settings-side-label {
+    padding: 3px 11px 12px;
+    color: #a28f97;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.settings-side-link {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-height: 43px;
+    padding: 10px 12px;
+    border-radius: 9px;
+    color: #786a72;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background .2s ease, color .2s ease, transform .2s ease;
+}
+
+.settings-side-link span {
+    display: grid;
+    width: 20px;
+    place-items: center;
+    color: #a77a8b;
+    font-size: 16px;
+}
+
+.settings-side-link:hover {
+    transform: translateX(2px);
+    background: #fbf2f3;
+    color: var(--settings-plum);
+}
+
+.settings-side-link.active {
+    background: #f7e9ec;
+    color: var(--settings-plum);
+}
+
+.settings-content {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+    min-width: 0;
+}
+
+.settings-section {
+    scroll-margin-top: 25px;
+    padding: 28px 30px;
+    border: 1px solid var(--settings-border);
+    border-radius: 16px;
+    background: rgba(255,255,255,.9);
+    box-shadow: 0 8px 25px rgba(50, 31, 43, .035);
+    transition: padding .2s ease;
+}
+
+.settings-section-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.settings-section-heading .settings-eyebrow {
+    margin-bottom: 7px;
+}
+
+.settings-section-heading h2 {
+    margin: 0;
+    color: #392a35;
+    font-family: "Playfair Display", serif;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.settings-section-heading p {
+    margin: 7px 0 0;
+    color: var(--settings-muted);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.settings-section-icon {
+    display: grid;
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    border: 1px solid #f0dfe3;
+    border-radius: 50%;
+    background: #fff7f7;
+    color: #a66d82;
+    font-size: 20px;
+}
+
+.profile-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 27px 20px 23px;
+    border: 1px solid #f0e3e6;
+    border-radius: 13px;
+    background: linear-gradient(140deg, #fff9f7, #fbf0f2);
+    text-align: center;
+}
+
+.profile-couple-art {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.profile-initial {
+    display: grid;
+    width: 53px;
+    height: 53px;
+    place-items: center;
+    border: 1px solid rgba(89,59,72,.12);
+    border-radius: 50%;
+    background: #fff;
+    color: #593b48;
+    font-family: "Playfair Display", serif;
+    font-size: 23px;
+}
+
+.profile-heart {
+    color: #c47d91;
+    font-size: 17px;
+}
+
+.profile-names h3 {
+    margin: 15px 0 4px;
+    color: #382833;
+    font-family: "Playfair Display", serif;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.profile-names h3 span {
+    color: #bd8192;
+    font-style: italic;
+}
+
+.profile-names p {
+    margin: 0;
+    color: #93818a;
+    font-size: 11px;
+}
+
+.profile-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-top: 17px;
+    color: #987382;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.status-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #b77d90;
+}
+
+.settings-info-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    margin-top: 17px;
+    padding: 13px 15px;
+    border: 1px solid #f1e5e7;
+    border-radius: 10px;
+    background: #fffafa;
+}
+
+.info-note-icon {
+    display: grid;
+    flex: 0 0 19px;
+    width: 19px;
+    height: 19px;
+    place-items: center;
+    border: 1px solid #d9b7c1;
+    border-radius: 50%;
+    color: #a56e82;
+    font-family: Georgia, serif;
+    font-size: 11px;
+}
+
+.settings-info-note p {
+    margin: 0;
+    color: #8a7a82;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.setting-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: 67px;
+    padding: 13px 0;
+}
+
+.setting-copy {
+    min-width: 0;
+}
+
+.setting-copy strong,
+.reminder-time-box strong,
+.privacy-card strong {
+    display: block;
+    color: #493743;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.setting-copy p,
+.reminder-time-box p {
+    margin: 5px 0 0;
+    color: #96868d;
+    font-size: 11px;
+    line-height: 1.65;
+}
+
+.setting-divider {
+    height: 1px;
+    background: #f1e9eb;
+}
+
+.setting-switch {
+    position: relative;
+    display: inline-flex;
+    flex: 0 0 43px;
+    width: 43px;
+    height: 24px;
+    cursor: pointer;
+}
+
+.setting-switch input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+.switch-track {
+    position: absolute;
+    inset: 0;
+    border: 1px solid #e3d7dc;
+    border-radius: 30px;
+    background: #eee8eb;
+    transition: background .2s ease, border-color .2s ease;
+}
+
+.switch-track::before {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: white;
+    box-shadow: 0 1px 4px rgba(0,0,0,.15);
+    content: "";
+    transition: transform .2s ease;
+}
+
+.setting-switch input:checked + .switch-track {
+    border-color: #795263;
+    background: #795263;
+}
+
+.setting-switch input:checked + .switch-track::before {
+    transform: translateX(19px);
+}
+
+.setting-switch input:focus-visible + .switch-track {
+    outline: 3px solid rgba(164,111,131,.25);
+    outline-offset: 3px;
+}
+
+.setting-switch input:disabled + .switch-track {
+    opacity: .55;
+    cursor: not-allowed;
+}
+
+.reminder-time-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    margin-top: 17px;
+    padding: 17px;
+    border: 1px solid #f0e1e5;
+    border-radius: 11px;
+    background: #fff8f8;
+}
+
+.reminder-time-box input {
+    min-width: 112px;
+    padding: 9px 10px;
+    border: 1px solid #e8d8de;
+    border-radius: 8px;
+    outline: none;
+    background: #fff;
+    color: #593b48;
+    font-size: 12px;
+}
+
+.reminder-time-box input:focus {
+    border-color: #a8788b;
+    box-shadow: 0 0 0 3px rgba(168,120,139,.12);
+}
+
+.privacy-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 19px;
+    border: 1px solid #f0e1e5;
+    border-radius: 12px;
+    background: #fff8f8;
+}
+
+.privacy-icon {
+    display: grid;
+    flex: 0 0 37px;
+    width: 37px;
+    height: 37px;
+    place-items: center;
+    border-radius: 50%;
+    background: #f4e2e7;
+    color: #9b6378;
+    font-size: 17px;
+}
+
+.privacy-card p {
+    margin: 7px 0 0;
+    color: #8c7d84;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.privacy-row {
+    margin-top: 9px;
+}
+
+.settings-secondary-button {
+    flex: 0 0 auto;
+    padding: 9px 14px;
+    border: 1px solid #e7d6dc;
+    border-radius: 8px;
+    background: #fff;
+    color: #80596a;
+    font-size: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background .2s ease, border-color .2s ease;
+}
+
+.settings-secondary-button:hover {
+    border-color: #cba8b5;
+    background: #fff5f7;
+}
+
+.about-card {
+    padding: 29px 20px;
+    border: 1px solid rgba(255,255,255,.1);
+    border-radius: 13px;
+    background:
+        radial-gradient(circle at 80% 20%, rgba(244,191,203,.15), transparent 25%),
+        linear-gradient(130deg, #241321, #593b48);
+    color: #fff9f5;
+    text-align: center;
+}
+
+.about-brand {
+    font-family: "Playfair Display", serif;
+    font-size: 38px;
+    font-weight: 600;
+    letter-spacing: -1.5px;
+}
+
+.about-brand span {
+    color: #f4bfcb;
+}
+
+.about-brand i {
+    margin-left: 4px;
+    color: #e6a4b5;
+    font-size: 17px;
+    font-style: normal;
+    vertical-align: top;
+}
+
+.about-tagline {
+    margin: 5px 0 0;
+    color: rgba(255,249,245,.68);
+    font-size: 11px;
+    letter-spacing: .4px;
+}
+
+.about-rule {
+    width: 45px;
+    height: 1px;
+    margin: 20px auto;
+    background: rgba(244,191,203,.6);
+}
+
+.about-dedication {
+    margin: 0;
+    color: #f4dce2;
+    font-family: "Playfair Display", serif;
+    font-size: 16px;
+    font-style: italic;
+}
+
+.about-version {
+    display: block;
+    margin-top: 22px;
+    color: rgba(255,249,245,.42);
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.settings-save-area {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px 2px 0;
+}
+
+.settings-save-area p {
+    margin: 0;
+    color: #96868d;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.settings-save-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    min-height: 45px;
+    padding: 0 19px;
+    border: 0;
+    border-radius: 9px;
+    background: #593b48;
+    color: #fff9f5;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background .2s ease, transform .2s ease;
+}
+
+.settings-save-button:hover {
+    transform: translateY(-2px);
+    background: #704c5c;
+}
+
+.settings-save-button span {
+    font-size: 16px;
+}
+
+.settings-page.is-compact .settings-content {
+    gap: 13px;
+}
+
+.settings-page.is-compact .settings-section {
+    padding-top: 21px;
+    padding-bottom: 21px;
+}
+
+.settings-page.effects-off {
+    background: #fffaf8;
+}
+
+.settings-page.reduced-motion *,
+.settings-page.reduced-motion *::before,
+.settings-page.reduced-motion *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+}
+
+@media (max-width: 1000px) {
+    .settings-layout {
+        grid-template-columns: 175px minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .settings-welcome-decoration {
+        right: 4%;
+        transform: translateY(-50%) scale(.8);
+    }
+}
+
+@media (max-width: 760px) {
+    .settings-page {
+        padding: 25px 17px 42px;
+    }
+
+    .settings-welcome {
+        min-height: 190px;
+        padding: 28px 25px;
+        margin-bottom: 23px;
+    }
+
+    .settings-welcome-decoration {
+        right: -35px;
+        opacity: .45;
+        transform: translateY(-50%) scale(.7);
+    }
+
+    .settings-welcome > div:first-child {
+        max-width: 90%;
+    }
+
+    .settings-layout {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .settings-side-nav {
+        position: static;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 5px;
+        padding: 13px;
+    }
+
+    .settings-side-label {
+        grid-column: 1 / -1;
+        padding-bottom: 5px;
+    }
+
+    .settings-side-link {
+        min-height: 40px;
+        padding: 8px;
+        font-size: 11px;
+    }
+
+    .settings-section {
+        padding: 23px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .settings-welcome {
+        min-height: 180px;
+        padding: 24px 20px;
+        border-radius: 15px;
+    }
+
+    .settings-welcome h1 {
+        font-size: 34px;
+    }
+
+    .settings-welcome p {
+        max-width: 280px;
+        font-size: 11px;
+    }
+
+    .settings-welcome-decoration {
+        right: -80px;
+        opacity: .3;
+    }
+
+    .settings-section {
+        padding: 21px 16px;
+        border-radius: 13px;
+    }
+
+    .settings-section-heading h2 {
+        font-size: 22px;
+    }
+
+    .settings-section-heading p {
+        font-size: 11px;
+    }
+
+    .settings-side-nav {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .setting-row {
+        gap: 12px;
+    }
+
+    .setting-copy p {
+        max-width: 235px;
+    }
+
+    .reminder-time-box {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .reminder-time-box input {
+        width: 100%;
+    }
+
+    .privacy-row {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .settings-save-area {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .settings-save-button {
+        width: 100%;
+    }
+}
+
+/* =========================================
+   EVERUS — ROMANTIC ACCOUNT EXPERIENCE
+========================================= */
+
+#account .account-panel {
+    position: relative;
+    overflow: hidden;
+    margin-top: 20px;
+    padding: 28px;
+    border: 1px solid #efdee4;
+    border-radius: 16px;
+    background:
+        radial-gradient(circle at 95% 5%, rgba(238, 204, 216, .35), transparent 34%),
+        linear-gradient(145deg, #fffaf9, #fff3f5);
+    box-shadow: 0 12px 35px rgba(74, 39, 57, .045);
+}
+
+#account .account-panel::before {
+    content: "♥";
+    position: absolute;
+    top: 10px;
+    right: 22px;
+    color: rgba(177, 125, 148, .09);
+    font-size: 95px;
+    font-family: Georgia, serif;
+    pointer-events: none;
+}
+
+#account .account-detail {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 17px 0;
+    border-bottom: 1px solid rgba(226, 202, 211, .65);
+}
+
+#account .account-detail span {
+    color: #987d89;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+}
+
+#account .account-detail strong {
+    max-width: 65%;
+    color: #593b48;
+    font-family: "DM Sans", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+#account .account-detail:last-of-type strong {
+    color: #71876e;
+}
+
+#account .account-feedback {
+    position: relative;
+    margin: 20px 0;
+    padding: 13px 15px;
+    border: 1px solid #eddee3;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, .65);
+    color: #876b79;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+#account .account-signout-button {
+    position: relative;
+    width: 100%;
+    padding: 14px 18px;
+    border: 1px solid #e6cbd5;
+    border-radius: 9px;
+    background: #fff;
+    color: #80596a;
+    font-family: "DM Sans", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .4px;
+    cursor: pointer;
+    transition: all .25s ease;
+}
+
+#account .account-signout-button:hover {
+    border-color: #c99eaf;
+    background: #f9edf1;
+    box-shadow: 0 5px 15px rgba(89, 59, 72, .07);
+    transform: translateY(-1px);
+}
+
+#account .account-signout-button:disabled {
+    cursor: wait;
+    opacity: .6;
+    transform: none;
+}
+
+@media (max-width: 600px) {
+    #account .account-panel {
+        padding: 20px 17px;
+    }
+
+    #account .account-detail {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    #account .account-detail strong {
+        max-width: 100%;
+        text-align: left;
+    }
+}
+
+
+/* =========================================
+   EVERUS — ROMANTIC ACCOUNT CARD
+========================================= */
+
+#account .everus-account-card {
+    position: relative;
+    overflow: hidden;
+    margin-top: 24px;
+    padding: 30px;
+    border: 1px solid #ead6df;
+    border-radius: 18px;
+    background:
+        radial-gradient(circle at 95% 0%, rgba(218, 174, 192, .25), transparent 35%),
+        linear-gradient(145deg, #fffaf9, #fbedf1);
+    box-shadow: 0 14px 38px rgba(74, 39, 57, .06);
+}
+
+#account .account-card-top {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 28px;
+}
+
+#account .account-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 68px;
+    height: 68px;
+    border: 1px solid #e6cbd5;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #f8e4eb, #e8cbd7);
+    color: #704b5c;
+    font-family: "Playfair Display", serif;
+    font-size: 29px;
+}
+
+#account .account-welcome {
+    min-width: 0;
+}
+
+#account .account-welcome-label {
+    color: #a27e8e;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+}
+
+#account .account-welcome h3 {
+    margin: 7px 0 4px;
+    color: #593b48;
+    font-family: "Playfair Display", serif;
+    font-size: 27px;
+    font-weight: 500;
+}
+
+#account .account-welcome p {
+    margin: 0;
+    color: #987d89;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+#account .account-heart {
+    position: absolute;
+    top: 0;
+    right: 4px;
+    color: #d5a6b8;
+    font-size: 27px;
+    opacity: .75;
+}
+
+#account .account-connection {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 19px;
+    border: 1px solid rgba(229, 204, 215, .8);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, .68);
+}
+
+#account .connection-heart {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #f7e8ed;
+    color: #a66d83;
+    font-size: 23px;
+}
+
+#account .account-connection > div:nth-child(2) {
+    flex: 1;
+    min-width: 0;
+}
+
+#account .account-connection strong {
+    color: #674657;
+    font-family: "Playfair Display", serif;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+#account .account-connection p {
+    margin: 5px 0 0;
+    color: #987d89;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+#account .connection-indicator {
+    flex-shrink: 0;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #8ba98a;
+    box-shadow: 0 0 0 4px rgba(139, 169, 138, .13);
+}
+
+#account .account-little-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 25px 4px;
+}
+
+#account .account-little-details > div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#account .account-little-details span {
+    color: #a1818e;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+#account .account-little-details strong {
+    color: #674657;
+    font-family: "Playfair Display", serif;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+#account .account-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(226, 202, 211, .75);
+}
+
+#account .account-card-footer > span {
+    color: #a1818e;
+    font-family: "Playfair Display", serif;
+    font-size: 13px;
+    font-style: italic;
+}
+
+#account .account-signout-button {
+    padding: 11px 17px;
+    border: 1px solid #e4cbd4;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, .8);
+    color: #80596a;
+    font-family: "DM Sans", sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .25s ease;
+}
+
+#account .account-signout-button:hover {
+    border-color: #c99eaf;
+    background: #f9eaf0;
+    transform: translateY(-1px);
+}
+
+#account .account-signout-button:disabled {
+    cursor: wait;
+    opacity: .6;
+    transform: none;
+}
+
+@media (max-width: 600px) {
+    #account .everus-account-card {
+        padding: 20px 17px;
+    }
+
+    #account .account-avatar {
+        width: 56px;
+        height: 56px;
+        font-size: 24px;
+    }
+
+    #account .account-welcome h3 {
+        font-size: 23px;
+    }
+
+    #account .account-little-details {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    #account .account-card-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Brain Battle | EverUs</title>
+  <meta name="description" content="Challenge your mind with solo brain training or prepare for an online quiz battle together on EverUs.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/brain-battle.css">
+  <link rel="stylesheet" href="../css/memories.css">
+
+<script>document.documentElement.style.visibility = 'hidden';</script>
+</head>
+
+<body>
+
+<div class="app-layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+
+    <div class="sidebar-brand">
+      <a href="../dashboard.html" class="brand-name">
+        Ever<span>Us</span><span class="brand-heart">♥</span>
+      </a>
+      <p>Our little world</p>
+    </div>
+
+    <div class="sidebar-couple">
+      <div class="couple-avatar">S <span>♥</span> L</div>
+      <div>
+        <strong>Simon & Leslie</strong>
+        <small>Two hearts, one story</small>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav">
+
+      <p class="nav-heading">OUR SPACE</p>
+
+      <a href="../dashboard.html" class="nav-link">
+        <span>⌂</span> Dashboard
+      </a>
+
+      <a href="../pages/our-story.html" class="nav-link">
+        <span>♡</span> Our Story
+      </a>
+
+      <a href="../pages/memories.html" class="nav-link">
+        <span>▧</span> Memories
+      </a>
+
+      <a href="../pages/calendar.html" class="nav-link">
+        <span>▦</span> Our Calendar
+      </a>
+
+      <a href="../pages/journal.html" class="nav-link">
+        <span>✎</span> Our Journal
+      </a>
+
+      <a href="../pages/dreams.html" class="nav-link">
+        <span>☆</span> Our Dreams
+      </a>
+
+      <p class="nav-heading">OUR LITTLE WORLD</p>
+
+      <a href="../pages/activities.html" class="nav-link">
+        <span>♡</span> Daily Activities
+      </a>
+
+      <a href="../pages/music.html" class="nav-link">
+        <span>♫</span> Music Room
+      </a>
+
+      <a href="../pages/games.html" class="nav-link active">
+        <span>♧</span> Our Games
+      </a>
+
+      <a href="../pages/reading.html" class="nav-link">
+        <span>▤</span> Reading Corner
+      </a>
+
+      <a href="../pages/agreements.html" class="nav-link">
+        <span>∞</span> Little Promises
+      </a>
+
+      <a href="../pages/love-letters.html" class="nav-link">
+        <span>✉</span> Love Letters
+      </a>
+
+      <a href="../pages/reasons.html" class="nav-link">
+        <span>♥</span> Reasons I Love You
+      </a>
+
+    </nav>
+
+    <div class="sidebar-bottom">
+      <a href="../pages/settings.html" class="nav-link">
+        <span>⚙</span> Settings
+      </a>
+      <p>Made with love, for us. ♥</p>
+    </div>
+
+  </aside>
+
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content brain-main">
+
+    <header class="topbar">
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation">☰</button>
+
+      <div class="topbar-label">
+        <span>OUR GAMES</span>
+        <small>A little friendly competition</small>
+      </div>
+
+      <div class="topbar-heart">S <span>♥</span> L</div>
+
+    </header>
+
+
+    <section class="brain-content">
+
+      <!-- PAGE INTRO -->
+      <div class="brain-welcome">
+
+        <a href="../pages/games.html" class="brain-back-link">
+          ← Back to Our Games
+        </a>
+
+        <span class="brain-eyebrow">KNOWLEDGE · QUICK THINKING · FUN</span>
+
+        <h1>Brain Battle</h1>
+
+        <p>
+          Challenge your mind, improve your thinking and explore
+          psychology, logic, memory and knowledge. Train on your own
+          or prepare to compete together online.
+        </p>
+
+      </div>
+
+
+      <!-- GAME SETUP -->
+      <section class="brain-setup" id="brainSetup">
+
+        <div class="brain-section-heading">
+          <span class="brain-eyebrow">LET THE CHALLENGE BEGIN</span>
+          <h2>Set up your game</h2>
+          <p>Choose how you want to play before the questions begin.</p>
+        </div>
+
+
+        <!-- GAME MODE -->
+        <div class="brain-setup-group">
+
+          <h3>Choose your game mode</h3>
+
+          <div class="brain-mode-grid">
+
+            <button type="button"
+              class="brain-mode-card active"
+              id="brainCoupleMode"
+              data-mode="couple">
+
+              <span class="brain-mode-icon">S ♥ L</span>
+              <strong>Couple Battle</strong>
+              <small>Prepare for a competitive challenge with your partner.</small>
+
+            </button>
+
+            <button type="button"
+              class="brain-mode-card"
+              id="brainComputerMode"
+              data-mode="computer">
+
+              <span class="brain-mode-icon">?</span>
+              <strong>Solo Practice</strong>
+              <small>Train your brain, improve your knowledge and challenge yourself.</small>
+
+            </button>
+
+          </div>
+
+        </div>
+
+
+        <!-- ONLINE COUPLE BATTLE -->
+        <section class="brain-online-section" id="brainOnlineSection">
+
+          <div class="brain-online-heading">
+            <div>
+              <span class="brain-online-eyebrow">PLAY TOGETHER</span>
+              <h2>Online Couple Battle</h2>
+              <p>
+                Challenge each other from two different devices,
+                wherever you are.
+              </p>
+            </div>
+
+            <span class="brain-online-status">
+              Coming with backend
+            </span>
+          </div>
+
+
+          <div class="brain-online-grid">
+
+            <!-- CREATE ROOM -->
+            <div class="brain-online-card">
+
+              <div class="brain-online-icon">01</div>
+
+              <h3>Create a Game Room</h3>
+
+              <p>
+                Start a private game and invite your partner
+                using a unique room code.
+              </p>
+
+              <button type="button"
+                class="brain-online-button"
+                id="brainCreateRoom">
+
+                Create Game Room
+
+              </button>
+
+            </div>
+
+
+            <!-- JOIN ROOM -->
+            <div class="brain-online-card">
+
+              <div class="brain-online-icon">02</div>
+
+              <h3>Join a Game Room</h3>
+
+              <p>
+                Enter the invitation code shared by your partner
+                to join their game.
+              </p>
+
+              <input
+                type="text"
+                id="brainJoinCode"
+                class="brain-online-input"
+                placeholder="Enter invitation code"
+                maxlength="12"
+                autocomplete="off"
+                aria-label="Game invitation code"
+              >
+
+              <button type="button"
+                class="brain-online-button secondary"
+                id="brainJoinRoom">
+
+                Join Game Room
+
+              </button>
+
+            </div>
+
+          </div>
+
+
+          <!-- ONLINE STATUS MESSAGE -->
+          <p class="brain-online-message"
+            id="brainOnlineMessage"
+            role="status"
+            aria-live="polite">
+
+            Online battles will become available after Supabase
+            integration. Solo Training is ready to play now.
+
+          </p>
+
+
+          <!-- WAITING ROOM -->
+          <div class="brain-waiting-room"
+            id="brainWaitingRoom"
+            hidden>
+
+            <div class="brain-waiting-header">
+
+              <div>
+                <span class="brain-online-eyebrow">ONLINE GAME</span>
+                <h3>Your Game Room</h3>
+              </div>
+
+              <span class="brain-online-status">
+                Preview only
+              </span>
+
+            </div>
+
+
+            <div class="brain-room-players">
+
+              <div class="brain-room-player">
+                <strong>Simon</strong>
+                <span>Player 1</span>
+              </div>
+
+              <div class="brain-room-divider">VS</div>
+
+              <div class="brain-room-player">
+                <strong>Leslie</strong>
+                <span>Waiting to join</span>
+              </div>
+
+            </div>
+
+
+            <p>
+              The live invitation code and player connection
+              will appear here once the backend is connected.
+            </p>
+
+            <button type="button"
+              class="brain-online-button"
+              id="brainOnlineStart"
+              disabled>
+
+              Start Online Battle
+
+            </button>
+
+          </div>
+
+        </section>
+
+
+        <!-- CATEGORY -->
+        <div class="brain-setup-group">
+
+          <label for="brainCategory">Choose a category</label>
+
+          <select id="brainCategory">
+            <option value="mixed">Mixed Questions</option>
+            <option value="general">General Knowledge</option>
+            <option value="science">Science & Nature</option>
+            <option value="history">History</option>
+            <option value="geography">Geography</option>
+            <option value="entertainment">Entertainment</option>
+            <option value="sports">Sports</option>
+            <option value="relationships">Love & Relationships</option>
+            <option value="technology">Technology</option>
+          </select>
+
+        </div>
+
+
+        <!-- DIFFICULTY -->
+        <div class="brain-setup-group">
+
+          <label for="brainDifficulty">Choose difficulty</label>
+
+          <select id="brainDifficulty">
+            <option value="easy">Easy</option>
+            <option value="medium" selected>Medium</option>
+            <option value="hard">Hard</option>
+            <option value="mixed">Mixed Difficulty</option>
+          </select>
+
+        </div>
+
+
+        <!-- NUMBER OF QUESTIONS -->
+        <div class="brain-setup-group">
+
+          <label for="brainRounds">Number of questions</label>
+
+          <select id="brainRounds">
+            <option value="5">5 Questions</option>
+            <option value="10" selected>10 Questions</option>
+            <option value="15">15 Questions</option>
+            <option value="20">20 Questions</option>
+          </select>
+
+        </div>
+
+
+        <div class="brain-setup-feedback"
+          id="brainSetupFeedback"
+          aria-live="polite"></div>
+
+        <button type="button"
+          class="brain-primary-btn"
+          id="brainStart">
+
+          Start Brain Battle
+          <span>→</span>
+
+        </button>
+
+      </section>
+
+
+      <!-- ACTIVE GAME -->
+      <section class="brain-game" id="brainGame" hidden>
+
+        <div class="brain-game-header">
+
+          <div>
+            <span class="brain-eyebrow">YOUR CHALLENGE</span>
+            <h2>Brain Battle</h2>
+            <p id="brainGameModeLabel">Solo Practice</p>
+          </div>
+
+          <button type="button"
+            class="brain-exit-btn"
+            id="brainExit">
+
+            Exit Game
+
+          </button>
+
+        </div>
+
+
+        <!-- SCOREBOARD -->
+        <div class="brain-scoreboard">
+
+          <div class="brain-player-card active"
+            id="brainSimonCard">
+
+            <span class="brain-player-label">PLAYER ONE</span>
+            <h3>Simon</h3>
+            <strong id="brainSimonScore">0</strong>
+            <small>Points</small>
+
+          </div>
+
+          <div class="brain-score-divider">VS</div>
+
+          <div class="brain-player-card"
+            id="brainLeslieCard">
+
+            <span class="brain-player-label">PLAYER TWO</span>
+            <h3>Leslie</h3>
+            <strong id="brainLeslieScore">0</strong>
+            <small>Points</small>
+
+          </div>
+
+        </div>
+
+
+        <!-- TURN INDICATOR -->
+        <div class="brain-turn-indicator"
+          id="brainTurnIndicator">
+
+          <span>NOW PLAYING</span>
+          <h3 id="brainTurnText">Your turn</h3>
+
+        </div>
+
+
+        <!-- QUESTION PROGRESS -->
+        <div class="brain-progress-section">
+
+          <div class="brain-progress-info">
+            <span id="brainRoundLabel">Question 1 of 10</span>
+            <span id="brainProgressText">0% completed</span>
+          </div>
+
+          <div class="brain-progress-track">
+            <div class="brain-progress-fill"
+              id="brainProgressFill"></div>
+          </div>
+
+        </div>
+
+
+        <!-- QUESTION CARD -->
+        <div class="brain-question-card">
+
+          <div class="brain-question-meta">
+
+            <span id="brainQuestionNumber">QUESTION 01</span>
+
+            <span id="brainQuestionDifficulty">
+              MEDIUM
+            </span>
+
+          </div>
+
+          <span class="brain-question-category"
+            id="brainGameCategory">
+
+            GENERAL KNOWLEDGE
+
+          </span>
+
+          <h2 id="brainQuestion">
+            Your question will appear here.
+          </h2>
+
+
+          <!-- ANSWER OPTIONS -->
+          <div class="brain-options" id="brainOptions">
+
+            <button type="button"
+              class="brain-option"
+              data-answer="0">
+
+              <span class="brain-option-letter">A</span>
+              <span class="brain-option-text">Answer option one</span>
+
+            </button>
+
+            <button type="button"
+              class="brain-option"
+              data-answer="1">
+
+              <span class="brain-option-letter">B</span>
+              <span class="brain-option-text">Answer option two</span>
+
+            </button>
+
+            <button type="button"
+              class="brain-option"
+              data-answer="2">
+
+              <span class="brain-option-letter">C</span>
+              <span class="brain-option-text">Answer option three</span>
+
+            </button>
+
+            <button type="button"
+              class="brain-option"
+              data-answer="3">
+
+              <span class="brain-option-letter">D</span>
+              <span class="brain-option-text">Answer option four</span>
+
+            </button>
+
+          </div>
+
+
+          <!-- ANSWER FEEDBACK -->
+          <div class="brain-answer-feedback"
+            id="brainAnswerFeedback"
+            aria-live="polite"
+            hidden>
+
+            <h3 id="brainFeedbackTitle">Correct!</h3>
+
+            <p id="brainFeedbackMessage">
+              Well done.
+            </p>
+
+          </div>
+
+
+          <!-- QUESTION ACTIONS -->
+          <div class="brain-question-actions">
+
+            <p class="brain-question-hint"
+              id="brainQuestionHint">
+
+              Choose the answer you think is correct.
+
+            </p>
+
+            <button type="button"
+              class="brain-primary-btn"
+              id="brainNext"
+              disabled>
+
+              Next Question
+              <span>→</span>
+
+            </button>
+
+          </div>
+
+        </div>
+
+
+        <p class="brain-game-message"
+          id="brainGameMessage"
+          aria-live="polite"></p>
+
+      </section>
+
+
+      <!-- RESULTS -->
+      <section class="brain-results" id="brainResults" hidden>
+
+        <div class="brain-results-content">
+
+          <span class="brain-eyebrow">CHALLENGE COMPLETED</span>
+
+          <h2 id="brainResultTitle">Challenge completed!</h2>
+
+          <p id="brainResultMessage">
+            You have completed your Brain Battle.
+          </p>
+
+
+          <div class="brain-winner-display"
+            id="brainWinnerDisplay">
+
+            <span>YOUR RESULT</span>
+
+            <h3 id="brainWinnerName">Simon</h3>
+
+            <p id="brainWinnerDescription">
+              Congratulations on completing your challenge!
+            </p>
+
+          </div>
+
+
+          <div class="brain-final-scores">
+
+            <div class="brain-final-score-card">
+              <span>SIMON</span>
+              <strong id="brainFinalSimonScore">0</strong>
+              <small>Points</small>
+            </div>
+
+            <div class="brain-final-score-card">
+              <span>LESLIE</span>
+              <strong id="brainFinalLeslieScore">0</strong>
+              <small>Points</small>
+            </div>
+
+          </div>
+
+
+          <div class="brain-results-actions">
+
+            <button type="button"
+              class="brain-primary-btn"
+              id="brainPlayAgain">
+
+              Play Again
+              <span>↻</span>
+
+            </button>
+
+            <a href="../pages/games.html"
+              class="brain-secondary-btn"
+              id="brainReturnHome">
+
+              Return to Our Games
+
+            </a>
+
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- EXIT CONFIRMATION MODAL -->
+      <div class="brain-modal"
+        id="brainExitModal"
+        hidden>
+
+        <div class="brain-modal-backdrop"
+          id="brainExitBackdrop"></div>
+
+        <div class="brain-modal-content">
+
+          <span class="brain-eyebrow">LEAVING SO SOON?</span>
+
+          <h2>End this game?</h2>
+
+          <p>
+            Your current game progress will be lost if you leave now.
+            Are you sure you want to exit?
+          </p>
+
+          <div class="brain-modal-actions">
+
+            <button type="button"
+              class="brain-secondary-btn"
+              id="brainCancelExit">
+
+              Keep Playing
+
+            </button>
+
+            <button type="button"
+              class="brain-danger-btn"
+              id="brainConfirmExit">
+
+              Exit Game
+
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <footer class="brain-footer">
+      <p>Every game is sweeter when we're playing together. ♥</p>
+    </footer>
+
+  </main>
+
+</div>
+
+
+<!-- SHARED NAVIGATION -->
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/config.js"></script>
+<script src="../js/auth-guard.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/navigation.js"></script>
+
+<!-- BRAIN BATTLE -->
+<script src="../js/games/brain-battle.js"></script>
+
+</body>
+</html>

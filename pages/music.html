@@ -1,0 +1,434 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Music Room | EverUs</title>
+    <meta name="description" content="Our shared soundtrack. Songs, dedications and melodies that remind us of each other.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/music.css">
+    <link rel="stylesheet" href="../css/memories.css">
+
+    <script>
+        document.documentElement.style.visibility = "hidden";
+    </script>
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-brand">
+            <a href="../dashboard.html" class="brand-name">
+                Ever<span>Us</span><span class="brand-heart">♥</span>
+            </a>
+            <p>Our little world</p>
+        </div>
+
+        <div class="sidebar-couple">
+            <div class="couple-avatar">S <span>♥</span> L</div>
+            <div>
+                <strong>Simon & Leslie</strong>
+                <small>Two hearts, one story</small>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <p class="nav-heading">OUR SPACE</p>
+
+            <a href="../dashboard.html" class="nav-link"><span>⌂</span> Dashboard</a>
+            <a href="our-story.html" class="nav-link"><span>♡</span> Our Story</a>
+            <a href="memory.html" class="nav-link"><span>▧</span> Memories</a>
+            <a href="calendar.html" class="nav-link"><span>▦</span> Our Calendar</a>
+            <a href="journal.html" class="nav-link"><span>✎</span> Our Journal</a>
+            <a href="dreams.html" class="nav-link"><span>☆</span> Our Dreams</a>
+
+            <p class="nav-heading">OUR LITTLE WORLD</p>
+
+            <a href="activities.html" class="nav-link"><span>♡</span> Daily Activities</a>
+            <a href="music.html" class="nav-link active"><span>♫</span> Music Room</a>
+            <a href="games.html" class="nav-link"><span>♧</span> Our Games</a>
+            <a href="reading.html" class="nav-link"><span>▤</span> Reading Corner</a>
+            <a href="agreements.html" class="nav-link"><span>∞</span> Little Promises</a>
+            <a href="love-notes.html" class="nav-link"><span>♡</span> Love Letters</a>
+            <a href="reasons.html" class="nav-link"><span>♥</span> Reasons I Love You</a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="settings.html" class="nav-link"><span>⚙</span> Settings</a>
+            <p>Made with love, for us. ♥</p>
+        </div>
+
+    </aside>
+
+    <main class="main-content music-main">
+
+        <header class="topbar">
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+
+            <div class="topbar-label">
+                <span>OUR MUSIC ROOM</span>
+                <small>The soundtrack of our love</small>
+            </div>
+
+            <div class="topbar-heart">S <span>♥</span> L</div>
+
+        </header>
+
+        <div class="music-container">
+
+            <!-- HERO -->
+
+            <section class="music-hero">
+
+                <div class="music-hero-content">
+                    <span class="music-eyebrow">OUR SHARED SOUNDTRACK</span>
+
+                    <h1>Every Love Has a Soundtrack</h1>
+
+                    <p>
+                        Some songs remind us of a moment. Others remind us
+                        of a person. Here, every melody has a little piece
+                        of our story.
+                    </p>
+
+                    <span class="music-script">Press play and think of us. ♡</span>
+                </div>
+
+                <div class="music-hero-decoration" aria-hidden="true">♫</div>
+
+            </section>
+
+            <!-- STATISTICS -->
+
+            <section class="music-stats">
+
+                <article class="music-stat">
+                    <span class="music-stat-label">Our Songs</span>
+                    <strong id="totalSongs">0</strong>
+                    <small>In our collection</small>
+                </article>
+
+                <article class="music-stat">
+                    <span class="music-stat-label">Our Favourites</span>
+                    <strong id="favoriteSongs">0</strong>
+                    <small>Songs we treasure</small>
+                </article>
+
+                <article class="music-stat">
+                    <span class="music-stat-label">Dedications</span>
+                    <strong id="dedicatedSongs">0</strong>
+                    <small>Songs for each other</small>
+                </article>
+
+            </section>
+
+            <!-- FEATURED SONG -->
+
+            <section class="music-featured-section">
+
+                <div class="music-section-heading">
+                    <div>
+                        <span class="music-eyebrow">A LITTLE MUSIC MOMENT</span>
+                        <h2>Our Featured Song</h2>
+                    </div>
+                </div>
+
+                <div class="featured-song" id="featuredSong">
+
+                    <div class="featured-song-art">
+                        <span>♫</span>
+                        <small>EVERUS</small>
+                    </div>
+
+                    <div class="featured-song-details">
+
+                        <span class="featured-label">OUR SONG OF THE MOMENT</span>
+
+                        <h3 id="featuredSongTitle">Our story needs a soundtrack</h3>
+
+                        <p id="featuredSongArtist">
+                            Add a song to make this space yours.
+                        </p>
+
+                        <div class="featured-song-actions">
+                            <button type="button" class="music-primary-btn" id="changeFeaturedSong">
+                                Choose Featured Song
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- SONG COLLECTION -->
+
+            <section class="music-collection-section">
+
+                <div class="music-section-heading">
+
+                    <div>
+                        <h2>Our Song Collection</h2>
+                        <p>Every song that holds a special place in our hearts.</p>
+                    </div>
+
+                    <button type="button" class="music-primary-btn" id="openSongModal">
+                        + Add a Song
+                    </button>
+
+                </div>
+
+                <div class="music-toolbar">
+
+                    <input
+                        type="search"
+                        id="songSearch"
+                        class="music-search"
+                        placeholder="Search songs or artists..."
+                        aria-label="Search songs"
+                    >
+
+                    <div class="music-filters" id="musicFilters">
+
+                        <button type="button" class="music-filter active" data-filter="all">All Songs</button>
+                        <button type="button" class="music-filter" data-filter="favorite">♥ Favourites</button>
+                        <button type="button" class="music-filter" data-filter="dedicated">Dedications</button>
+
+                    </div>
+
+                </div>
+
+                <div class="song-grid" id="songGrid"></div>
+
+                <div class="music-empty" id="musicEmpty">
+
+                    <div class="music-empty-icon">♫</div>
+
+                    <h3>Our soundtrack starts here</h3>
+
+                    <p>
+                        Add the songs that make you smile, bring back memories,
+                        or remind you of each other.
+                    </p>
+
+                    <button type="button" class="music-primary-btn" id="emptyAddSong">
+                        + Add Our First Song
+                    </button>
+
+                </div>
+
+            </section>
+
+            <!-- SONG DEDICATIONS -->
+
+            <section class="music-dedications-section">
+
+                <div class="music-section-heading">
+                    <div>
+                        <h2>Musical Love Notes</h2>
+                        <p>Little dedications through the language of music.</p>
+                    </div>
+                </div>
+
+                <div class="dedications-list" id="dedicationsList"></div>
+
+                <div class="dedications-empty" id="dedicationsEmpty">
+                    <span>♡</span>
+                    <p>
+                        No song dedications yet. The next song could be
+                        a beautiful message for someone you love.
+                    </p>
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</div>
+
+<!-- ADD / EDIT SONG MODAL -->
+
+<div class="music-modal" id="songModal">
+
+    <div class="music-modal-overlay" id="closeSongOverlay"></div>
+
+    <div class="music-modal-content">
+
+        <div class="music-modal-header">
+
+            <div>
+                <h2 id="songModalTitle">Add a Song</h2>
+                <p>Add another melody to our story.</p>
+            </div>
+
+            <button type="button" class="music-modal-close" id="closeSongModal" aria-label="Close modal">×</button>
+
+        </div>
+
+        <form class="music-form" id="songForm">
+
+            <input type="hidden" id="songId">
+
+            <div class="music-form-group">
+                <label for="songTitle">Song Title</label>
+                <input
+                    type="text"
+                    id="songTitle"
+                    placeholder="Enter song title"
+                    maxlength="120"
+                    required
+                >
+            </div>
+
+            <div class="music-form-group">
+                <label for="songArtist">Artist</label>
+                <input
+                    type="text"
+                    id="songArtist"
+                    placeholder="Enter artist name"
+                    maxlength="120"
+                    required
+                >
+            </div>
+
+            <!-- AUDIO FILE UPLOAD -->
+
+            <div class="music-form-group music-upload-group">
+
+                <label for="songFile">Upload a Song From Your Device</label>
+
+                <input
+                    type="file"
+                    id="songFile"
+                    accept=".mp3,.m4a,.wav,.aac,.ogg,audio/mpeg,audio/mp4,audio/wav,audio/aac,audio/ogg"
+                >
+
+                <small>
+                    Choose an audio file from your phone or computer.
+                    Supported formats: MP3, M4A, WAV, AAC and OGG.
+                    Maximum file size: 1 GB.
+                </small>
+
+                <div id="songFileName" class="music-file-name" hidden></div>
+
+                <div id="songUploadProgress" class="music-upload-progress" hidden>
+                    <div class="music-upload-progress-track">
+                        <div id="songUploadProgressBar"></div>
+                    </div>
+                    <small id="songUploadStatus">Preparing your song...</small>
+                </div>
+
+            </div>
+
+            <div class="music-upload-divider">
+                <span>OR ADD A MUSIC LINK</span>
+            </div>
+
+            <div class="music-form-group">
+                <label for="songLink">Song Link</label>
+
+                <input
+                    type="url"
+                    id="songLink"
+                    placeholder="Paste a YouTube, Spotify or other music link"
+                >
+
+                <small>
+                    External links open on their respective platforms.
+                </small>
+            </div>
+
+            <div class="music-form-group">
+                <label for="songReason">Why This Song Is Special</label>
+
+                <textarea
+                    id="songReason"
+                    placeholder="Tell us the story behind this song..."
+                    maxlength="500"
+                ></textarea>
+            </div>
+
+            <div class="music-form-group">
+                <label for="songAddedBy">Added By</label>
+
+                <select id="songAddedBy" required>
+                    <option value="Simon">Simon</option>
+                    <option value="Leslie">Leslie</option>
+                    <option value="Both">Both of Us</option>
+                </select>
+            </div>
+
+            <div class="music-form-group">
+                <label for="songDedication">Dedicate This Song To</label>
+
+                <select id="songDedication">
+                    <option value="">No dedication</option>
+                    <option value="Simon">Simon</option>
+                    <option value="Leslie">Leslie</option>
+                    <option value="Both">Both of Us</option>
+                </select>
+            </div>
+
+            <div class="music-form-checkbox">
+                <input type="checkbox" id="songFavorite">
+                <label for="songFavorite">Add to our favourites ♥</label>
+            </div>
+
+            <div class="music-form-actions">
+
+                <button type="button" class="music-secondary-btn" id="cancelSong">
+                    Cancel
+                </button>
+
+                <button type="submit" class="music-primary-btn" id="saveSongButton">
+                    Save Song
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+<!-- TOAST -->
+
+<div class="music-toast" id="musicToast" role="status"></div>
+
+
+<!-- SUPABASE -->
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<!-- RESUMABLE LARGE FILE UPLOADS -->
+
+<script src="https://cdn.jsdelivr.net/npm/tus-js-client@4/dist/tus.min.js"></script>
+
+<!-- EVERUS APPLICATION -->
+
+<script src="../js/config.js"></script>
+<script src="../js/auth-guard.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/navigation.js"></script>
+<script src="../js/music.js"></script>
+
+</body>
+</html>

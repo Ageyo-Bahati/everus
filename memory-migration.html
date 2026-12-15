@@ -1,0 +1,419 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Memories Migration | EverUs</title>
+
+    <style>
+        :root {
+            --plum: #593B48;
+            --plum-dark: #392632;
+            --rose: #F4BFCB;
+            --ivory: #FFF9F5;
+            --paper: #FFFFFF;
+            --text: #29252A;
+            --muted: #817780;
+            --border: #EADFE4;
+            --success: #287A55;
+            --danger: #B44848;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            padding: 40px 20px;
+            background: var(--ivory);
+            color: var(--text);
+            font-family: "DM Sans", Arial, sans-serif;
+        }
+
+        .migration-container {
+            width: 100%;
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .brand {
+            margin-bottom: 35px;
+            color: var(--plum);
+            font-family: Georgia, serif;
+            font-size: 27px;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .brand span {
+            color: #C77F99;
+        }
+
+        .migration-card {
+            padding: 36px;
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            background: var(--paper);
+            box-shadow: 0 12px 40px rgba(64, 39, 52, 0.06);
+        }
+
+        .eyebrow {
+            color: #A16C81;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            margin: 12px 0;
+            color: var(--plum-dark);
+            font-family: Georgia, serif;
+            font-size: clamp(28px, 5vw, 39px);
+            font-weight: 500;
+        }
+
+        .intro {
+            max-width: 620px;
+            color: var(--muted);
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .notice {
+            margin: 25px 0;
+            padding: 16px;
+            border: 1px solid #EEDCE3;
+            border-radius: 12px;
+            background: #FFF7FA;
+            color: var(--plum);
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        .notice strong {
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .section-title {
+            margin: 30px 0 14px;
+            color: var(--plum-dark);
+            font-family: Georgia, serif;
+            font-size: 20px;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+        }
+
+        .stat {
+            padding: 18px;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            background: #FFFCFD;
+        }
+
+        .stat-value {
+            display: block;
+            color: var(--plum);
+            font-family: Georgia, serif;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .stat-label {
+            display: block;
+            margin-top: 5px;
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        .status-panel {
+            margin-top: 22px;
+            padding: 17px;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            background: #FFFCFD;
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        .status-line {
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            padding: 7px 0;
+            border-bottom: 1px solid #F1E9ED;
+        }
+
+        .status-line:last-child {
+            border-bottom: 0;
+        }
+
+        .status-line span:first-child {
+            color: var(--muted);
+        }
+
+        .status-line strong {
+            text-align: right;
+            overflow-wrap: anywhere;
+        }
+
+        .progress-section {
+            display: none;
+            margin-top: 25px;
+        }
+
+        .progress-track {
+            width: 100%;
+            height: 10px;
+            overflow: hidden;
+            border-radius: 20px;
+            background: #F0E7EB;
+        }
+
+        .progress-fill {
+            width: 0%;
+            height: 100%;
+            border-radius: 20px;
+            background: var(--plum);
+            transition: width 0.25s ease;
+        }
+
+        .progress-text {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 9px;
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        .action-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 28px;
+        }
+
+        button {
+            min-height: 48px;
+            padding: 0 22px;
+            border: 0;
+            border-radius: 9px;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 700;
+            transition: 0.2s ease;
+        }
+
+        button:disabled {
+            cursor: not-allowed;
+            opacity: 0.5;
+        }
+
+        .primary-button {
+            flex: 1;
+            background: var(--plum);
+            color: white;
+        }
+
+        .primary-button:hover:not(:disabled) {
+            background: var(--plum-dark);
+        }
+
+        .secondary-button {
+            background: #F4EDF0;
+            color: var(--plum);
+        }
+
+        .log {
+            display: none;
+            max-height: 260px;
+            margin-top: 24px;
+            padding: 15px;
+            overflow-y: auto;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            background: #FFFCFD;
+            font-size: 12px;
+            line-height: 1.8;
+        }
+
+        .log-entry {
+            padding: 4px 0;
+            border-bottom: 1px solid #F2EAEE;
+            overflow-wrap: anywhere;
+        }
+
+        .log-success {
+            color: var(--success);
+        }
+
+        .log-error {
+            color: var(--danger);
+        }
+
+        .footer-note {
+            margin-top: 25px;
+            color: var(--muted);
+            font-size: 11px;
+            line-height: 1.7;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 20px 12px;
+            }
+
+            .migration-card {
+                padding: 23px 18px;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .action-row {
+                flex-direction: column;
+            }
+
+            .action-row button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="migration-container">
+        <div class="brand">EverUs <span>♥</span></div>
+
+        <section class="migration-card">
+            <span class="eyebrow">OUR LITTLE WORLD · DATA TRANSFER</span>
+
+            <h1>Bring our memories together.</h1>
+
+            <p class="intro">
+                This private tool transfers your existing Memories collection
+                from this device into your shared EverUs space, so both partners
+                can access the same memories.
+            </p>
+
+            <div class="notice">
+                <strong>Your original memories are protected.</strong>
+                This process copies your albums, memories and media into
+                Supabase. It does not clear or delete anything from this device.
+            </div>
+
+            <h2 class="section-title">Local collection preview</h2>
+
+            <div class="stats-grid">
+                <div class="stat">
+                    <span class="stat-value" id="albumCount">—</span>
+                    <span class="stat-label">Albums</span>
+                </div>
+
+                <div class="stat">
+                    <span class="stat-value" id="memoryCount">—</span>
+                    <span class="stat-label">Memories</span>
+                </div>
+
+                <div class="stat">
+                    <span class="stat-value" id="photoCount">—</span>
+                    <span class="stat-label">Photos</span>
+                </div>
+
+                <div class="stat">
+                    <span class="stat-value" id="videoCount">—</span>
+                    <span class="stat-label">Videos</span>
+                </div>
+
+                <div class="stat">
+                    <span class="stat-value" id="missingCount">—</span>
+                    <span class="stat-label">Missing files</span>
+                </div>
+
+                <div class="stat">
+                    <span class="stat-value" id="totalSize">—</span>
+                    <span class="stat-label">Media size</span>
+                </div>
+            </div>
+
+            <h2 class="section-title">Transfer status</h2>
+
+            <div class="status-panel">
+                <div class="status-line">
+                    <span>Account</span>
+                    <strong id="accountStatus">Checking...</strong>
+                </div>
+
+                <div class="status-line">
+                    <span>Shared EverUs space</span>
+                    <strong id="coupleStatus">Checking...</strong>
+                </div>
+
+                <div class="status-line">
+                    <span>Local database</span>
+                    <strong id="databaseStatus">Waiting...</strong>
+                </div>
+
+                <div class="status-line">
+                    <span>Migration status</span>
+                    <strong id="migrationStatus">Not started</strong>
+                </div>
+            </div>
+
+            <div class="progress-section" id="progressSection">
+                <div class="progress-track">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+
+                <div class="progress-text">
+                    <span id="progressMessage">Preparing transfer...</span>
+                    <strong id="progressPercent">0%</strong>
+                </div>
+            </div>
+
+            <div class="action-row">
+                <button
+                    type="button"
+                    class="secondary-button"
+                    id="refreshPreview"
+                >
+                    Refresh preview
+                </button>
+
+                <button
+                    type="button"
+                    class="primary-button"
+                    id="startMigration"
+                    disabled
+                >
+                    Start memory migration
+                </button>
+            </div>
+
+            <div class="log" id="migrationLog"></div>
+
+            <p class="footer-note">
+                EverUs private migration utility. Keep this page open until
+                the transfer report confirms completion. Do not clear browser
+                storage during migration.
+            </p>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/config.js"></script>
+    <script src="js/auth-guard.js"></script>
+    <script src="js/memory-migration.js"></script>
+</body>
+</html>

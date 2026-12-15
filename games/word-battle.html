@@ -1,0 +1,740 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Word Battle | EverUs</title>
+  <meta name="description" content="Create secret words, challenge each other and discover who knows their words best.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/memories.css">
+  <link rel="stylesheet" href="../css/word-battle.css">
+
+<script>document.documentElement.style.visibility = 'hidden';</script>
+</head>
+
+<body>
+
+<div class="app-layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+
+    <div class="sidebar-brand">
+      <a href="../dashboard.html" class="brand-name">
+        Ever<span>Us</span><span class="brand-heart">♥</span>
+      </a>
+      <p>Our little world</p>
+    </div>
+
+    <div class="sidebar-couple">
+      <div class="couple-avatar">S <span>♥</span> L</div>
+      <div>
+        <strong>Simon & Leslie</strong>
+        <small>Two hearts, one story</small>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav">
+
+      <p class="nav-heading">OUR SPACE</p>
+
+      <a href="../dashboard.html" class="nav-link">
+        <span>⌂</span> Dashboard
+      </a>
+
+      <a href="../pages/our-story.html" class="nav-link">
+        <span>♡</span> Our Story
+      </a>
+
+      <a href="../pages/memories.html" class="nav-link">
+        <span>▧</span> Memories
+      </a>
+
+      <a href="../pages/calendar.html" class="nav-link">
+        <span>▦</span> Our Calendar
+      </a>
+
+      <a href="../pages/journal.html" class="nav-link">
+        <span>✎</span> Our Journal
+      </a>
+
+      <a href="../pages/dreams.html" class="nav-link">
+        <span>☆</span> Our Dreams
+      </a>
+
+      <p class="nav-heading">OUR LITTLE WORLD</p>
+
+      <a href="../pages/activities.html" class="nav-link">
+        <span>♡</span> Daily Activities
+      </a>
+
+      <a href="../pages/music.html" class="nav-link">
+        <span>♫</span> Music Room
+      </a>
+
+      <a href="../pages/games.html" class="nav-link active">
+        <span>♧</span> Our Games
+      </a>
+
+      <a href="../pages/reading.html" class="nav-link">
+        <span>▤</span> Reading Corner
+      </a>
+
+      <a href="../pages/agreements.html" class="nav-link">
+        <span>∞</span> Little Promises
+      </a>
+
+      <a href="../pages/love-letters.html" class="nav-link">
+        <span>✉</span> Love Letters
+      </a>
+
+      <a href="../pages/reasons.html" class="nav-link">
+        <span>♥</span> Reasons I Love You
+      </a>
+
+    </nav>
+
+    <div class="sidebar-bottom">
+      <a href="../pages/settings.html" class="nav-link">
+        <span>⚙</span> Settings
+      </a>
+      <p>Made with love, for us. ♥</p>
+    </div>
+
+  </aside>
+
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content word-battle-main">
+
+    <header class="topbar">
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation">☰</button>
+
+      <div class="topbar-label">
+        <span>OUR GAMES</span>
+        <small>Little challenges, endless laughter</small>
+      </div>
+
+      <div class="topbar-heart">S <span>♥</span> L</div>
+
+    </header>
+
+
+    <section class="word-battle-content">
+
+      <!-- INTRO -->
+      <div class="word-battle-welcome">
+
+        <a href="../pages/games.html" class="word-battle-back-link">
+          ← Back to Our Games
+        </a>
+
+        <span class="word-battle-eyebrow">
+          WORDS · MYSTERY · FRIENDLY COMPETITION
+        </span>
+
+        <h1>Word Battle</h1>
+
+        <p>
+          One secret word. One clever guesser.
+          Create a challenge for each other or take on the computer.
+        </p>
+
+      </div>
+
+
+      <!-- MODE SELECTION -->
+      <section class="word-mode-section" id="wordModeSection">
+
+        <div class="word-panel-heading">
+          <span>LET THE CHALLENGE BEGIN</span>
+          <h2>Choose your game</h2>
+          <p>How would you like to discover today's secret words?</p>
+        </div>
+
+
+        <div class="word-mode-grid">
+
+          <button type="button"
+            class="word-mode-card active"
+            id="wordCoupleMode">
+
+            <span class="word-mode-icon">S · L</span>
+
+            <strong>Challenge Each Other</strong>
+
+            <small>
+              Write secret words for each other and take turns guessing.
+            </small>
+
+            <span class="word-mode-action">
+              Play Together →
+            </span>
+
+          </button>
+
+
+          <button type="button"
+            class="word-mode-card"
+            id="wordComputerMode">
+
+            <span class="word-mode-icon">Aa</span>
+
+            <strong>Play Against Computer</strong>
+
+            <small>
+              The computer chooses a secret word. Can you discover it?
+            </small>
+
+            <span class="word-mode-action">
+              Start Practising →
+            </span>
+
+          </button>
+
+
+          <button type="button"
+            class="word-mode-card"
+            id="wordOnlineMode">
+
+            <span class="word-mode-icon">∞</span>
+
+            <strong>Connect Online</strong>
+
+            <small>
+              Connect with your partner and play from separate devices.
+            </small>
+
+            <span class="word-mode-action">
+              Connect Together →
+            </span>
+
+          </button>
+
+        </div>
+
+
+        <!-- COUPLE SETTINGS -->
+        <div class="word-setup-panel" id="wordCoupleSetup">
+
+          <div class="word-panel-heading">
+            <span>YOUR LITTLE COMPETITION</span>
+            <h2>Who's writing the words?</h2>
+            <p>Both of you will create a secret word for the other.</p>
+          </div>
+
+          <div class="word-player-setup-grid">
+
+            <div class="word-setup-player">
+              <span class="word-setup-avatar">S</span>
+              <strong>Simon</strong>
+              <small>Writes a word for Leslie</small>
+            </div>
+
+            <div class="word-setup-player">
+              <span class="word-setup-avatar">L</span>
+              <strong>Leslie</strong>
+              <small>Writes a word for Simon</small>
+            </div>
+
+          </div>
+
+          <div class="word-rules-note">
+            <strong>How this challenge works</strong>
+            <p>
+              Each player secretly creates a word. Simon guesses Leslie's
+              word, while Leslie guesses Simon's word. Neither player
+              sees the other's secret word until the challenge is over.
+            </p>
+          </div>
+
+        </div>
+
+
+        <!-- COMPUTER SETTINGS -->
+        <div class="word-setup-panel hidden"
+          id="wordComputerSetup">
+
+          <div class="word-panel-heading">
+            <span>SOLO CHALLENGE</span>
+            <h2>Choose your difficulty</h2>
+            <p>Let's see how good your guessing skills are.</p>
+          </div>
+
+          <select id="wordDifficulty"
+            class="word-difficulty-select">
+
+            <option value="easy">Easy · 5–6 letters</option>
+            <option value="medium" selected>Medium · 7–8 letters</option>
+            <option value="hard">Hard · 9–12 letters</option>
+
+          </select>
+
+          <div class="word-rules-note">
+            <strong>Your mission</strong>
+            <p>
+              The computer has a secret word. Guess the letters
+              correctly before your attempts run out.
+            </p>
+          </div>
+
+        </div>
+
+
+        <!-- ONLINE SETTINGS -->
+        <div class="word-setup-panel hidden"
+          id="wordOnlineSetup">
+
+          <div class="word-panel-heading">
+            <span>PLAY FROM ANYWHERE</span>
+            <h2>Connect with your person</h2>
+            <p>Start a private game or join an existing room.</p>
+          </div>
+
+          <div class="word-online-actions">
+
+            <button type="button"
+              class="word-control-button"
+              id="wordCreateRoom">
+              Create Game Room
+            </button>
+
+            <div class="word-room-divider">
+              <span>OR JOIN A ROOM</span>
+            </div>
+
+            <label for="wordRoomCode">Enter room code</label>
+
+            <input type="text"
+              id="wordRoomCode"
+              placeholder="Enter your partner's code"
+              maxlength="12"
+              autocomplete="off">
+
+            <button type="button"
+              class="word-start-button"
+              id="wordJoinRoom">
+              Join Game →
+            </button>
+
+            <p id="wordOnlineFeedback"
+              class="word-feedback"
+              aria-live="polite">
+              Create a room and share its code with your partner.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <!-- START -->
+        <button type="button"
+          class="word-start-button"
+          id="wordStart">
+
+          Start Couple Challenge →
+
+        </button>
+
+      </section>
+
+
+      <!-- SECRET WORD CREATION -->
+      <section class="word-secret-section hidden"
+        id="wordSecretSection">
+
+        <div class="word-game-heading">
+          <div>
+            <span>CREATE THE MYSTERY</span>
+            <h2 id="wordSecretTitle">Write a secret word</h2>
+          </div>
+        </div>
+
+        <div class="word-secret-card">
+
+          <span class="word-secret-icon">?</span>
+
+          <h3 id="wordSecretPlayer">Simon's turn</h3>
+
+          <p id="wordSecretDescription">
+            Write a secret word that Leslie will have to discover.
+          </p>
+
+          <label for="wordSecretInput">Your secret word</label>
+
+          <input type="password"
+            id="wordSecretInput"
+            placeholder="Type your secret word..."
+            autocomplete="off"
+            maxlength="12">
+
+          <div class="word-secret-visibility">
+            <label>
+              <input type="checkbox" id="wordShowSecret">
+              Show my word while typing
+            </label>
+          </div>
+
+          <p class="word-feedback"
+            id="wordSecretFeedback"
+            aria-live="polite">
+            Choose a word between 4 and 12 letters.
+          </p>
+
+          <button type="button"
+            class="word-start-button"
+            id="wordSaveSecret">
+            Save Secret Word →
+          </button>
+
+        </div>
+
+      </section>
+
+
+      <!-- PASS DEVICE SCREEN -->
+      <section class="word-handoff-section hidden"
+        id="wordHandoffSection">
+
+        <div class="word-handoff-card">
+
+          <span class="word-handoff-icon">♥</span>
+
+          <span>READY FOR THE NEXT PLAYER?</span>
+
+          <h2 id="wordHandoffTitle">Pass the game</h2>
+
+          <p id="wordHandoffMessage">
+            Give the device to the next player.
+          </p>
+
+          <button type="button"
+            class="word-start-button"
+            id="wordHandoffContinue">
+            I'm Ready →
+          </button>
+
+        </div>
+
+      </section>
+
+
+      <!-- ACTIVE GAME -->
+      <section class="word-game hidden" id="wordGame">
+
+        <div class="word-game-heading">
+
+          <div>
+            <span id="wordGameModeLabel">SECRET WORD CHALLENGE</span>
+            <h2>Can you guess it?</h2>
+          </div>
+
+          <button type="button"
+            class="word-exit-button"
+            id="wordExit">
+            Exit game
+          </button>
+
+        </div>
+
+
+        <!-- SCOREBOARD -->
+        <div class="word-scoreboard">
+
+          <div class="word-player-card active"
+            id="wordPlayerOneCard">
+
+            <div>
+              <strong id="wordPlayerOneName">SIMON</strong>
+              <small>Player One</small>
+            </div>
+
+            <span id="wordPlayerOneScore">0</span>
+
+          </div>
+
+
+          <div class="word-player-card"
+            id="wordPlayerTwoCard">
+
+            <div>
+              <strong id="wordPlayerTwoName">LESLIE</strong>
+              <small>Player Two</small>
+            </div>
+
+            <span id="wordPlayerTwoScore">0</span>
+
+          </div>
+
+        </div>
+
+
+        <!-- TURN -->
+        <div class="word-turn-panel" id="wordTurnPanel">
+
+          <span class="word-turn-dot"></span>
+
+          <p id="wordTurnText">Simon's turn to guess</p>
+
+        </div>
+
+
+        <div class="word-round-label" id="wordRoundLabel">
+          CHALLENGE 1
+        </div>
+
+
+        <!-- SECRET WORD DISPLAY -->
+        <div class="word-letter-section">
+
+          <span class="word-game-eyebrow">THE MYSTERY WORD</span>
+
+          <h3>Discover the hidden word</h3>
+
+          <p>
+            Guess one letter at a time. Correct letters will
+            appear in their positions.
+          </p>
+
+          <div class="word-hidden-letters"
+            id="wordHiddenLetters"
+            aria-live="polite">
+          </div>
+
+          <div class="word-attempts">
+            <span>ATTEMPTS REMAINING</span>
+            <strong id="wordAttemptsRemaining">8</strong>
+          </div>
+
+        </div>
+
+
+        <!-- LETTER GUESSING -->
+        <div class="word-entry-section">
+
+          <label for="wordGuessInput">Guess a letter</label>
+
+          <div class="word-entry-row">
+
+            <input type="text"
+              id="wordGuessInput"
+              placeholder="Enter one letter..."
+              maxlength="1"
+              autocomplete="off">
+
+            <button type="button"
+              id="wordGuessSubmit">
+              Guess Letter
+            </button>
+
+          </div>
+
+          <p class="word-feedback"
+            id="wordFeedback"
+            aria-live="polite">
+            Think carefully. Every guess counts.
+          </p>
+
+        </div>
+
+
+        <!-- LETTER HISTORY -->
+        <div class="word-history-section">
+
+          <div class="word-history-heading">
+            <h3>Letters guessed</h3>
+            <span>THIS CHALLENGE</span>
+          </div>
+
+          <div class="word-history-list"
+            id="wordHistoryList">
+            <p>No letters guessed yet.</p>
+          </div>
+
+        </div>
+
+
+        <!-- CONTROLS -->
+        <div class="word-controls">
+
+          <button type="button"
+            class="word-control-button secondary"
+            id="wordRestart">
+            Restart Game
+          </button>
+
+        </div>
+
+      </section>
+
+
+      <!-- ROUND RESULT -->
+      <section class="word-result hidden"
+        id="wordResult">
+
+        <div class="word-result-icon" id="wordResultIcon">Aa</div>
+
+        <span id="wordResultEyebrow">CHALLENGE COMPLETE</span>
+
+        <h2 id="wordResultTitle">Well played!</h2>
+
+        <p id="wordResultMessage">
+          You discovered the secret word.
+        </p>
+
+        <div class="word-reveal-card">
+
+          <small>THE SECRET WORD WAS</small>
+
+          <strong id="wordRevealedSecret">
+            LOVE
+          </strong>
+
+        </div>
+
+
+        <div class="word-result-scores">
+
+          <div>
+            <small id="wordResultPlayerOneName">SIMON</small>
+            <strong id="wordResultPlayerOneScore">0</strong>
+          </div>
+
+          <div>
+            <small id="wordResultPlayerTwoName">LESLIE</small>
+            <strong id="wordResultPlayerTwoScore">0</strong>
+          </div>
+
+        </div>
+
+
+        <div class="word-result-actions">
+
+          <button type="button"
+            class="word-start-button"
+            id="wordNextChallenge">
+            Next Challenge →
+          </button>
+
+          <button type="button"
+            class="word-control-button secondary"
+            id="wordPlayAgain">
+            Play Again
+          </button>
+
+          <button type="button"
+            class="word-control-button secondary"
+            id="wordResultHome">
+            Back to Games
+          </button>
+
+        </div>
+
+      </section>
+
+
+      <!-- FINAL RESULT -->
+      <section class="word-final-result hidden"
+        id="wordFinalResult">
+
+        <span>OUR WORD BATTLE</span>
+
+        <h2 id="wordFinalTitle">What a battle!</h2>
+
+        <p id="wordFinalMessage">
+          You both did wonderfully.
+        </p>
+
+        <div class="word-result-scores">
+
+          <div>
+            <small>SIMON</small>
+            <strong id="wordFinalSimonScore">0</strong>
+          </div>
+
+          <div>
+            <small>LESLIE</small>
+            <strong id="wordFinalLeslieScore">0</strong>
+          </div>
+
+        </div>
+
+        <button type="button"
+          class="word-start-button"
+          id="wordFinalPlayAgain">
+          Play Another Game →
+        </button>
+
+      </section>
+
+
+      <!-- EXIT CONFIRMATION -->
+      <div class="word-exit-modal hidden"
+        id="wordExitModal">
+
+        <div class="word-modal-backdrop"
+          id="wordExitBackdrop"></div>
+
+        <div class="word-modal-card">
+
+          <span class="word-modal-heart">♥</span>
+
+          <h2>Leave this word battle?</h2>
+
+          <p>
+            Your current challenge may end if you leave.
+          </p>
+
+          <div class="word-modal-actions">
+
+            <button type="button"
+              class="word-control-button secondary"
+              id="wordCancelExit">
+              Keep Playing
+            </button>
+
+            <button type="button"
+              class="word-start-button"
+              id="wordConfirmExit">
+              Leave Game
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <footer class="word-battle-footer">
+      <p>Every game is sweeter when we're playing together. ♥</p>
+    </footer>
+
+  </main>
+
+</div>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/config.js"></script>
+<script src="../js/auth-guard.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/navigation.js"></script>
+<script src="../js/games/word-battle.js"></script>
+
+</body>
+</html>

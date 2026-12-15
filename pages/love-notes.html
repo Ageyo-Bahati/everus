@@ -1,0 +1,459 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff9f5">
+
+    <title>Love Letters | EverUs</title>
+    <meta name="description" content="A beautiful collection of love letters written by Simon for Leslie.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/love-notes.css">
+    <link rel="stylesheet" href="../css/memories.css">
+
+<script>document.documentElement.style.visibility = 'hidden';</script>
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-brand">
+            <a href="../dashboard.html" class="brand-name">
+                Ever<span>Us</span><span class="brand-heart">♥</span>
+            </a>
+            <p>Our little world</p>
+        </div>
+
+        <div class="sidebar-couple">
+            <div class="couple-avatar">S <span>♥</span> L</div>
+            <div>
+                <strong>Simon & Leslie</strong>
+                <small>Two hearts, one story</small>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <p class="nav-heading">OUR SPACE</p>
+
+            <a href="../dashboard.html" class="nav-link"><span>⌂</span> Dashboard</a>
+            <a href="our-story.html" class="nav-link"><span>♡</span> Our Story</a>
+            <a href="memory.html" class="nav-link"><span>▧</span> Memories</a>
+            <a href="calendar.html" class="nav-link"><span>▦</span> Our Calendar</a>
+            <a href="journal.html" class="nav-link"><span>✎</span> Our Journal</a>
+            <a href="dreams.html" class="nav-link"><span>☆</span> Our Dreams</a>
+
+            <p class="nav-heading">OUR LITTLE WORLD</p>
+
+            <a href="activities.html" class="nav-link"><span>☼</span> Daily Activities</a>
+            <a href="music.html" class="nav-link"><span>♫</span> Music Room</a>
+            <a href="games.html" class="nav-link"><span>♟</span> Our Games</a>
+            <a href="reading.html" class="nav-link"><span>▤</span> Reading Corner</a>
+            <a href="agreements.html" class="nav-link"><span>♧</span> Little Promises</a>
+            <a href="love-notes.html" class="nav-link active" aria-current="page"><span>✉</span> Love Letters</a>
+            <a href="reasons.html" class="nav-link"><span>♥</span> Reasons I Love You</a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="settings.html" class="nav-link"><span>⚙</span> Settings</a>
+            <p>Made with love, for us. ♥</p>
+        </div>
+
+    </aside>
+
+    <main class="main-content love-notes-main">
+
+        <header class="topbar">
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+            <div class="topbar-label">
+                <span>LOVE LETTERS</span>
+                <small>A thousand words, one love</small>
+            </div>
+
+            <div class="topbar-heart">S <span>♥</span> L</div>
+        </header>
+
+        <section class="love-notes-page">
+
+            <!-- HERO -->
+            <section class="letters-hero">
+
+                <div class="letters-hero-content">
+                    <span class="eyebrow">A THOUSAND WORDS, ONE LOVE</span>
+
+                    <h1>Letters from <em>the heart.</em></h1>
+
+                    <p class="letters-hero-names">Simon <span>♥</span> Leslie</p>
+
+                    <p class="letters-hero-description">
+                        Some feelings deserve more than a passing message.
+                        This is our private little collection of words,
+                        promises, encouragement and reminders of how deeply we care.
+                    </p>
+
+                    <a href="#letterCollection" class="welcome-button">
+                        Explore our letters <span>→</span>
+                    </a>
+                </div>
+
+                <div class="letters-hero-decoration">
+                    <div class="letters-envelope">
+                        <div class="envelope-paper">
+                            <span>To my love</span>
+                            <strong>♥</strong>
+                        </div>
+                        <div class="envelope-flap"></div>
+                    </div>
+
+                    <span class="letters-hero-caption">SEALED WITH LOVE, ALWAYS.</span>
+                </div>
+
+            </section>
+
+            <!-- DAILY REMINDER -->
+            <section class="daily-reminder-section">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">A NEW DAY, A NEW REMINDER</span>
+                        <h2>A little something for today</h2>
+                    </div>
+                    <span class="section-decoration">♥</span>
+                </div>
+
+                <div class="daily-reminder-card">
+
+                    <div class="daily-reminder-date">
+                        <span>TODAY'S DATE</span>
+                        <strong id="reminderDate">Your daily reminder</strong>
+                    </div>
+
+                    <div class="daily-reminder-divider"></div>
+
+                    <div class="daily-reminder-content">
+                        <span>FOR THE DAYS YOU NEED TO HEAR IT</span>
+
+                        <p id="dailyReminderText">
+                            You are loved, you are valued, and you never
+                            have to be perfect to deserve a beautiful love.
+                        </p>
+
+                        <div class="daily-reminder-signature">
+                            A little reminder from EverUs.
+                        </div>
+                    </div>
+
+                    <button type="button" class="secondary-button" id="refreshReminder">
+                        Another reminder <span>↻</span>
+                    </button>
+
+                </div>
+
+            </section>
+
+            <!-- FEATURED LETTERS -->
+            <section class="featured-letters-section">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">SOME WORDS ARE EXTRA SPECIAL</span>
+                        <h2>Letters made for us</h2>
+                        <p>Two collections, written with love and intention.</p>
+                    </div>
+                </div>
+
+                <div class="featured-letters-grid">
+
+                    <article class="featured-letter-card leslie-letter-card">
+
+                        <div class="featured-letter-top">
+                            <span class="featured-letter-label">JUST FOR YOU</span>
+                            <span class="featured-letter-icon">♡</span>
+                        </div>
+
+                        <div class="featured-letter-illustration">
+                            <span>To</span>
+                            <strong>Leslie</strong>
+                            <span>With all my love</span>
+                        </div>
+
+                        <div class="featured-letter-content">
+                            <span>500 LETTERS WRITTEN FOR YOU</span>
+                            <h3>For my favourite person.</h3>
+
+                            <p>
+                                A collection of 500 individual letters dedicated
+                                to Leslie. Words of affection, reassurance,
+                                appreciation, encouragement and everything
+                                Simon sometimes struggles to say out loud.
+                            </p>
+
+                            <div class="featured-letter-meta">
+                                <span id="leslieLetterDate">A letter for today</span>
+                                <span>FROM SIMON</span>
+                            </div>
+                        </div>
+
+                        <div class="featured-letter-actions">
+                            <button type="button" class="primary-button" id="openLeslieLetter">
+                                Explore her letters <span>→</span>
+                            </button>
+
+                            <button type="button" class="icon-button" id="saveLeslieLetter" aria-label="Save Leslie's collection">♡</button>
+                        </div>
+
+                    </article>
+
+                    <article class="featured-letter-card us-letter-card">
+
+                        <div class="featured-letter-top">
+                            <span class="featured-letter-label">FOR BOTH OF US</span>
+                            <span class="featured-letter-icon">∞</span>
+                        </div>
+
+                        <div class="featured-letter-illustration">
+                            <span>To our</span>
+                            <strong>Forever</strong>
+                            <span>Simon & Leslie</span>
+                        </div>
+
+                        <div class="featured-letter-content">
+                            <span>THE STORY WE KEEP WRITING</span>
+                            <h3>For the love we're building.</h3>
+
+                            <p>
+                                Letters about our journey, shared dreams,
+                                commitment and the beautiful work of growing
+                                together through every season.
+                            </p>
+
+                            <div class="featured-letter-meta">
+                                <span id="usLetterDate">A letter for us</span>
+                                <span>FROM OUR HEARTS</span>
+                            </div>
+                        </div>
+
+                        <div class="featured-letter-actions">
+                            <button type="button" class="primary-button" id="openUsLetter">
+                                Read our letter <span>→</span>
+                            </button>
+
+                            <button type="button" class="icon-button" id="saveUsLetter" aria-label="Save our letter">♡</button>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- LETTER COLLECTION -->
+            <section class="letter-collection-section" id="letterCollection">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">A LIBRARY OF LOVE</span>
+                        <h2>500 letters for Leslie</h2>
+                        <p>
+                            Five hundred individual love letters from Simon
+                            to Leslie, for every feeling, moment and season.
+                        </p>
+                    </div>
+
+                    <div class="letter-collection-count">
+                        <strong id="letterCount">500</strong>
+                        <span>LETTERS TO DISCOVER</span>
+                    </div>
+                </div>
+
+                <div class="letter-search-area">
+
+                    <div class="letter-search-box">
+                        <span class="letter-search-icon">⌕</span>
+                        <input
+                            type="search"
+                            id="letterSearch"
+                            placeholder="Search for a letter, feeling or topic..."
+                            aria-label="Search letters"
+                        >
+                    </div>
+
+                    <button type="button" class="secondary-button" id="generateLetterButton">
+                        Surprise me <span>✧</span>
+                    </button>
+
+                </div>
+
+                <div class="letter-category-filters" id="letterCategoryFilters">
+
+                    <button type="button" class="category-filter active" data-category="all" aria-pressed="true">All letters</button>
+                    <button type="button" class="category-filter" data-category="love" aria-pressed="false">Love & affection</button>
+                    <button type="button" class="category-filter" data-category="encouragement" aria-pressed="false">Encouragement</button>
+                    <button type="button" class="category-filter" data-category="patience" aria-pressed="false">Patience</button>
+                    <button type="button" class="category-filter" data-category="communication" aria-pressed="false">Communication</button>
+                    <button type="button" class="category-filter" data-category="trust" aria-pressed="false">Trust</button>
+                    <button type="button" class="category-filter" data-category="growth" aria-pressed="false">Growing together</button>
+
+                </div>
+
+                <div class="letter-collection-grid" id="letterCollectionGrid"></div>
+
+                <div class="letter-collection-bottom">
+                    <p id="letterCollectionStatus">Discover letters written for Leslie.</p>
+
+                    <button type="button" class="secondary-button" id="loadMoreLetters">
+                        Discover more letters <span>↓</span>
+                    </button>
+                </div>
+
+            </section>
+
+            <!-- SAVED LETTERS -->
+            <section class="saved-letters-section">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">THE WORDS WE WANT TO KEEP</span>
+                        <h2>Our saved letters</h2>
+                        <p>
+                            Letters worth returning to, whenever we need
+                            a little reminder of our love.
+                        </p>
+                    </div>
+                    <span class="section-decoration">♡</span>
+                </div>
+
+                <div class="saved-letters-grid" id="savedLettersGrid">
+
+                    <div class="saved-letters-empty" id="savedLettersEmpty">
+                        <span>♡</span>
+                        <h3>Your favourite words belong here.</h3>
+                        <p>
+                            Save letters that mean something special
+                            and find them here whenever you need them.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- CLOSING -->
+            <section class="letters-closing">
+
+                <div class="letters-closing-decoration">♥</div>
+
+                <span>FROM MY HEART TO YOURS</span>
+
+                <h2>
+                    Some words are written.<br>
+                    Others are felt forever.
+                </h2>
+
+                <p>
+                    May we never run out of reasons to remind each other
+                    how much we matter. And may we always find the words
+                    to choose love, even on the difficult days.
+                </p>
+
+                <div class="letters-closing-signature">Forever yours, Simon.</div>
+                <span class="letters-closing-footer">SIMON ♥ LESLIE</span>
+
+            </section>
+
+        </section>
+
+        <footer class="page-footer">
+            Made with love, for our forever. ♥
+        </footer>
+
+    </main>
+
+</div>
+
+<!-- LETTER READER -->
+<div class="letter-reader-modal" id="letterReaderModal" aria-hidden="true" hidden>
+
+    <div class="letter-reader-backdrop" id="letterReaderBackdrop"></div>
+
+    <div
+        class="letter-reader-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="letterReaderTitle"
+    >
+
+        <button
+            type="button"
+            class="letter-reader-close"
+            id="closeLetterReader"
+            aria-label="Close letter"
+        >×</button>
+
+        <div class="letter-reader-paper">
+
+            <div class="letter-reader-decoration">♥</div>
+
+            <span class="letter-reader-label" id="letterReaderLabel">A LETTER FROM THE HEART</span>
+
+            <h2 id="letterReaderTitle">A little message for you.</h2>
+
+            <div class="letter-reader-meta" id="letterReaderMeta">
+                <span id="readerAuthor">Your beloved hubby</span>
+                <span id="readerRecipient">My beloved lovely favorite wife-to-be, Leslie</span>
+            </div>
+
+            <span class="letter-reader-date" id="letterReaderDate">Written with love</span>
+
+            <div class="letter-reader-divider"></div>
+
+            <div class="letter-reader-body" id="letterReaderBody">
+                Your letter will appear here.
+            </div>
+
+            <div class="letter-reader-signature" id="letterReaderSignature">
+                With all my love, Simon.
+            </div>
+
+            <div class="letter-reader-footer">SIMON ♥ LESLIE</div>
+
+        </div>
+
+        <div class="letter-reader-actions">
+
+            <button type="button" class="secondary-button" id="saveReaderLetter">
+                Save this letter <span>♡</span>
+            </button>
+
+            <button type="button" class="primary-button" id="finishReadingLetter">
+                Close letter
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/config.js"></script>
+<script src="../js/auth-guard.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/navigation.js"></script>
+<script src="../js/love-notes.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+
+# Supabase local temporary files
+supabase/.temp/
+
+# Local backups
+*.bak
+*.tmp
+
+# Backup files
+*.backup.js
+*.js.backup
+*.bak

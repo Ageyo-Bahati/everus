@@ -1,0 +1,455 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Memory Challenge | EverUs</title>
+  <meta name="description" content="A little memory challenge for Simon and Leslie.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/memories.css">
+  <link rel="stylesheet" href="../css/memory-challenge.css">
+
+<script>document.documentElement.style.visibility = 'hidden';</script>
+</head>
+
+<body>
+
+  <div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+      <div class="sidebar-brand">
+        <a href="../dashboard.html" class="brand-name">
+          Ever<span>Us</span><span class="brand-heart">♥</span>
+        </a>
+        <p>Our little world</p>
+      </div>
+
+      <div class="sidebar-couple">
+        <div class="couple-avatar">S <span>♥</span> L</div>
+        <div>
+          <strong>Simon & Leslie</strong>
+          <small>Two hearts, one story</small>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+
+        <p class="nav-heading">OUR SPACE</p>
+
+        <a href="../dashboard.html" class="nav-link">
+          <span>⌂</span> Dashboard
+        </a>
+
+        <a href="../pages/our-story.html" class="nav-link">
+          <span>♡</span> Our Story
+        </a>
+
+        <a href="../pages/memories.html" class="nav-link">
+          <span>▧</span> Memories
+        </a>
+
+        <a href="../pages/calendar.html" class="nav-link">
+          <span>▦</span> Our Calendar
+        </a>
+
+        <a href="../pages/journal.html" class="nav-link">
+          <span>✎</span> Our Journal
+        </a>
+
+        <a href="../pages/dreams.html" class="nav-link">
+          <span>☆</span> Our Dreams
+        </a>
+
+        <p class="nav-heading">OUR LITTLE WORLD</p>
+
+        <a href="../pages/activities.html" class="nav-link">
+          <span>♡</span> Daily Activities
+        </a>
+
+        <a href="../pages/music.html" class="nav-link">
+          <span>♫</span> Music Room
+        </a>
+
+        <a href="../pages/games.html" class="nav-link active">
+          <span>♧</span> Our Games
+        </a>
+
+        <a href="../pages/reading.html" class="nav-link">
+          <span>▤</span> Reading Corner
+        </a>
+
+        <a href="../pages/agreements.html" class="nav-link">
+          <span>∞</span> Little Promises
+        </a>
+
+        <a href="../pages/love-letters.html" class="nav-link">
+          <span>✉</span> Love Letters
+        </a>
+
+        <a href="../pages/reasons.html" class="nav-link">
+          <span>♥</span> Reasons I Love You
+        </a>
+
+      </nav>
+
+      <div class="sidebar-bottom">
+        <a href="../pages/settings.html" class="nav-link">
+          <span>⚙</span> Settings
+        </a>
+        <p>Made with love, for us. ♥</p>
+      </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content memories-main">
+
+      <!-- TOPBAR -->
+      <header class="topbar">
+
+        <button class="menu-toggle" id="menuToggle"
+          aria-label="Open navigation">☰</button>
+
+        <div class="topbar-label">
+          <span>OUR GAMES</span>
+          <small>Memory Challenge</small>
+        </div>
+
+        <div class="topbar-heart">S <span>♥</span> L</div>
+
+      </header>
+
+      <!-- MEMORY CHALLENGE -->
+      <section class="memory-page">
+
+        <div class="memory-container">
+
+          <!-- INTRO -->
+          <div class="memory-intro">
+
+            <a href="../pages/games.html" class="memory-back-link">
+              <span>←</span> Back to Our Games
+            </a>
+
+            <span class="memory-eyebrow">A LITTLE TEST OF MEMORY</span>
+
+            <h1>Memory <span>Challenge</span></h1>
+
+            <p>
+              Turn over the cards, find the matching pairs,
+              and see how sharp your memory really is.
+            </p>
+
+          </div>
+
+          <!-- GAME MODES -->
+          <section class="memory-modes">
+
+            <div class="memory-modes-heading">
+              <span class="memory-small-label">CHOOSE YOUR EXPERIENCE</span>
+              <h2>A little game for two hearts</h2>
+              <p>
+                Play on your own or challenge each other from wherever you are.
+              </p>
+            </div>
+
+            <div class="memory-mode-grid">
+
+              <!-- SOLO PRACTICE -->
+              <article class="memory-mode-card solo-mode">
+
+                <div class="memory-mode-top">
+                  <span class="memory-mode-number">01 / SOLO</span>
+
+                  <span class="memory-mode-icon">
+                    <i class="fas fa-brain"></i>
+                  </span>
+                </div>
+
+                <div class="memory-mode-content">
+                  <span class="memory-mode-kicker">A MOMENT FOR YOURSELF</span>
+
+                  <h3>Solo Practice</h3>
+
+                  <p>
+                    Challenge your own memory. Find every matching
+                    pair, beat your previous score and sharpen your mind.
+                  </p>
+                </div>
+
+                <div class="memory-mode-bottom">
+                  <span class="memory-mode-status">
+                    <span class="status-dot"></span>
+                    Ready to play
+                  </span>
+
+                  <span class="memory-mode-arrow">01</span>
+                </div>
+
+              </article>
+
+              <!-- PLAY TOGETHER -->
+              <article class="memory-mode-card couple-mode">
+
+                <div class="memory-mode-top">
+                  <span class="memory-mode-number">02 / TOGETHER</span>
+
+                  <span class="memory-mode-icon">
+                    <i class="fas fa-heart"></i>
+                  </span>
+                </div>
+
+                <div class="memory-mode-content">
+                  <span class="memory-mode-kicker">A LITTLE FRIENDLY COMPETITION</span>
+
+                  <h3>Play Together</h3>
+
+                  <p>
+                    Simon vs Leslie. Play from separate devices,
+                    compete in the same game and discover who
+                    has the sharper memory.
+                  </p>
+                </div>
+
+                <div class="memory-mode-bottom">
+                  <span class="memory-mode-status multiplayer-status">
+                    <span class="status-dot"></span>
+                    Online multiplayer
+                  </span>
+
+                  <span class="memory-mode-arrow">02</span>
+                </div>
+
+              </article>
+
+            </div>
+
+          </section>
+
+          <!-- SETUP -->
+          <section class="memory-setup" id="memorySetup">
+
+            <div class="memory-section-heading">
+              <span class="memory-small-label">SOLO PRACTICE</span>
+              <h2>Choose your challenge</h2>
+              <p>Select a difficulty before we begin.</p>
+            </div>
+
+            <div class="memory-difficulty-grid">
+
+              <label class="memory-difficulty-option">
+                <input type="radio" name="memoryDifficulty"
+                  value="easy" checked>
+
+                <span class="memory-difficulty-card">
+                  <span class="memory-difficulty-number">01</span>
+                  <strong>Easy</strong>
+                  <span>6 matching pairs</span>
+                  <small>12 cards</small>
+                </span>
+              </label>
+
+              <label class="memory-difficulty-option">
+                <input type="radio" name="memoryDifficulty"
+                  value="medium">
+
+                <span class="memory-difficulty-card">
+                  <span class="memory-difficulty-number">02</span>
+                  <strong>Medium</strong>
+                  <span>10 matching pairs</span>
+                  <small>20 cards</small>
+                </span>
+              </label>
+
+              <label class="memory-difficulty-option">
+                <input type="radio" name="memoryDifficulty"
+                  value="hard">
+
+                <span class="memory-difficulty-card">
+                  <span class="memory-difficulty-number">03</span>
+                  <strong>Hard</strong>
+                  <span>15 matching pairs</span>
+                  <small>30 cards</small>
+                </span>
+              </label>
+
+            </div>
+
+            <div class="memory-setup-footer">
+              <p>
+                Find every matching pair using as few moves as possible.
+              </p>
+
+              <button class="memory-primary-button" id="startMemoryGame">
+                LET'S PLAY <span>→</span>
+              </button>
+            </div>
+
+          </section>
+
+          <!-- ACTIVE GAME -->
+          <section class="memory-game hidden" id="memoryGame">
+
+            <div class="memory-game-top">
+
+              <div class="memory-game-heading">
+                <span class="memory-small-label">YOUR CHALLENGE</span>
+                <h2>Find the matching pairs</h2>
+                <p id="memoryInstruction">
+                  Turn over two cards to find a match.
+                </p>
+              </div>
+
+              <button class="memory-text-button" id="exitMemoryGame">
+                Exit game
+              </button>
+
+            </div>
+
+            <!-- STATS -->
+            <div class="memory-stats">
+
+              <div class="memory-stat">
+                <span>Moves</span>
+                <strong id="memoryMoves">0</strong>
+              </div>
+
+              <div class="memory-stat">
+                <span>Matches</span>
+                <strong id="memoryMatches">0 / 6</strong>
+              </div>
+
+              <div class="memory-stat">
+                <span>Time</span>
+                <strong id="memoryTimer">00:00</strong>
+              </div>
+
+            </div>
+
+            <!-- CARD GRID -->
+            <div class="memory-card-grid"
+              id="memoryCardGrid"
+              aria-label="Memory challenge cards">
+            </div>
+
+            <div class="memory-game-footer">
+              <p>Take your time. Every little detail matters.</p>
+
+              <button class="memory-secondary-button"
+                id="restartMemoryGame">
+                Restart challenge
+              </button>
+            </div>
+
+          </section>
+
+          <!-- COMPLETION -->
+          <section class="memory-complete hidden" id="memoryComplete">
+
+            <div class="memory-complete-content">
+
+              <span class="memory-small-label">CHALLENGE COMPLETED</span>
+
+              <h2>You found them <span>all!</span></h2>
+
+              <p>
+                Every pair found. Your memory did not let you down.
+              </p>
+
+              <div class="memory-results">
+
+                <div class="memory-result">
+                  <span>Total moves</span>
+                  <strong id="finalMemoryMoves">0</strong>
+                </div>
+
+                <div class="memory-result">
+                  <span>Completion time</span>
+                  <strong id="finalMemoryTime">00:00</strong>
+                </div>
+
+                <div class="memory-result">
+                  <span>Matching pairs</span>
+                  <strong id="finalMemoryPairs">0</strong>
+                </div>
+
+              </div>
+
+              <div class="memory-complete-actions">
+
+                <button class="memory-primary-button" id="playMemoryAgain">
+                  Play Again <span>→</span>
+                </button>
+
+                <button class="memory-secondary-button"
+                  id="backToMemorySetup">
+                  Change Difficulty
+                </button>
+
+              </div>
+
+            </div>
+
+          </section>
+
+        </div>
+
+      </section>
+
+    </main>
+
+  </div>
+
+  <!-- EXIT CONFIRMATION -->
+  <div class="memory-modal hidden" id="memoryExitModal">
+
+    <div class="memory-modal-backdrop"
+      id="memoryExitBackdrop"></div>
+
+    <div class="memory-modal-content">
+
+      <span class="memory-small-label">LEAVING SO SOON?</span>
+
+      <h2>End this challenge?</h2>
+
+      <p>Your current progress will be lost if you leave.</p>
+
+      <div class="memory-modal-actions">
+
+        <button class="memory-secondary-button" id="cancelMemoryExit">
+          Keep Playing
+        </button>
+
+        <button class="memory-danger-button" id="confirmMemoryExit">
+          Exit Challenge
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- SHARED SCRIPTS -->
+  
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/config.js"></script>
+<script src="../js/auth-guard.js"></script>
+<script src="../js/main.js"></script>
+  <script src="../js/navigation.js"></script>
+
+  <!-- GAME SCRIPT -->
+  <script src="../js/games/memory-challenge.js"></script>
+
+</body>
+</html>

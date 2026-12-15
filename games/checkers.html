@@ -1,0 +1,439 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Checkers | EverUs</title>
+  <meta name="description" content="A little strategy challenge for Simon and Leslie. Play Checkers together in EverUs.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/checkers.css">
+  <link rel="stylesheet" href="../css/memories.css">
+
+<script>document.documentElement.style.visibility = 'hidden';</script>
+</head>
+
+<body>
+
+<div class="app-layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+
+    <div class="sidebar-brand">
+      <a href="../dashboard.html" class="brand-name">
+        Ever<span>Us</span><span class="brand-heart">♥</span>
+      </a>
+      <p>Our little world</p>
+    </div>
+
+    <div class="sidebar-couple">
+      <div class="couple-avatar">S <span>♥</span> L</div>
+      <div>
+        <strong>Simon & Leslie</strong>
+        <small>Two hearts, one story</small>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav">
+
+      <p class="nav-heading">OUR SPACE</p>
+
+      <a href="../dashboard.html" class="nav-link">
+        <span>⌂</span> Dashboard
+      </a>
+
+      <a href="../pages/our-story.html" class="nav-link">
+        <span>♡</span> Our Story
+      </a>
+
+      <a href="../pages/memories.html" class="nav-link">
+        <span>▧</span> Memories
+      </a>
+
+      <a href="../pages/calendar.html" class="nav-link">
+        <span>▦</span> Our Calendar
+      </a>
+
+      <a href="../pages/journal.html" class="nav-link">
+        <span>✎</span> Our Journal
+      </a>
+
+      <a href="../pages/dreams.html" class="nav-link">
+        <span>☆</span> Our Dreams
+      </a>
+
+      <p class="nav-heading">OUR LITTLE WORLD</p>
+
+      <a href="../pages/activities.html" class="nav-link">
+        <span>♡</span> Daily Activities
+      </a>
+
+      <a href="../pages/music.html" class="nav-link">
+        <span>♫</span> Music Room
+      </a>
+
+      <a href="../pages/games.html" class="nav-link active">
+        <span>♧</span> Our Games
+      </a>
+
+      <a href="../pages/reading.html" class="nav-link">
+        <span>▤</span> Reading Corner
+      </a>
+
+      <a href="../pages/agreements.html" class="nav-link">
+        <span>∞</span> Little Promises
+      </a>
+
+      <a href="../pages/love-letters.html" class="nav-link">
+        <span>✉</span> Love Letters
+      </a>
+
+      <a href="../pages/reasons.html" class="nav-link">
+        <span>♥</span> Reasons I Love You
+      </a>
+
+    </nav>
+
+    <div class="sidebar-bottom">
+      <a href="../pages/settings.html" class="nav-link">
+        <span>⚙</span> Settings
+      </a>
+      <p>Made with love, for us. ♥</p>
+    </div>
+
+  </aside>
+
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content checkers-main">
+
+    <header class="topbar">
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation">☰</button>
+
+      <div class="topbar-label">
+        <span>OUR GAMES</span>
+        <small>A little friendly competition</small>
+      </div>
+
+      <div class="topbar-heart">S <span>♥</span> L</div>
+
+    </header>
+
+
+    <section class="checkers-content">
+
+      <!-- PAGE INTRO -->
+      <div class="checkers-welcome">
+        <a href="../pages/games.html" class="checkers-back-link">
+          ← Back to Our Games
+        </a>
+
+        <span class="checkers-eyebrow">STRATEGY · PATIENCE · FUN</span>
+
+        <h1>Checkers</h1>
+
+        <p>
+          Think ahead, plan your moves and capture your way
+          to victory. A little friendly competition for two.
+        </p>
+      </div>
+
+
+      <!-- GAME SETUP -->
+      <section class="checkers-setup" id="checkersSetup">
+
+        <div class="checkers-panel-heading">
+          <span>LET THE CHALLENGE BEGIN</span>
+          <h2>Who's playing today?</h2>
+          <p>Choose how you would like to play.</p>
+        </div>
+
+        <div class="checkers-mode-grid">
+
+          <button type="button" class="checkers-mode-card active"
+            id="checkersLocalMode">
+
+            <span class="checkers-mode-icon">S · L</span>
+            <strong>Simon & Leslie</strong>
+            <small>Take turns on the same board.</small>
+            <span class="checkers-mode-action">Play together →</span>
+
+          </button>
+
+          <button type="button" class="checkers-mode-card"
+            id="checkersComputerMode">
+
+            <span class="checkers-mode-icon">♟</span>
+            <strong>Practice Mode</strong>
+            <small>Practice your strategy against the computer.</small>
+            <span class="checkers-mode-action">Play against Computer →</span>
+
+          </button>
+
+        </div>
+
+
+        <!-- COMPUTER DIFFICULTY -->
+        <div class="checkers-difficulty hidden" id="checkersDifficulty">
+
+          <div class="checkers-panel-heading">
+            <span>CHOOSE YOUR CHALLENGE</span>
+            <h2>Computer difficulty</h2>
+            <p>Choose a level that suits your strategy.</p>
+          </div>
+
+          <div class="checkers-difficulty-options">
+
+            <label class="checkers-difficulty-option">
+              <input type="radio" name="checkersDifficulty"
+                value="easy" checked>
+              <span>
+                <strong>Easy</strong>
+                <small>Relaxed play. Learn and practise.</small>
+              </span>
+            </label>
+
+            <label class="checkers-difficulty-option">
+              <input type="radio" name="checkersDifficulty"
+                value="medium">
+              <span>
+                <strong>Medium</strong>
+                <small>More planning, stronger challenges.</small>
+              </span>
+            </label>
+
+            <label class="checkers-difficulty-option">
+              <input type="radio" name="checkersDifficulty"
+                value="hard">
+              <span>
+                <strong>Hard</strong>
+                <small>Advanced strategy. A serious challenge.</small>
+              </span>
+            </label>
+
+          </div>
+
+        </div>
+
+
+        <div class="checkers-rules-note">
+          <strong>How to play</strong>
+          <p>
+            Move diagonally, capture your opponent's pieces,
+            and reach the opposite end to become a king.
+            The player who captures all opposing pieces or
+            leaves them with no legal moves wins.
+          </p>
+        </div>
+
+        <button type="button" class="checkers-start-button"
+          id="checkersStart">
+          Start Two-Player Game →
+        </button>
+
+      </section>
+
+
+      <!-- ACTIVE GAME -->
+      <section class="checkers-game hidden" id="checkersGame">
+
+        <div class="checkers-game-heading">
+          <div>
+            <span id="checkersGameModeLabel">HUBBY & WIFEY</span>
+            <h2>Our Checkers Match</h2>
+          </div>
+
+          <button type="button" class="checkers-exit-button"
+            id="checkersExit">
+            Exit game
+          </button>
+        </div>
+
+
+        <!-- SCOREBOARD -->
+        <div class="checkers-scoreboard">
+
+          <div class="checkers-player-card active" id="checkersRedCard">
+            <div class="checkers-player-piece red-piece"></div>
+            <div>
+              <strong>HUBBY</strong>
+              <small>Red pieces</small>
+            </div>
+            <span class="checkers-player-score" id="checkersRedScore">0</span>
+          </div>
+
+          <div class="checkers-player-card" id="checkersBlackCard">
+            <div class="checkers-player-piece black-piece"></div>
+            <div>
+              <strong>WIFEY</strong>
+              <small>Black pieces</small>
+            </div>
+            <span class="checkers-player-score" id="checkersBlackScore">0</span>
+          </div>
+
+        </div>
+
+
+        <!-- TURN INDICATOR -->
+        <div class="checkers-turn-panel" id="checkersTurnPanel">
+          <span class="checkers-turn-dot"></span>
+          <p id="checkersTurnText">HUBBY's turn</p>
+        </div>
+
+
+        <!-- BOARD -->
+        <div class="checkers-board-wrap">
+
+          <div class="checkers-board" id="checkersBoard"
+            role="group" aria-label="Checkers game board">
+
+            <!-- JavaScript creates the 64 squares and labelled pieces here -->
+
+          </div>
+
+        </div>
+
+
+        <!-- GAME MESSAGE -->
+        <div class="checkers-message" id="checkersMessage" aria-live="polite">
+          Select one of your pieces to see its legal moves.
+        </div>
+
+
+        <!-- GAME CONTROLS -->
+        <div class="checkers-controls">
+
+          <button type="button" class="checkers-control-button"
+            id="checkersNewGame">
+            New Game
+          </button>
+
+          <button type="button" class="checkers-control-button secondary"
+            id="checkersRestart">
+            Restart Round
+          </button>
+
+        </div>
+
+
+        <div class="checkers-help">
+          <strong>Remember</strong>
+          <p>
+            HUBBY plays Red and WIFEY plays Black.
+            Regular pieces move forward diagonally.
+            Kings can move in both directions.
+            Captures are compulsory when available.
+          </p>
+        </div>
+
+      </section>
+
+
+      <!-- ROUND RESULT -->
+      <section class="checkers-result hidden" id="checkersResult">
+
+        <div class="checkers-result-icon" id="checkersResultIcon">♥</div>
+
+        <span>ROUND COMPLETE</span>
+
+        <h2 id="checkersResultTitle">Well played!</h2>
+
+        <p id="checkersResultMessage">
+          A wonderful match between the two of you.
+        </p>
+
+        <div class="checkers-result-scores">
+
+          <div>
+            <small>HUBBY</small>
+            <strong id="checkersResultRedScore">0</strong>
+          </div>
+
+          <div>
+            <small>WIFEY</small>
+            <strong id="checkersResultBlackScore">0</strong>
+          </div>
+
+        </div>
+
+        <div class="checkers-result-actions">
+
+          <button type="button" class="checkers-start-button"
+            id="checkersPlayAgain">
+            Play Again →
+          </button>
+
+          <button type="button" class="checkers-control-button secondary"
+            id="checkersResultHome">
+            Back to Games
+          </button>
+
+        </div>
+
+      </section>
+
+
+      <!-- EXIT CONFIRMATION -->
+      <div class="checkers-modal hidden" id="checkersExitModal">
+
+        <div class="checkers-modal-backdrop"
+          id="checkersExitBackdrop"></div>
+
+        <div class="checkers-modal-card">
+
+          <span class="checkers-modal-heart">♥</span>
+
+          <h2>Leave this match?</h2>
+
+          <p>Your current round will end if you leave.</p>
+
+          <div class="checkers-modal-actions">
+
+            <button type="button" class="checkers-control-button secondary"
+              id="checkersCancelExit">
+              Keep Playing
+            </button>
+
+            <button type="button" class="checkers-start-button"
+              id="checkersConfirmExit">
+              Leave Game
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <footer class="checkers-footer">
+      <p>Every game is sweeter when we're playing together. ♥</p>
+    </footer>
+
+  </main>
+
+</div>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/config.js"></script>
+<script src="../js/auth-guard.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/navigation.js"></script>
+<script src="../js/games/checkers.js"></script>
+
+</body>
+</html>

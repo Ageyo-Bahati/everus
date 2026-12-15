@@ -1,0 +1,982 @@
+
+/* =========================================
+   EVERUS — OUR STORY
+   Romantic Timeline & Story Styling
+========================================= */
+
+.story-main {
+  background: #fff9f5;
+  color: #29252a;
+  overflow-x: hidden;
+}
+
+.story-main .topbar {
+  background: rgba(255, 249, 245, 0.95);
+}
+
+/* HERO */
+
+.story-hero {
+  min-height: 490px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 75px 25px;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(244, 191, 203, 0.65), transparent 35%),
+    radial-gradient(circle at 85% 75%, rgba(248, 232, 233, 0.9), transparent 35%),
+    linear-gradient(135deg, #f8e8e9, #fff9f5 55%, #f4bfcB);
+}
+
+.story-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 750px;
+}
+
+.story-eyebrow,
+.section-eyebrow {
+  display: inline-block;
+  color: #a16d7e;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.story-hero h1 {
+  margin: 20px 0 5px;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(55px, 8vw, 88px);
+  line-height: 1.1;
+  font-weight: 500;
+  color: #593b48;
+}
+
+.story-hero h1 span {
+  color: #d78da3;
+}
+
+.story-handwriting {
+  font-family: "Caveat", cursive;
+  font-size: clamp(27px, 4vw, 37px);
+  color: #b77e91;
+  margin: 12px 0 20px;
+}
+
+.story-intro {
+  max-width: 520px;
+  margin: 0 auto;
+  font-size: 14px;
+  line-height: 1.9;
+  color: #78636b;
+}
+
+.story-hero-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 30px;
+  padding: 14px 25px;
+  border-radius: 40px;
+  background: #593b48;
+  color: #fff9f5;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.story-hero-button:hover {
+  background: #805767;
+  transform: translateY(-3px);
+}
+
+.story-hero-button span {
+  font-size: 18px;
+}
+
+.hero-decoration {
+  position: absolute;
+  color: rgba(183, 126, 145, 0.18);
+  pointer-events: none;
+}
+
+.hero-decoration-one {
+  font-size: 130px;
+  top: 40px;
+  left: 7%;
+  transform: rotate(-20deg);
+}
+
+.hero-decoration-two {
+  font-size: 110px;
+  bottom: 25px;
+  right: 8%;
+  transform: rotate(15deg);
+}
+
+/* SECTION HEADINGS */
+
+.section-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 45px;
+  padding: 0 15px;
+}
+
+.section-heading h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(28px, 4vw, 39px);
+  font-weight: 500;
+  color: #593b48;
+  margin: 12px 0;
+}
+
+.section-heading > p {
+  color: #917d83;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* BEGINNING */
+
+.beginning-section {
+  padding: 85px 7%;
+}
+
+.beginning-card {
+  max-width: 950px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: white;
+  border: 1px solid #f1dfe2;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 45px rgba(89, 59, 72, 0.06);
+}
+
+.beginning-image {
+  min-height: 330px;
+  background:
+    linear-gradient(145deg, rgba(244, 191, 203, 0.5), rgba(248, 232, 233, 0.9)),
+    #f8e8e9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
+
+.beginning-image-placeholder {
+  text-align: center;
+  color: #a16d7e;
+}
+
+.beginning-image-placeholder span {
+  display: block;
+  font-size: 55px;
+  margin-bottom: 12px;
+}
+
+.beginning-image-placeholder p {
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+  margin: 0 0 8px;
+  color: #593b48;
+}
+
+.beginning-image-placeholder small {
+  font-size: 11px;
+  color: #987b85;
+}
+
+.beginning-details {
+  padding: 50px 45px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.date-label {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #bd8295;
+}
+
+.beginning-details h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 35px;
+  font-weight: 500;
+  color: #593b48;
+  margin: 17px 0 5px;
+}
+
+.beginning-time {
+  font-size: 12px;
+  color: #a28b93;
+}
+
+.beginning-divider {
+  width: 45px;
+  height: 2px;
+  background: #e8bdc9;
+  margin: 25px 0;
+}
+
+.beginning-message {
+  font-size: 13px;
+  line-height: 2;
+  color: #786b70;
+}
+
+.beginning-signature {
+  font-family: "Caveat", cursive;
+  font-size: 25px;
+  color: #b77e91;
+  margin-top: 15px;
+}
+
+/* TIMELINE */
+
+.timeline-section {
+  padding: 85px 7%;
+  background: #fdf1f1;
+}
+
+.timeline {
+  position: relative;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 10px 0;
+}
+
+.timeline-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 25px;
+  width: 1px;
+  background: #e6bac7;
+}
+
+.timeline-item {
+  position: relative;
+  padding-left: 85px;
+  margin-bottom: 35px;
+}
+
+.timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+.timeline-marker {
+  position: absolute;
+  z-index: 2;
+  left: 10px;
+  top: 22px;
+  width: 31px;
+  height: 31px;
+  border-radius: 50%;
+  background: #fff9f5;
+  border: 1px solid #e5bdc9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #bd8295;
+  font-size: 13px;
+}
+
+.timeline-card {
+  padding: 30px 35px;
+  background: #fff;
+  border: 1px solid #f0dfe2;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(89, 59, 72, 0.035);
+}
+
+.timeline-date {
+  color: #bd8295;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.timeline-card h3 {
+  margin: 13px 0;
+  color: #593b48;
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+  font-weight: 500;
+}
+
+.timeline-card p {
+  color: #82747a;
+  font-size: 13px;
+  line-height: 1.9;
+  max-width: 580px;
+}
+
+.timeline-tag {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 7px 13px;
+  border-radius: 30px;
+  background: #f8e8e9;
+  color: #a16d7e;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.timeline-item-empty .timeline-card {
+  background: rgba(255, 255, 255, 0.7);
+  border-style: dashed;
+}
+
+/* ENDING */
+
+.story-ending {
+  padding: 95px 20px;
+  text-align: center;
+  background:
+    radial-gradient(circle at center, #f8e8e9, #fff9f5 70%);
+}
+
+.ending-heart {
+  font-size: 35px;
+  color: #c9879b;
+  margin-bottom: 22px;
+  animation: storyHeartbeat 2s infinite;
+}
+
+.story-ending h2 {
+  max-width: 650px;
+  margin: 15px auto;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(31px, 5vw, 47px);
+  line-height: 1.3;
+  font-weight: 500;
+  color: #593b48;
+}
+
+.story-ending > p {
+  max-width: 490px;
+  margin: 15px auto;
+  color: #87757d;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.ending-signature {
+  font-family: "Caveat", cursive;
+  font-size: 29px;
+  color: #b77e91;
+  margin-top: 30px;
+}
+
+.ending-names {
+  margin-top: 17px;
+  color: #593b48;
+  font-family: "Playfair Display", serif;
+  font-size: 17px;
+}
+
+.ending-names span {
+  color: #ce91a3;
+  padding: 0 8px;
+}
+
+.story-footer {
+  padding: 23px 15px;
+  background: #593b48;
+  text-align: center;
+}
+
+.story-footer p {
+  margin: 0;
+  color: #f8e8e9;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+}
+
+/* ANIMATION */
+
+@keyframes storyHeartbeat {
+  0%, 100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.15);
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .beginning-section,
+  .timeline-section {
+    padding: 70px 5%;
+  }
+
+  .beginning-details {
+    padding: 35px 28px;
+  }
+
+  .beginning-details h3 {
+    font-size: 30px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .story-hero {
+    min-height: 430px;
+    padding: 65px 22px;
+  }
+
+  .story-hero h1 {
+    font-size: 57px;
+  }
+
+  .story-intro {
+    font-size: 12px;
+  }
+
+  .hero-decoration-one {
+    font-size: 75px;
+    left: 2%;
+    top: 15px;
+  }
+
+  .hero-decoration-two {
+    font-size: 70px;
+    right: 3%;
+    bottom: 15px;
+  }
+
+  .beginning-section,
+  .timeline-section {
+    padding: 60px 18px;
+  }
+
+  .section-heading {
+    margin-bottom: 30px;
+  }
+
+  .beginning-card {
+    grid-template-columns: 1fr;
+    border-radius: 15px;
+  }
+
+  .beginning-image {
+    min-height: 220px;
+  }
+
+  .beginning-details {
+    padding: 30px 25px;
+  }
+
+  .beginning-details h3 {
+    font-size: 29px;
+  }
+
+  .timeline-line {
+    left: 16px;
+  }
+
+  .timeline-item {
+    padding-left: 48px;
+    margin-bottom: 25px;
+  }
+
+  .timeline-marker {
+    left: 1px;
+    width: 31px;
+    height: 31px;
+  }
+
+  .timeline-card {
+    padding: 23px 19px;
+    border-radius: 12px;
+  }
+
+  .timeline-card h3 {
+    font-size: 21px;
+  }
+
+  .timeline-card p {
+    font-size: 12px;
+  }
+
+  .story-ending {
+    padding: 75px 22px;
+  }
+
+  .story-ending h2 {
+    font-size: 32px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ending-heart {
+    animation: none;
+  }
+
+  .story-hero-button {
+    transition: none;
+  }
+}
+
+/* TIMELINE REVEAL ANIMATION */
+
+.story-reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.story-reveal.story-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* =========================================
+   EVERUS — SIDEBAR & TOPBAR FIX
+========================================= */
+
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  z-index: 1000;
+  width: 260px;
+  flex: 0 0 260px;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  padding: 28px 20px;
+  background: #29252a;
+  color: #fff9f5;
+}
+
+.sidebar-brand {
+  margin-bottom: 30px;
+}
+
+.brand-name {
+  display: inline-block;
+  color: #fff9f5;
+  font-family: "Playfair Display", serif;
+  font-size: 27px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.brand-name span:first-child {
+  color: #f4bfcB;
+}
+
+.brand-heart {
+  color: #f4bfcB;
+  margin-left: 3px;
+}
+
+.sidebar-brand > p {
+  margin: 5px 0;
+  color: #c5adb7;
+  font-size: 11px;
+}
+
+.sidebar-couple {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 10px;
+  margin-bottom: 25px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 12px;
+}
+
+.couple-avatar {
+  width: 39px;
+  height: 39px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #f4bfcB;
+  color: #593b48;
+  font-family: "Playfair Display", serif;
+  font-weight: 600;
+}
+
+.couple-avatar span {
+  margin: 0 3px;
+  color: #a75d77;
+}
+
+.sidebar-couple strong {
+  display: block;
+  font-size: 12px;
+  color: #fff9f5;
+}
+
+.sidebar-couple small {
+  display: block;
+  margin-top: 5px;
+  color: #c5adb7;
+  font-size: 10px;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.nav-heading {
+  margin: 20px 0 9px;
+  color: #bd9eac;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 12px;
+  border-radius: 9px;
+  color: #e9dfe3;
+  font-size: 12px;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.nav-link > span {
+  width: 18px;
+  color: #e6aabd;
+  text-align: center;
+  font-size: 15px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  background: rgba(244,191,203,0.15);
+  color: #fff;
+}
+
+.nav-link.active {
+  border-left: 3px solid #f4bfcB;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  padding-top: 25px;
+}
+
+.sidebar-bottom > p {
+  color: #bd9eac;
+  font-size: 10px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.main-content {
+  width: calc(100% - 260px);
+  min-width: 0;
+  margin-left: 260px;
+}
+
+.topbar {
+  min-height: 75px;
+  padding: 15px 35px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  border-bottom: 1px solid #f1e5e6;
+}
+
+.topbar-label > span {
+  display: block;
+  color: #593b48;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.topbar-label small {
+  display: block;
+  margin-top: 4px;
+  color: #a18a92;
+  font-size: 10px;
+}
+
+.topbar-heart {
+  color: #593b48;
+  font-family: "Playfair Display", serif;
+  font-size: 14px;
+}
+
+.topbar-heart span {
+  color: #d78da3;
+  padding: 0 4px;
+}
+
+.menu-toggle {
+  display: none;
+  border: 0;
+  background: transparent;
+  color: #593b48;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+/* MOBILE */
+
+@media (max-width: 900px) {
+  .sidebar {
+    width: 260px;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+  }
+
+  .main-content {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .topbar {
+    padding: 15px 20px;
+  }
+}
+
+/* =========================================
+   EVERUS — SHARED STORY CHAPTER MANAGER
+========================================= */
+
+.story-management {
+  max-width: 850px;
+  margin: 0 auto 35px;
+  padding: 25px;
+  background: #fff;
+  border: 1px solid #f0dfe2;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(89, 59, 72, 0.04);
+}
+
+.story-management-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.story-management-heading h3 {
+  margin: 0;
+  color: #593b48;
+  font-family: "Playfair Display", serif;
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.story-management-heading p {
+  margin: 6px 0 0;
+  color: #917d83;
+  font-size: 12px;
+}
+
+.story-action-button,
+.story-save-button {
+  border: 0;
+  border-radius: 30px;
+  padding: 12px 19px;
+  background: #593b48;
+  color: #fff9f5;
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.story-action-button:hover,
+.story-save-button:hover {
+  background: #805767;
+  transform: translateY(-2px);
+}
+
+.story-editor {
+  display: none;
+  margin-top: 22px;
+  padding-top: 22px;
+  border-top: 1px solid #f1dfe2;
+}
+
+.story-editor.is-open {
+  display: block;
+}
+
+.story-form-group {
+  margin-bottom: 17px;
+}
+
+.story-form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #593b48;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.story-form-group input,
+.story-form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 14px;
+  border: 1px solid #ead8dd;
+  border-radius: 9px;
+  outline: none;
+  background: #fffdfc;
+  color: #29252a;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  transition: border-color 0.2s ease;
+}
+
+.story-form-group input:focus,
+.story-form-group textarea:focus {
+  border-color: #bd8295;
+}
+
+.story-form-group textarea {
+  min-height: 125px;
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.story-editor-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.story-cancel-button {
+  padding: 11px 18px;
+  border: 1px solid #ead8dd;
+  border-radius: 30px;
+  background: #fff;
+  color: #805767;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.story-status {
+  margin-top: 14px;
+  color: #917d83;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.story-status.error {
+  color: #b0445a;
+}
+
+.story-status.success {
+  color: #477b60;
+}
+
+.story-chapter-owner {
+  display: block;
+  margin-top: 13px;
+  color: #a1848e;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.story-chapter-actions {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+  margin-top: 17px;
+}
+
+.story-chapter-actions button {
+  padding: 8px 13px;
+  border: 1px solid #ead8dd;
+  border-radius: 25px;
+  background: #fff9f5;
+  color: #805767;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.story-chapter-actions button:hover {
+  background: #f8e8e9;
+}
+
+.story-chapter-actions .story-delete-button {
+  color: #ad5367;
+}
+
+.story-empty-state {
+  padding: 25px;
+  border: 1px dashed #e6bac7;
+  border-radius: 12px;
+  color: #917d83;
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.story-loading {
+  padding: 25px;
+  color: #917d83;
+  text-align: center;
+  font-size: 12px;
+}
+
+@media (max-width: 650px) {
+  .story-management {
+    padding: 19px;
+  }
+
+  .story-management-heading h3 {
+    font-size: 20px;
+  }
+
+  .story-action-button {
+    width: 100%;
+  }
+
+  .story-editor-actions button {
+    flex: 1;
+  }
+}

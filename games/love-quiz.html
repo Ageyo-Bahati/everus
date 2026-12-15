@@ -1,0 +1,783 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Love Quiz | EverUs</title>
+  <meta name="description" content="Five stages, 100 levels and 5,000 question variations. How well do Simon and Leslie know each other?">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/memories.css">
+  <link rel="stylesheet" href="../css/love-quiz.css">
+
+  <script>
+    document.documentElement.style.visibility = "hidden";
+  </script>
+</head>
+
+<body>
+
+<div class="app-layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+
+    <div class="sidebar-brand">
+      <a href="../dashboard.html" class="brand-name">
+        Ever<span>Us</span><span class="brand-heart">♥</span>
+      </a>
+      <p>Our little world</p>
+    </div>
+
+    <div class="sidebar-couple">
+      <div class="couple-avatar">S <span>♥</span> L</div>
+      <div>
+        <strong>Simon & Leslie</strong>
+        <small>Two hearts, one story</small>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav">
+
+      <p class="nav-heading">OUR SPACE</p>
+
+      <a href="../dashboard.html" class="nav-link">
+        <span>⌂</span> Dashboard
+      </a>
+
+      <a href="../pages/our-story.html" class="nav-link">
+        <span>♡</span> Our Story
+      </a>
+
+      <a href="../pages/memories.html" class="nav-link">
+        <span>▧</span> Memories
+      </a>
+
+      <a href="../pages/calendar.html" class="nav-link">
+        <span>▦</span> Our Calendar
+      </a>
+
+      <a href="../pages/journal.html" class="nav-link">
+        <span>✎</span> Our Journal
+      </a>
+
+      <a href="../pages/dreams.html" class="nav-link">
+        <span>☆</span> Our Dreams
+      </a>
+
+      <p class="nav-heading">OUR LITTLE WORLD</p>
+
+      <a href="../pages/activities.html" class="nav-link">
+        <span>♡</span> Daily Activities
+      </a>
+
+      <a href="../pages/music.html" class="nav-link">
+        <span>♫</span> Music Room
+      </a>
+
+      <a href="../pages/games.html" class="nav-link active">
+        <span>♧</span> Our Games
+      </a>
+
+      <a href="../pages/reading.html" class="nav-link">
+        <span>▤</span> Reading Corner
+      </a>
+
+      <a href="../pages/agreements.html" class="nav-link">
+        <span>∞</span> Little Promises
+      </a>
+
+      <a href="../pages/love-letters.html" class="nav-link">
+        <span>✉</span> Love Letters
+      </a>
+
+      <a href="../pages/reasons.html" class="nav-link">
+        <span>♥</span> Reasons I Love You
+      </a>
+
+    </nav>
+
+    <div class="sidebar-bottom">
+      <a href="../pages/settings.html" class="nav-link">
+        <span>⚙</span> Settings
+      </a>
+      <p>Made with love, for us. ♥</p>
+    </div>
+
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content memories-main">
+
+    <!-- TOPBAR -->
+    <header class="topbar">
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation">☰</button>
+
+      <div class="topbar-label">
+        <span>OUR GAMES</span>
+        <small>A little fun for two hearts</small>
+      </div>
+
+      <div class="topbar-heart">S <span>♥</span> L</div>
+
+    </header>
+
+    <!-- LOVE QUIZ -->
+    <section class="love-quiz-page">
+
+      <div class="quiz-back">
+        <a href="../pages/games.html">← Back to Our Games</a>
+      </div>
+
+      <!-- INTRO -->
+      <div class="quiz-intro">
+        <span class="quiz-eyebrow">THE EVERUS COUPLES CHALLENGE</span>
+
+        <h1>How well do we <em>really</em> know each other?</h1>
+
+        <p>
+          Five adventures. One hundred levels. Five thousand question
+          variations. One couple. Can we make it to the end?
+        </p>
+
+        <div class="quiz-heart-decoration">♥</div>
+      </div>
+
+      <!-- OVERALL PROGRESS -->
+      <section class="quiz-overall-progress" id="overallProgress">
+
+        <div class="overall-progress-heading">
+          <div>
+            <span class="quiz-small-label">OUR JOURNEY</span>
+            <h2>Our Challenge Progress</h2>
+          </div>
+
+          <strong id="overallProgressText">0 / 100 Levels</strong>
+        </div>
+
+        <div class="quiz-progress-track">
+          <div class="quiz-progress-fill" id="overallProgressFill"></div>
+        </div>
+
+        <div class="overall-progress-stats">
+          <span id="completedLevelsText">0 levels completed</span>
+          <span id="unlockedStageText">1 stage unlocked</span>
+        </div>
+
+      </section>
+
+      <!-- STAGE SELECTION -->
+      <section class="quiz-stage-section" id="stageSelection">
+
+        <div class="quiz-section-heading">
+          <span class="quiz-eyebrow">CHOOSE YOUR ADVENTURE</span>
+          <h2>Five stages. Five different experiences.</h2>
+          <p>Complete all 20 levels to unlock the next adventure.</p>
+        </div>
+
+        <div class="quiz-stage-grid">
+
+          <!-- STAGE 1 -->
+          <article class="quiz-stage-card stage-love"
+            data-stage-card="love">
+
+            <div class="stage-card-top">
+              <span class="stage-number">STAGE 01</span>
+              <span class="stage-status" id="loveStageStatus">UNLOCKED</span>
+            </div>
+
+            <div class="stage-illustration">♡</div>
+
+            <h3>The Love & Connection Challenge</h3>
+
+            <p>
+              Discover how deeply you understand each other.
+              Explore memories, trust, affection, communication
+              and everything that makes your relationship yours.
+            </p>
+
+            <div class="stage-card-details">
+              <span>20 Levels</span>
+              <span>1,000 Questions</span>
+            </div>
+
+            <div class="stage-progress-track">
+              <div id="loveStageProgress"></div>
+            </div>
+
+            <button type="button" class="stage-select-btn"
+              data-select-stage="love" id="selectLoveStage">
+              Explore Levels →
+            </button>
+
+          </article>
+
+          <!-- STAGE 2 -->
+          <article class="quiz-stage-card stage-spicy"
+            data-stage-card="spicy">
+
+            <div class="stage-card-top">
+              <span class="stage-number">STAGE 02</span>
+              <span class="stage-status locked"
+                id="spicyStageStatus">LOCKED</span>
+            </div>
+
+            <div class="stage-illustration">🔥</div>
+
+            <h3>The Deep & Spicy Challenge</h3>
+
+            <p>
+              Get daring. Explore cheeky secrets, intimate
+              conversations, fantasies, bold confessions
+              and questions that might make you blush.
+            </p>
+
+            <div class="stage-card-details">
+              <span>20 Levels</span>
+              <span>1,000 Questions</span>
+            </div>
+
+            <div class="stage-progress-track">
+              <div id="spicyStageProgress"></div>
+            </div>
+
+            <button type="button" class="stage-select-btn"
+              data-select-stage="spicy" id="selectSpicyStage" disabled>
+              Complete Stage 1
+            </button>
+
+          </article>
+
+          <!-- STAGE 3 -->
+          <article class="quiz-stage-card stage-comic"
+            data-stage-card="comic">
+
+            <div class="stage-card-top">
+              <span class="stage-number">STAGE 03</span>
+              <span class="stage-status locked"
+                id="comicStageStatus">LOCKED</span>
+            </div>
+
+            <div class="stage-illustration">😂</div>
+
+            <h3>The Comic Chaos Challenge</h3>
+
+            <p>
+              Ridiculous situations, hilarious confessions,
+              impossible choices and questions designed
+              to make both of you laugh.
+            </p>
+
+            <div class="stage-card-details">
+              <span>20 Levels</span>
+              <span>1,000 Questions</span>
+            </div>
+
+            <div class="stage-progress-track">
+              <div id="comicStageProgress"></div>
+            </div>
+
+            <button type="button" class="stage-select-btn"
+              data-select-stage="comic" id="selectComicStage" disabled>
+              Complete Stage 2
+            </button>
+
+          </article>
+
+          <!-- STAGE 4 -->
+          <article class="quiz-stage-card stage-deep"
+            data-stage-card="deep">
+
+            <div class="stage-card-top">
+              <span class="stage-number">STAGE 04</span>
+              <span class="stage-status locked" id="deepStageStatus">LOCKED</span>
+            </div>
+
+            <div class="stage-illustration">✧</div>
+
+            <h3>The Deep Knowledge Challenge</h3>
+
+            <p>
+              Explore values, personality, emotional needs,
+              personal growth, compatibility and the future
+              you want to build together.
+            </p>
+
+            <div class="stage-card-details">
+              <span>20 Levels</span>
+              <span>1,000 Questions</span>
+            </div>
+
+            <div class="stage-progress-track">
+              <div id="deepStageProgress"></div>
+            </div>
+
+            <button type="button" class="stage-select-btn"
+              data-select-stage="deep" disabled>
+              Complete Stage 3
+            </button>
+
+          </article>
+
+          <!-- STAGE 5 -->
+          <article class="quiz-stage-card stage-ultimate"
+            data-stage-card="ultimate">
+
+            <div class="stage-card-top">
+              <span class="stage-number">STAGE 05</span>
+              <span class="stage-status locked" id="ultimateStageStatus">LOCKED</span>
+            </div>
+
+            <div class="stage-illustration">♛</div>
+
+            <h3>The Ultimate Couple Challenge</h3>
+
+            <p>
+              The final test of memories, instinct, teamwork
+              and everything you have discovered about
+              each other throughout the challenge.
+            </p>
+
+            <div class="stage-card-details">
+              <span>20 Levels</span>
+              <span>1,000 Questions</span>
+            </div>
+
+            <div class="stage-progress-track">
+              <div id="ultimateStageProgress"></div>
+            </div>
+
+            <button type="button" class="stage-select-btn"
+              data-select-stage="ultimate" disabled>
+              Complete Stage 4
+            </button>
+
+          </article>
+
+        </div>
+
+      </section>
+
+      <!-- LEVEL SELECTION -->
+      <section class="quiz-level-section" id="levelSelection" hidden>
+
+        <button type="button" class="quiz-back-button" id="backToStages">
+          ← All Stages
+        </button>
+
+        <div class="level-section-heading">
+          <span class="quiz-eyebrow" id="selectedStageEyebrow">STAGE 01</span>
+
+          <h2 id="selectedStageTitle">The Love & Connection Challenge</h2>
+
+          <p id="selectedStageDescription">
+            Twenty levels stand between you and the next adventure.
+          </p>
+        </div>
+
+        <div class="level-summary-card">
+
+          <div>
+            <span>LEVEL PROGRESS</span>
+            <strong id="stageLevelProgress">0 / 20</strong>
+          </div>
+
+          <div>
+            <span>QUESTIONS PER LEVEL</span>
+            <strong>50</strong>
+          </div>
+
+          <div>
+            <span>MISTAKES ALLOWED</span>
+            <strong>5</strong>
+          </div>
+
+        </div>
+
+        <div class="level-grid-heading">
+          <h3>Choose your level</h3>
+          <span>Complete each level to unlock the next.</span>
+        </div>
+
+        <div class="quiz-level-grid" id="levelGrid"></div>
+
+        <div class="level-legend">
+          <span><i class="legend-dot completed"></i> Completed</span>
+          <span><i class="legend-dot current"></i> Available</span>
+          <span><i class="legend-dot locked"></i> Locked</span>
+        </div>
+
+      </section>
+
+      <!-- LEVEL INTRO / ROOM SETUP -->
+      <section class="quiz-setup-card" id="quizSetup" hidden>
+
+        <button type="button" class="quiz-back-button" id="backToLevels">
+          ← Back to Levels
+        </button>
+
+        <div class="quiz-card-heading">
+          <span class="quiz-icon">♡</span>
+
+          <div>
+            <span class="quiz-eyebrow" id="setupStageLabel">STAGE 01</span>
+            <h2 id="setupLevelTitle">Level 1</h2>
+            <p id="setupLevelDescription">Your first challenge starts here.</p>
+          </div>
+        </div>
+
+        <div class="level-rules-card">
+
+          <h3>Before you begin...</h3>
+
+          <div class="level-rule">
+            <span>01</span>
+            <p>You must answer all 50 questions to complete this level.</p>
+          </div>
+
+          <div class="level-rule">
+            <span>02</span>
+            <p>You can make up to 5 mistakes.</p>
+          </div>
+
+          <div class="level-rule">
+            <span>03</span>
+            <p>Your sixth mistake means both players restart the level.</p>
+          </div>
+
+          <div class="level-rule">
+            <span>04</span>
+            <p>Complete the level to unlock the next one.</p>
+          </div>
+
+        </div>
+
+        <!-- ROOM CONTROLS ARE INSERTED HERE BY LOVE-QUIZ.JS -->
+
+        <div class="quiz-consent-note" id="spicyConsentNote" hidden>
+          <strong>A little grown-up fun</strong>
+          <p>
+            The Deep & Spicy Challenge is intended for consenting adults.
+            Either player can skip a question that feels uncomfortable.
+          </p>
+
+          <label>
+            <input type="checkbox" id="adultConsent">
+            I confirm that I am an adult and comfortable playing this stage.
+          </label>
+        </div>
+
+        <button type="button" class="start-quiz-btn" id="startQuiz" disabled>
+          Connect to your partner first
+        </button>
+
+      </section>
+
+      <!-- ACTIVE GAME -->
+      <section class="quiz-game-card" id="quizGame" hidden>
+
+        <div class="active-level-heading">
+
+          <div>
+            <span class="quiz-small-label" id="activeStageLabel">STAGE 01</span>
+            <h2 id="activeLevelTitle">Level 1</h2>
+            <p id="activeLevelTopic">Getting to Know You</p>
+          </div>
+
+          <button type="button" class="quit-quiz-btn" id="quitQuiz">
+            Exit Level
+          </button>
+
+        </div>
+
+        <div class="quiz-game-top">
+
+          <div>
+            <span class="quiz-small-label">CURRENT PLAYER</span>
+            <h2 id="currentPlayerName">Your turn</h2>
+          </div>
+
+          <div class="quiz-score">
+            <span>OUR SCORE</span>
+            <strong id="quizScore">0</strong>
+          </div>
+
+        </div>
+
+        <div class="quiz-progress-info">
+          <span id="questionProgress">Question 1 of 50</span>
+          <span id="questionPercentage">2%</span>
+        </div>
+
+        <div class="quiz-progress-track">
+          <div class="quiz-progress-fill" id="quizProgressFill"></div>
+        </div>
+
+        <!-- MISTAKES -->
+        <div class="quiz-mistakes-panel">
+
+          <div>
+            <span class="quiz-small-label">MISTAKES</span>
+            <strong id="mistakeCount">0 / 6</strong>
+          </div>
+
+          <div class="mistake-indicators" id="mistakeIndicators">
+            <span class="mistake-heart">♥</span>
+            <span class="mistake-heart">♥</span>
+            <span class="mistake-heart">♥</span>
+            <span class="mistake-heart">♥</span>
+            <span class="mistake-heart">♥</span>
+          </div>
+
+          <span class="mistake-warning" id="mistakeWarning">
+            Six mistakes and the level restarts!
+          </span>
+
+        </div>
+
+        <!-- QUESTION -->
+        <div class="quiz-question-area">
+
+          <span class="question-heart">♡</span>
+
+          <span class="question-category" id="questionCategory">
+            GETTING TO KNOW YOU
+          </span>
+
+          <div class="question-topic-label" id="questionTopic">TOPIC 01</div>
+
+          <h2 id="questionText">Your next question awaits...</h2>
+
+          <div class="quiz-answer-options" id="answerOptions"></div>
+
+          <div class="answer-feedback" id="answerFeedback" hidden>
+            <span id="feedbackIcon">♡</span>
+            <p id="feedbackText"></p>
+          </div>
+
+        </div>
+
+        <div class="quiz-game-footer">
+
+          <button type="button" class="quit-quiz-btn" id="skipQuestion">
+            Skip Question
+          </button>
+
+          <button type="button" class="next-question-btn"
+            id="nextQuestion" disabled>
+            Next Question →
+          </button>
+
+        </div>
+
+      </section>
+
+      <!-- LEVEL FAILED -->
+      <section class="quiz-results-card level-failed-card"
+        id="levelFailed" hidden>
+
+        <div class="results-heart">💔</div>
+
+        <span class="quiz-eyebrow">A LITTLE SETBACK</span>
+
+        <h2>Oh no! Level failed.</h2>
+
+        <p id="failureMessage">
+          You reached your sixth mistake. Time to try this level together again.
+        </p>
+
+        <div class="failure-stats">
+
+          <div>
+            <strong id="failedQuestionNumber">0</strong>
+            <span>Questions reached</span>
+          </div>
+
+          <div>
+            <strong id="failedMistakes">6</strong>
+            <span>Mistakes made</span>
+          </div>
+
+          <div>
+            <strong id="failedScore">0</strong>
+            <span>Points earned</span>
+          </div>
+
+        </div>
+
+        <div class="results-quote">
+          "Falling down is fine. Getting back up together is what matters."
+        </div>
+
+        <div class="results-actions">
+
+          <button type="button" class="start-quiz-btn" id="retryLevel">
+            Restart Level
+          </button>
+
+          <button type="button" class="back-games-btn" id="returnToLevels">
+            Return to Levels
+          </button>
+
+        </div>
+
+      </section>
+
+      <!-- LEVEL COMPLETED -->
+      <section class="quiz-results-card" id="quizResults" hidden>
+
+        <div class="results-heart">🏆</div>
+
+        <span class="quiz-eyebrow">LEVEL COMPLETED</span>
+
+        <h2 id="resultHeading">You did it together!</h2>
+
+        <p id="resultMessage">
+          Another level conquered. Your next adventure awaits.
+        </p>
+
+        <div class="final-score-circle">
+          <strong id="finalScore">0</strong>
+          <span>POINTS</span>
+        </div>
+
+        <div class="results-details">
+
+          <div>
+            <strong id="correctAnswers">0</strong>
+            <span>Correct answers</span>
+          </div>
+
+          <div>
+            <strong id="totalAnswers">50</strong>
+            <span>Questions played</span>
+          </div>
+
+          <div>
+            <strong id="scorePercentage">0%</strong>
+            <span>Accuracy</span>
+          </div>
+
+        </div>
+
+        <div class="results-quote" id="completionQuote">
+          "Every challenge is better when we face it together."
+        </div>
+
+        <div class="results-actions">
+
+          <button type="button" class="start-quiz-btn" id="nextLevel">
+            Next Level
+          </button>
+
+          <button type="button" class="back-games-btn"
+            id="completionBackToLevels">
+            View All Levels
+          </button>
+
+        </div>
+
+      </section>
+
+      <!-- STAGE COMPLETED -->
+      <section class="quiz-results-card" id="stageResults" hidden>
+
+        <div class="results-heart">👑</div>
+
+        <span class="quiz-eyebrow">STAGE COMPLETED</span>
+
+        <h2 id="stageResultHeading">You conquered the challenge!</h2>
+
+        <p id="stageResultMessage">
+          Twenty levels completed. Your next adventure is waiting.
+        </p>
+
+        <div class="final-score-circle">
+          <strong id="stageFinalScore">20 / 20</strong>
+          <span>LEVELS</span>
+        </div>
+
+        <div class="results-quote">
+          "One hundred levels. Five adventures. One beautiful story."
+        </div>
+
+        <div class="results-actions">
+
+          <button type="button" class="start-quiz-btn" id="nextStage">
+            Unlock Next Stage
+          </button>
+
+          <button type="button" class="back-games-btn" id="stageBackToStages">
+            View All Stages
+          </button>
+
+        </div>
+
+      </section>
+
+      <!-- ALL COMPLETED -->
+      <section class="quiz-results-card" id="allCompleted" hidden>
+
+        <div class="results-heart">💖</div>
+
+        <span class="quiz-eyebrow">THE ULTIMATE EVERUS CHAMPIONS</span>
+
+        <h2>You conquered all 100 levels!</h2>
+
+        <p>
+          Five adventures, five thousand question variations,
+          countless laughs, bold conversations and a whole lot of love.
+          What an adventure!
+        </p>
+
+        <div class="results-quote">
+          "The real prize was every moment we shared along the way."
+        </div>
+
+        <div class="results-actions">
+
+          <button type="button" class="start-quiz-btn" id="replayChallenge">
+            Play Our Challenge Again
+          </button>
+
+          <a href="../pages/games.html" class="back-games-btn">
+            Explore More Games
+          </a>
+
+        </div>
+
+      </section>
+
+      <!-- BOTTOM MESSAGE -->
+      <div class="quiz-bottom-message">
+        <span>♡</span>
+        <p>
+          There is always more to discover about the person you love.
+        </p>
+      </div>
+
+    </section>
+
+  </main>
+
+</div>
+
+<!-- EVERUS SCRIPTS -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/config.js"></script>
+<script src="../js/auth-guard.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/navigation.js"></script>
+<script src="../js/games/love-quiz.js?v=20261214-2"></script>
+
+</body>
+</html>

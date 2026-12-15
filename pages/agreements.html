@@ -1,0 +1,465 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff9f5">
+
+  <title>Little Promises | EverUs</title>
+  <meta name="description" content="The promises Simon and Leslie make, keep and treasure together.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/agreements.css">
+  <link rel="stylesheet" href="../css/memories.css">
+
+<script>document.documentElement.style.visibility = 'hidden';</script>
+</head>
+
+<body>
+
+<div class="app-layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+
+    <div class="sidebar-brand">
+      <a href="../dashboard.html" class="brand-name">
+        Ever<span>Us</span><span class="brand-heart">♥</span>
+      </a>
+      <p>Our little world</p>
+    </div>
+
+    <div class="sidebar-couple">
+      <div class="couple-avatar">S <span>♥</span> L</div>
+      <div>
+        <strong>Simon & Leslie</strong>
+        <small>Two hearts, one story</small>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav">
+
+      <p class="nav-heading">OUR SPACE</p>
+
+      <a href="../dashboard.html" class="nav-link">
+        <span>⌂</span> Dashboard
+      </a>
+
+      <a href="our-story.html" class="nav-link">
+        <span>♡</span> Our Story
+      </a>
+
+      <a href="memory.html" class="nav-link">
+        <span>▧</span> Memories
+      </a>
+
+      <a href="calendar.html" class="nav-link">
+        <span>▦</span> Our Calendar
+      </a>
+
+      <a href="journal.html" class="nav-link">
+        <span>✎</span> Our Journal
+      </a>
+
+      <a href="dreams.html" class="nav-link">
+        <span>☆</span> Our Dreams
+      </a>
+
+      <p class="nav-heading">OUR LITTLE WORLD</p>
+
+      <a href="activities.html" class="nav-link">
+        <span>☼</span> Daily Activities
+      </a>
+
+      <a href="music.html" class="nav-link">
+        <span>♫</span> Music Room
+      </a>
+
+      <a href="games.html" class="nav-link">
+        <span>♟</span> Our Games
+      </a>
+
+      <a href="reading.html" class="nav-link">
+        <span>▤</span> Reading Corner
+      </a>
+
+      <a href="agreements.html" class="nav-link active" aria-current="page">
+        <span>♧</span> Little Promises
+      </a>
+
+      <a href="love-notes.html" class="nav-link">
+        <span>✉</span> Love Letters
+      </a>
+
+      <a href="reasons.html" class="nav-link">
+        <span>♥</span> Reasons I Love You
+      </a>
+
+    </nav>
+
+    <div class="sidebar-bottom">
+      <a href="settings.html" class="nav-link">
+        <span>⚙</span> Settings
+      </a>
+      <p>Made with love, for us. ♥</p>
+    </div>
+
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content agreements-main">
+
+    <!-- TOPBAR -->
+    <header class="topbar">
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        aria-controls="sidebar"
+      >☰</button>
+
+      <div class="topbar-label">
+        <span>LITTLE PROMISES</span>
+        <small>The little things we promise each other</small>
+      </div>
+
+      <div class="topbar-heart">
+        S <span>♥</span> L
+      </div>
+
+    </header>
+
+    <div class="agreements-page">
+
+      <!-- INTRODUCTION -->
+      <section class="promises-intro">
+
+        <span class="eyebrow">OUR LOVE, OUR COMMITMENTS</span>
+
+        <h1>Promises made <em>with love.</em></h1>
+
+        <p>
+          A place for the words we mean, the commitments we make,
+          and the little things we never want to forget.
+          Because loving each other also means showing up.
+        </p>
+
+        <button
+          type="button"
+          class="promise-add-button"
+          id="addPromiseButton"
+        >
+          + Make a promise
+        </button>
+
+      </section>
+
+      <!-- FEATURED PROMISE -->
+      <section class="featured-promise">
+
+        <div class="featured-promise-content">
+
+          <span class="eyebrow">A REMINDER FOR US</span>
+
+          <h2>We choose each other, <em>every day.</em></h2>
+
+          <p>
+            Not only when things are easy, but also when life gets
+            complicated. We promise to listen, understand, forgive,
+            grow and keep choosing us.
+          </p>
+
+          <span class="featured-signature">Simon ♥ Leslie</span>
+
+        </div>
+
+        <div class="featured-promise-decoration">
+          <span>♥</span>
+          <small>Always us</small>
+        </div>
+
+      </section>
+
+      <!-- PROMISE STATISTICS -->
+      <section class="promise-statistics">
+
+        <div class="promise-stat-card">
+          <span class="eyebrow">OUR PROMISES</span>
+          <strong id="totalPromises">0</strong>
+          <small>Every word matters</small>
+        </div>
+
+        <div class="promise-stat-card">
+          <span class="eyebrow">KEPT PROMISES</span>
+          <strong id="keptPromises">0</strong>
+          <small>Love put into action</small>
+        </div>
+
+        <div class="promise-stat-card">
+          <span class="eyebrow">IN PROGRESS</span>
+          <strong id="activePromises">0</strong>
+          <small>We're working on it</small>
+        </div>
+
+      </section>
+
+      <!-- PROMISE WALL -->
+      <section class="promise-wall-section">
+
+        <div class="promise-section-heading">
+          <div>
+            <span class="eyebrow">WORDS WE WANT TO LIVE BY</span>
+            <h2>Our Promise Wall</h2>
+            <p>Every promise deserves to be remembered.</p>
+          </div>
+        </div>
+
+        <!-- FILTER AND SEARCH -->
+        <div class="promise-toolbar">
+
+          <div class="promise-filters">
+
+            <button
+              type="button"
+              class="promise-filter active"
+              data-filter="all"
+            >
+              All promises
+            </button>
+
+            <button
+              type="button"
+              class="promise-filter"
+              data-filter="active"
+            >
+              In progress
+            </button>
+
+            <button
+              type="button"
+              class="promise-filter"
+              data-filter="kept"
+            >
+              Kept promises
+            </button>
+
+          </div>
+
+          <input
+            type="search"
+            id="promiseSearch"
+            placeholder="Find a promise..."
+            aria-label="Search promises"
+          >
+
+        </div>
+
+        <!-- PROMISE CARDS -->
+        <div class="promises-grid" id="promisesGrid"></div>
+
+        <div class="promises-empty" id="promisesEmpty">
+
+          <div class="empty-promise-decoration">♡</div>
+
+          <h3>Our story starts with a promise.</h3>
+
+          <p>
+            We haven't saved any promises yet.
+            Let's create the first one together.
+          </p>
+
+          <button
+            type="button"
+            class="promise-add-button"
+            id="firstPromiseButton"
+          >
+            Make our first promise
+          </button>
+
+        </div>
+
+      </section>
+
+      <!-- CLOSING MESSAGE -->
+      <section class="promise-closing-note">
+
+        <span class="eyebrow">A LITTLE SOMETHING TO REMEMBER</span>
+
+        <h2>Let our actions <em>speak our love.</em></h2>
+
+        <p>
+          A promise isn't just something we say today.
+          It's something we keep choosing to honour tomorrow.
+        </p>
+
+        <strong>Simon ♥ Leslie</strong>
+
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="page-footer">
+        Made with love, for our forever. ♥
+      </footer>
+
+    </div>
+
+  </main>
+
+</div>
+
+<!-- ADD / EDIT PROMISE MODAL -->
+<div class="promise-modal" id="promiseModal" aria-hidden="true">
+
+  <div
+    class="promise-modal-backdrop"
+    id="promiseModalBackdrop"
+  ></div>
+
+  <div
+    class="promise-modal-content"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="promiseModalTitle"
+  >
+
+    <button
+      type="button"
+      class="modal-close"
+      id="closePromiseModal"
+      aria-label="Close"
+    >×</button>
+
+    <span class="eyebrow">A COMMITMENT FROM THE HEART</span>
+
+    <h2 id="promiseModalTitle">Make a little promise.</h2>
+
+    <p>Let's put something meaningful into words.</p>
+
+    <form id="promiseForm">
+
+      <input type="hidden" id="promiseId">
+
+      <label for="promiseTitle">What are we promising?</label>
+
+      <input
+        type="text"
+        id="promiseTitle"
+        maxlength="120"
+        placeholder="I promise to..."
+        required
+      >
+
+      <label for="promiseDescription">Tell us a little more</label>
+
+      <textarea
+        id="promiseDescription"
+        rows="4"
+        maxlength="600"
+        placeholder="Why does this promise matter to us?"
+      ></textarea>
+
+      <label for="promiseMaker">Who is making this promise?</label>
+
+      <select id="promiseMaker" required>
+        <option value="Both">Both of us</option>
+        <option value="Simon">Simon</option>
+        <option value="Leslie">Leslie</option>
+      </select>
+
+      <label for="promiseDate">Date we made this promise</label>
+
+      <input
+        type="date"
+        id="promiseDate"
+        required
+      >
+
+      <label for="promiseCategory">Choose a category</label>
+
+      <select id="promiseCategory">
+        <option value="Love & Affection">Love & Affection</option>
+        <option value="Communication">Communication</option>
+        <option value="Trust & Respect">Trust & Respect</option>
+        <option value="Quality Time">Quality Time</option>
+        <option value="Personal Growth">Personal Growth</option>
+        <option value="Our Future">Our Future</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <div class="modal-actions">
+
+        <button
+          type="button"
+          class="cancel-promise-button"
+          id="cancelPromise"
+        >
+          Cancel
+        </button>
+
+        <button
+          type="submit"
+          class="save-promise-button"
+        >
+          Save our promise
+        </button>
+
+      </div>
+
+    </form>
+
+  </div>
+
+</div>
+
+<!-- PROMISE DETAILS MODAL -->
+<div
+  class="promise-modal"
+  id="promiseDetailsModal"
+  aria-hidden="true"
+>
+
+  <div
+    class="promise-modal-backdrop"
+    id="promiseDetailsBackdrop"
+  ></div>
+
+  <div
+    class="promise-modal-content promise-details-content"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="promiseDetailsTitle"
+  >
+
+    <button
+      type="button"
+      class="modal-close"
+      id="closePromiseDetails"
+      aria-label="Close"
+    ></button>
+
+    <div id="promiseDetailsContent"></div>
+
+  </div>
+
+</div>
+
+<!-- SCRIPTS -->
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/config.js"></script>
+<script src="../js/auth-guard.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/navigation.js"></script>
+<script src="../js/agreements.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,681 @@
+
+/* =========================================
+   EVERUS — COMPLETE RESPONSIVE DASHBOARD
+   Desktop | Tablet | Mobile
+========================================= */
+
+/* MOBILE OVERLAY — HIDDEN ON DESKTOP */
+
+.mobile-overlay {
+    display: none;
+}
+
+/* =========================================
+   TABLETS AND SMALL LAPTOPS
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .dashboard-main {
+        margin-left: 235px;
+        width: calc(100% - 235px);
+    }
+
+    .sidebar {
+        width: 235px;
+    }
+
+    .dashboard-main section {
+        padding-left: 28px;
+        padding-right: 28px;
+    }
+
+    .welcome-section,
+    .forever-section {
+        margin-left: 28px;
+        margin-right: 28px;
+    }
+
+    .welcome-section {
+        padding: 35px !important;
+    }
+
+    .welcome-decoration {
+        width: 190px;
+        height: 190px;
+    }
+
+    .orbit-one {
+        width: 145px;
+        height: 145px;
+    }
+
+    .orbit-two {
+        width: 180px;
+        height: 180px;
+    }
+
+    .welcome-heart {
+        width: 90px;
+        height: 90px;
+    }
+
+    .welcome-heart span {
+        font-size: 45px;
+    }
+
+    .world-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .special-dates-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .daily-connection-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dashboard-topbar {
+        padding-left: 28px;
+        padding-right: 28px;
+    }
+
+    .dashboard-footer {
+        padding-left: 28px;
+        padding-right: 28px;
+    }
+}
+
+/* =========================================
+   MOBILE NAVIGATION AND LAYOUT
+========================================= */
+
+@media (max-width: 760px) {
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    .dashboard-page {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* MAIN CONTENT */
+
+    .dashboard-main {
+        width: 100%;
+        min-width: 0;
+        margin-left: 0;
+        padding: 0;
+    }
+
+    /* SIDEBAR */
+
+    .sidebar {
+        position: fixed;
+        z-index: 1001;
+        top: 0;
+        left: 0;
+        bottom: 0;
+
+        width: min(285px, 85vw);
+        max-width: 85vw;
+        height: 100dvh;
+
+        overflow-y: auto;
+        overscroll-behavior: contain;
+
+        transform: translateX(-105%);
+        transition: transform .3s ease;
+    }
+
+    .sidebar.open {
+        transform: translateX(0);
+    }
+
+    /* MOBILE OVERLAY */
+
+    .mobile-overlay {
+        display: block;
+        position: fixed;
+        z-index: 1000;
+        inset: 0;
+
+        background: rgba(25, 15, 22, .55);
+        backdrop-filter: blur(3px);
+
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+
+        transition: opacity .3s ease, visibility .3s ease;
+    }
+
+    .mobile-overlay.visible {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+    }
+
+    /* TOPBAR */
+
+    .dashboard-topbar {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+
+        width: 100%;
+        height: 65px;
+
+        padding: 0 17px;
+        gap: 12px;
+
+        background: rgba(255, 249, 245, .97);
+        backdrop-filter: blur(12px);
+    }
+
+    .menu-toggle {
+        display: flex;
+        flex-shrink: 0;
+        align-items: center;
+        justify-content: center;
+
+        width: 38px;
+        height: 38px;
+
+        border-radius: 8px;
+        background: #f8e8e9;
+        color: #593b48;
+        font-size: 20px;
+    }
+
+    .topbar-breadcrumb {
+        flex: 1;
+        min-width: 0;
+        gap: 6px;
+        font-size: 10px;
+    }
+
+    .topbar-actions {
+        flex-shrink: 0;
+        gap: 9px;
+    }
+
+    .today-date {
+        max-width: 105px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        font-size: 9px;
+    }
+
+    .topbar-profile {
+        width: 33px;
+        height: 33px;
+    }
+
+    /* GENERAL SECTION SPACING */
+
+    .dashboard-main section {
+        width: 100%;
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 19px;
+    }
+
+    .section-heading h2 {
+        font-size: 23px;
+    }
+
+    .section-heading p {
+        font-size: 10px;
+        line-height: 1.6;
+    }
+
+    .section-link {
+        padding-top: 5px;
+        font-size: 9px;
+    }
+
+    /* WELCOME HERO */
+
+    .welcome-section {
+        min-height: 0;
+        width: auto !important;
+
+        margin: 17px 15px 35px;
+        padding: 35px 23px !important;
+
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+
+        border-radius: 14px;
+    }
+
+    .welcome-content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .welcome-content h1 {
+        font-size: clamp(35px, 9vw, 46px);
+    }
+
+    .welcome-names {
+        font-size: 25px;
+    }
+
+    .welcome-description {
+        max-width: 100%;
+        font-size: 11px;
+        line-height: 1.8;
+    }
+
+    .welcome-button {
+        margin-top: 13px;
+    }
+
+    .welcome-decoration {
+        align-self: center;
+        width: 145px;
+        height: 125px;
+        margin-top: 5px;
+    }
+
+    .orbit-one {
+        width: 105px;
+        height: 105px;
+    }
+
+    .orbit-two {
+        width: 135px;
+        height: 135px;
+    }
+
+    .welcome-heart {
+        width: 70px;
+        height: 70px;
+    }
+
+    .welcome-heart span {
+        font-size: 36px;
+    }
+
+    .welcome-decoration-caption {
+        bottom: -8px;
+        font-size: 7px;
+    }
+
+    /* RELATIONSHIP COUNTER */
+
+    .relationship-overview {
+        margin-bottom: 35px;
+    }
+
+    .relationship-card {
+        align-items: flex-start;
+        gap: 13px;
+        padding: 19px 15px;
+    }
+
+    .journey-icon {
+        width: 46px;
+        height: 46px;
+        font-size: 27px;
+    }
+
+    .journey-information h3 {
+        font-size: 19px;
+    }
+
+    .journey-information p {
+        font-size: 9px;
+    }
+
+    .journey-date {
+        min-width: 0;
+        padding-left: 12px;
+    }
+
+    .journey-date strong {
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    /* LOVE NOTE */
+
+    .love-note-section {
+        margin-bottom: 35px;
+    }
+
+    .daily-love-card {
+        padding: 27px 20px 17px;
+    }
+
+    .daily-love-content p {
+        font-size: 19px;
+        line-height: 1.65;
+    }
+
+    .love-note-signature {
+        font-size: 21px;
+    }
+
+    .love-note-footer {
+        gap: 10px;
+        font-size: 7px;
+    }
+
+    /* SPECIAL DATES */
+
+    .special-dates-section {
+        margin-bottom: 38px;
+    }
+
+    .special-dates-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .special-date-card {
+        padding: 15px 11px;
+        gap: 9px;
+    }
+
+    .date-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 17px;
+    }
+
+    .date-information > span {
+        font-size: 7px;
+        letter-spacing: .6px;
+    }
+
+    .date-information h3 {
+        font-size: 16px;
+    }
+
+    .date-information p {
+        font-size: 8px;
+    }
+
+    /* LITTLE WORLD */
+
+    .little-world-section {
+        margin-bottom: 38px;
+    }
+
+    .world-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .world-card {
+        min-height: 165px;
+        padding: 15px 13px;
+    }
+
+    .world-card-icon {
+        width: 37px;
+        height: 37px;
+        margin-bottom: 12px;
+        font-size: 19px;
+    }
+
+    .world-card-content > span {
+        font-size: 7px;
+        letter-spacing: .7px;
+    }
+
+    .world-card h3 {
+        font-size: 17px;
+    }
+
+    .world-card p {
+        font-size: 9px;
+        line-height: 1.6;
+    }
+
+    .world-card-arrow {
+        right: 12px;
+        bottom: 10px;
+        font-size: 14px;
+    }
+
+    /* RECENTLY SHARED */
+
+    .recently-shared-section {
+        margin-bottom: 38px;
+    }
+
+    .recent-shared-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .recent-shared-card {
+        padding: 15px;
+        gap: 13px;
+    }
+
+    .recent-icon {
+        width: 39px;
+        height: 39px;
+        font-size: 18px;
+    }
+
+    .recent-shared-card h3 {
+        font-size: 15px;
+    }
+
+    /* GOALS */
+
+    .goals-overview-section {
+        margin-bottom: 38px;
+    }
+
+    .goals-overview-card {
+        flex-wrap: wrap;
+        padding: 19px 16px;
+        gap: 13px;
+    }
+
+    .goals-overview-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 24px;
+    }
+
+    .goals-overview-content {
+        flex: 1 1 calc(100% - 60px);
+    }
+
+    .goals-overview-content h3 {
+        font-size: 17px;
+    }
+
+    .goals-overview-content p {
+        font-size: 9px;
+    }
+
+    .goals-action {
+        margin-left: 58px;
+    }
+
+    /* DAILY CONNECTION */
+
+    .daily-connection-section {
+        margin-bottom: 38px;
+    }
+
+    .daily-connection-grid {
+        grid-template-columns: 1fr;
+        gap: 11px;
+    }
+
+    .connection-card {
+        padding: 19px;
+    }
+
+    .connection-card-icon {
+        width: 37px;
+        height: 37px;
+        margin-bottom: 12px;
+        font-size: 19px;
+    }
+
+    .connection-card p {
+        min-height: 0;
+        margin-bottom: 13px;
+    }
+
+    /* FOREVER SECTION */
+
+    .forever-section {
+        width: auto !important;
+        margin: 0 15px 30px;
+        padding: 43px 20px !important;
+    }
+
+    .forever-section > span {
+        font-size: 7px;
+        letter-spacing: 1.5px;
+    }
+
+    .forever-section h2 {
+        font-size: 27px;
+    }
+
+    .forever-section > p {
+        font-size: 10px;
+    }
+
+    /* FOOTER */
+
+    .dashboard-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 13px;
+        padding: 22px 18px;
+    }
+
+    .dashboard-footer > span {
+        font-size: 8px;
+    }
+}
+
+/* =========================================
+   SMALL PHONES
+========================================= */
+
+@media (max-width: 420px) {
+
+    .dashboard-topbar {
+        padding: 0 12px;
+        gap: 8px;
+    }
+
+    .topbar-breadcrumb {
+        font-size: 9px;
+    }
+
+    .today-date {
+        max-width: 75px;
+        font-size: 8px;
+    }
+
+    .dashboard-main section {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .welcome-section {
+        margin-left: 12px;
+        margin-right: 12px;
+        padding: 30px 19px !important;
+    }
+
+    .welcome-content h1 {
+        font-size: 34px;
+    }
+
+    .section-heading h2 {
+        font-size: 21px;
+    }
+
+    .relationship-card {
+        flex-wrap: wrap;
+    }
+
+    .journey-information {
+        flex: 1;
+    }
+
+    .journey-date {
+        width: 100%;
+        margin-top: 8px;
+        padding: 12px 0 0;
+        border-top: 1px solid #f0e2e5;
+        border-left: 0;
+    }
+
+    .special-dates-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .special-date-card {
+        padding: 15px;
+    }
+
+    .world-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .world-card {
+        min-height: 145px;
+        padding: 17px;
+    }
+
+    .world-card p {
+        max-width: 85%;
+    }
+
+    .daily-love-content p {
+        font-size: 18px;
+    }
+
+    .love-note-footer {
+        flex-wrap: wrap;
+    }
+
+    .forever-section {
+        margin-left: 12px;
+        margin-right: 12px;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    .sidebar,
+    .mobile-overlay,
+    .world-card,
+    .welcome-button {
+        transition: none !important;
+    }
+}

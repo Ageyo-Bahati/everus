@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Tic Tac Toe | EverUs</title>
+  <meta name="description" content="A little friendly competition between Simon and Leslie.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/tic-tac-toe.css">
+  <link rel="stylesheet" href="../css/memories.css">
+
+<script>document.documentElement.style.visibility = 'hidden';</script>
+</head>
+
+<body>
+
+  <div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+      <div class="sidebar-brand">
+        <a href="../dashboard.html" class="brand-name">
+          Ever<span>Us</span><span class="brand-heart">♥</span>
+        </a>
+        <p>Our little world</p>
+      </div>
+
+      <div class="sidebar-couple">
+        <div class="couple-avatar">S <span>♥</span> L</div>
+        <div>
+          <strong>Simon & Leslie</strong>
+          <small>Two hearts, one story</small>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+
+        <p class="nav-heading">OUR SPACE</p>
+
+        <a href="../dashboard.html" class="nav-link">
+          <span>⌂</span> Dashboard
+        </a>
+
+        <a href="../pages/our-story.html" class="nav-link">
+          <span>♡</span> Our Story
+        </a>
+
+        <a href="../pages/memories.html" class="nav-link">
+          <span>▧</span> Memories
+        </a>
+
+        <a href="../pages/calendar.html" class="nav-link">
+          <span>▦</span> Our Calendar
+        </a>
+
+        <a href="../pages/journal.html" class="nav-link">
+          <span>✎</span> Our Journal
+        </a>
+
+        <a href="../pages/dreams.html" class="nav-link">
+          <span>☆</span> Our Dreams
+        </a>
+
+        <p class="nav-heading">OUR LITTLE WORLD</p>
+
+        <a href="../pages/activities.html" class="nav-link">
+          <span>♡</span> Daily Activities
+        </a>
+
+        <a href="../pages/music.html" class="nav-link">
+          <span>♫</span> Music Room
+        </a>
+
+        <a href="../pages/games.html" class="nav-link active">
+          <span>♧</span> Our Games
+        </a>
+
+        <a href="../pages/reading.html" class="nav-link">
+          <span>▤</span> Reading Corner
+        </a>
+
+        <a href="../pages/agreements.html" class="nav-link">
+          <span>∞</span> Little Promises
+        </a>
+
+        <a href="../pages/love-letters.html" class="nav-link">
+          <span>✉</span> Love Letters
+        </a>
+
+        <a href="../pages/reasons.html" class="nav-link">
+          <span>♥</span> Reasons I Love You
+        </a>
+
+      </nav>
+
+      <div class="sidebar-bottom">
+        <a href="../pages/settings.html" class="nav-link">
+          <span>⚙</span> Settings
+        </a>
+        <p>Made with love, for us. ♥</p>
+      </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content tic-main">
+
+      <header class="topbar">
+
+        <button class="menu-toggle" id="menuToggle"
+          aria-label="Open navigation">☰</button>
+
+        <div class="topbar-label">
+          <span>OUR GAMES</span>
+          <small>A little friendly competition</small>
+        </div>
+
+        <div class="topbar-heart">S <span>♥</span> L</div>
+
+      </header>
+
+      <!-- BACK TO GAMES -->
+      <div class="tic-back-navigation">
+        <a href="../pages/games.html">← Back to all games</a>
+      </div>
+
+      <!-- MODE SELECTION -->
+      <section class="tic-mode-section" id="ticModeSection">
+
+        <div class="tic-page-heading">
+          <span class="tic-eyebrow">A LITTLE FRIENDLY COMPETITION</span>
+          <h1>Let's play <span>Tic Tac Toe.</span></h1>
+          <p>A classic little battle. Who will claim the victory today?</p>
+        </div>
+
+        <div class="tic-mode-grid">
+
+          <button class="tic-mode-card" id="ticSoloButton" type="button">
+            <span class="tic-mode-icon">X O</span>
+            <h2>Play Solo</h2>
+            <p>Challenge yourself against the computer.</p>
+            <span class="tic-mode-action">Play solo →</span>
+          </button>
+
+          <button class="tic-mode-card" id="ticMultiplayerButton" type="button">
+            <span class="tic-mode-icon">S ♥ L</span>
+            <h2>Play Together</h2>
+            <p>Play with your favourite person on separate devices.</p>
+            <span class="tic-mode-action">Play together →</span>
+          </button>
+
+        </div>
+
+      </section>
+
+      <!-- SOLO SETUP -->
+      <section class="tic-setup hidden" id="ticSetup">
+
+        <div class="tic-section-heading">
+          <span class="tic-eyebrow">SOLO CHALLENGE</span>
+          <h2>Choose your difficulty</h2>
+          <p>How challenging should your opponent be?</p>
+        </div>
+
+        <div class="tic-difficulty-options">
+
+          <label class="tic-difficulty-card">
+            <input type="radio" name="ticDifficulty" value="easy" checked>
+            <span class="tic-difficulty-content">
+              <strong>Easy</strong>
+              <small>A relaxed warm-up.</small>
+            </span>
+          </label>
+
+          <label class="tic-difficulty-card">
+            <input type="radio" name="ticDifficulty" value="medium">
+            <span class="tic-difficulty-content">
+              <strong>Medium</strong>
+              <small>A smarter opponent.</small>
+            </span>
+          </label>
+
+          <label class="tic-difficulty-card">
+            <input type="radio" name="ticDifficulty" value="hard">
+            <span class="tic-difficulty-content">
+              <strong>Hard</strong>
+              <small>Ready for a real challenge?</small>
+            </span>
+          </label>
+
+        </div>
+
+        <div class="tic-setup-actions">
+          <button type="button" class="tic-secondary-button" id="ticBackToModes">
+            Back
+          </button>
+
+          <button type="button" class="tic-primary-button" id="ticStartSolo">
+            Start game
+          </button>
+        </div>
+
+      </section>
+
+      <!-- MULTIPLAYER LOBBY -->
+      <section class="tic-lobby hidden" id="ticLobby">
+
+        <div class="tic-section-heading">
+          <span class="tic-eyebrow">PLAY TOGETHER</span>
+          <h2>Two players. One little battle.</h2>
+          <p>Play together from your own devices when multiplayer is connected.</p>
+        </div>
+
+        <div class="tic-lobby-card">
+          <div class="tic-lobby-players">
+            <div class="tic-lobby-player">
+              <span>S</span>
+              <strong>Simon</strong>
+            </div>
+
+            <div class="tic-lobby-heart">♥</div>
+
+            <div class="tic-lobby-player">
+              <span>L</span>
+              <strong>Leslie</strong>
+            </div>
+          </div>
+
+          <p>Online multiplayer will be activated when we connect the backend.</p>
+
+          <button type="button" class="tic-primary-button" id="ticMultiplayerInfo">
+            Back to game modes
+          </button>
+        </div>
+
+        <button type="button" class="tic-secondary-button" id="ticBackFromLobby">
+          Back
+        </button>
+
+      </section>
+
+      <!-- GAME BOARD -->
+      <section class="tic-game hidden" id="ticGame">
+
+        <div class="tic-game-header">
+          <div>
+            <span class="tic-eyebrow" id="ticGameMode">SOLO CHALLENGE</span>
+            <h2>It's your turn to shine.</h2>
+            <p id="ticInstruction">You are X. Make your move.</p>
+          </div>
+
+          <button type="button" class="tic-exit-button" id="ticExitGame">
+            Exit game
+          </button>
+        </div>
+
+        <!-- SCOREBOARD -->
+        <div class="tic-scoreboard">
+
+          <div class="tic-score-card active" id="ticXCard">
+            <span class="tic-score-symbol">X</span>
+            <div>
+              <strong id="ticXName">You</strong>
+              <small>Player X</small>
+            </div>
+            <strong class="tic-score-value" id="ticXScore">0</strong>
+          </div>
+
+          <div class="tic-score-card" id="ticOCard">
+            <span class="tic-score-symbol">O</span>
+            <div>
+              <strong id="ticOName">Computer</strong>
+              <small>Player O</small>
+            </div>
+            <strong class="tic-score-value" id="ticOScore">0</strong>
+          </div>
+
+        </div>
+
+        <!-- TURN INDICATOR -->
+        <div class="tic-turn-indicator" id="ticTurnIndicator">
+          <span class="tic-turn-symbol">X</span>
+          <span id="ticTurnText">Your turn</span>
+        </div>
+
+        <!-- BOARD -->
+        <div class="tic-board" id="ticBoard">
+
+          <button class="tic-cell" type="button" data-cell="0" aria-label="Cell 1"></button>
+          <button class="tic-cell" type="button" data-cell="1" aria-label="Cell 2"></button>
+          <button class="tic-cell" type="button" data-cell="2" aria-label="Cell 3"></button>
+
+          <button class="tic-cell" type="button" data-cell="3" aria-label="Cell 4"></button>
+          <button class="tic-cell" type="button" data-cell="4" aria-label="Cell 5"></button>
+          <button class="tic-cell" type="button" data-cell="5" aria-label="Cell 6"></button>
+
+          <button class="tic-cell" type="button" data-cell="6" aria-label="Cell 7"></button>
+          <button class="tic-cell" type="button" data-cell="7" aria-label="Cell 8"></button>
+          <button class="tic-cell" type="button" data-cell="8" aria-label="Cell 9"></button>
+
+        </div>
+
+        <p class="tic-game-message" id="ticGameMessage">
+          Choose a square to make your move.
+        </p>
+
+        <div class="tic-game-actions">
+          <button type="button" class="tic-secondary-button" id="ticRestartRound">
+            Restart round
+          </button>
+        </div>
+
+      </section>
+
+      <!-- GAME RESULT -->
+      <section class="tic-result hidden" id="ticResult">
+
+        <div class="tic-result-card">
+
+          <span class="tic-eyebrow">ROUND COMPLETE</span>
+
+          <div class="tic-result-symbol" id="ticResultSymbol">X</div>
+
+          <h2 id="ticResultTitle">You won!</h2>
+
+          <p id="ticResultMessage">That was a lovely little victory.</p>
+
+          <div class="tic-result-score">
+            <div>
+              <strong id="ticResultXScore">0</strong>
+              <small>Your score</small>
+            </div>
+
+            <div>
+              <strong id="ticResultOScore">0</strong>
+              <small>Opponent score</small>
+            </div>
+          </div>
+
+          <div class="tic-result-actions">
+            <button type="button" class="tic-primary-button" id="ticPlayAgain">
+              Play again
+            </button>
+
+            <button type="button" class="tic-secondary-button" id="ticReturnHome">
+              Back to games
+            </button>
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- EXIT MODAL -->
+      <div class="tic-exit-modal hidden" id="ticExitModal">
+
+        <div class="tic-exit-backdrop" id="ticExitBackdrop"></div>
+
+        <div class="tic-exit-content">
+
+          <span class="tic-eyebrow">LEAVING SO SOON?</span>
+
+          <h2>End this game?</h2>
+
+          <p>Your current round will be stopped.</p>
+
+          <div class="tic-exit-actions">
+            <button type="button" class="tic-secondary-button" id="ticCancelExit">
+              Keep playing
+            </button>
+
+            <button type="button" class="tic-primary-button" id="ticConfirmExit">
+              Exit game
+            </button>
+          </div>
+
+        </div>
+
+      </div>
+
+      <footer class="tic-footer">
+        <p>A little competition makes our story even sweeter. ♥</p>
+      </footer>
+
+    </main>
+
+  </div>
+
+  
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/config.js"></script>
+<script src="../js/auth-guard.js"></script>
+<script src="../js/main.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/games/tic-tac-toe.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,453 @@
+
+/* =========================================
+   EVERUS — CINEMATIC OPENING
+   Simon ♥ Leslie
+========================================= */
+
+.opening-page {
+    position: relative;
+    min-height: 100vh;
+    background:
+        radial-gradient(
+            ellipse at 50% 30%,
+            rgba(105, 57, 81, 0.55),
+            transparent 55%
+        ),
+        linear-gradient(
+            145deg,
+            #21151F 0%,
+            #382331 48%,
+            #21151F 100%
+        );
+}
+
+/* MAIN LAYOUT */
+
+.opening-main {
+    position: relative;
+    z-index: 3;
+    min-height: 100vh;
+    width: 100%;
+    padding: 28px 24px 35px;
+}
+
+/* HEADER */
+
+.opening-header {
+    width: min(100%, 1200px);
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand-mark {
+    font-family: var(--font-heading);
+    font-size: 29px;
+    font-weight: 600;
+    letter-spacing: -1.5px;
+    color: var(--ivory);
+}
+
+.brand-mark span {
+    color: var(--rose-light);
+    font-style: italic;
+}
+
+.brand-mark i {
+    margin-left: 3px;
+    font-size: 13px;
+    color: var(--rose);
+    font-style: normal;
+}
+
+.opening-caption {
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: rgba(255, 249, 245, 0.55);
+}
+
+/* OPENING SCENE */
+
+.opening-scene {
+    position: relative;
+    width: min(100%, 760px);
+    margin: 0 auto;
+    padding: 105px 0 35px;
+    text-align: center;
+}
+
+.eyebrow {
+    font-size: 10px;
+    letter-spacing: 4px;
+    font-weight: 600;
+    color: var(--rose-light);
+    margin-bottom: 25px;
+}
+
+/* COUPLE NAMES */
+
+.couple-names h1 {
+    font-family: var(--font-heading);
+    font-weight: 400;
+    font-size: clamp(48px, 9vw, 88px);
+    letter-spacing: -3px;
+    line-height: 1.15;
+    color: var(--ivory);
+}
+
+.name-heart {
+    display: inline-block;
+    color: var(--rose);
+    font-size: 0.48em;
+    vertical-align: middle;
+    margin: 0 8px;
+    text-shadow: 0 0 25px rgba(244, 191, 203, 0.4);
+}
+
+.opening-tagline {
+    margin-top: 19px;
+    font-family: var(--font-heading);
+    font-size: clamp(16px, 2.5vw, 21px);
+    font-style: italic;
+    color: #E9C8D2;
+    letter-spacing: 0.3px;
+}
+
+/* ORNAMENT */
+
+.ornament {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin: 34px auto;
+    color: var(--rose);
+}
+
+.ornament span {
+    width: 48px;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(244, 191, 203, 0.65)
+    );
+}
+
+.ornament span:last-child {
+    transform: rotate(180deg);
+}
+
+.ornament i {
+    font-size: 17px;
+    font-style: normal;
+}
+
+/* DEDICATION */
+
+.dedication {
+    width: min(100%, 520px);
+    margin: 0 auto;
+    padding: 25px 30px;
+    border-top: 1px solid rgba(244, 191, 203, 0.17);
+    border-bottom: 1px solid rgba(244, 191, 203, 0.17);
+    background: rgba(255, 249, 245, 0.025);
+}
+
+.dedication-label {
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: var(--rose);
+    margin-bottom: 15px;
+}
+
+.dedication-message {
+    font-family: var(--font-script);
+    font-size: clamp(23px, 4vw, 31px);
+    line-height: 1.45;
+    color: #F7DDE4;
+}
+
+/* LOVE STORY */
+
+.love-story {
+    width: min(100%, 590px);
+    margin: 40px auto 0;
+}
+
+.story-heading {
+    font-family: var(--font-heading);
+    font-size: clamp(23px, 4vw, 30px);
+    font-style: italic;
+    color: var(--ivory);
+    margin-bottom: 19px;
+}
+
+.story-message {
+    font-size: 14px;
+    line-height: 2;
+    font-weight: 300;
+    color: rgba(255, 249, 245, 0.76);
+}
+
+.story-ending {
+    margin-top: 15px;
+    color: #EBCAD4;
+}
+
+/* ENTER BUTTON */
+
+.opening-actions {
+    margin-top: 37px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.enter-world-button {
+    min-height: 55px;
+    padding: 0 28px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 13px;
+    border: 1px solid rgba(255, 231, 237, 0.35);
+    border-radius: 50px;
+    background: linear-gradient(
+        135deg,
+        #D99AAA,
+        #BC718B
+    );
+    color: #291923;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    box-shadow: 0 8px 30px rgba(217, 154, 170, 0.13);
+}
+
+.button-heart {
+    font-size: 15px;
+}
+
+.skip-intro {
+    padding: 9px 15px;
+    background: transparent;
+    color: rgba(255, 249, 245, 0.55);
+    font-size: 11px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.skip-intro:hover {
+    color: var(--rose-light);
+}
+
+/* DECORATIONS */
+
+.scene-decoration {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.decoration-star {
+    position: absolute;
+    color: rgba(244, 191, 203, 0.6);
+    font-size: 22px;
+}
+
+.star-one {
+    top: 120px;
+    left: 7%;
+}
+
+.star-two {
+    top: 220px;
+    right: 5%;
+    font-size: 14px;
+}
+
+.star-three {
+    top: 420px;
+    left: 3%;
+    font-size: 16px;
+}
+
+/* FOOTER */
+
+.opening-footer {
+    margin-top: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    font-size: 8px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    color: rgba(255, 249, 245, 0.4);
+}
+
+.footer-heart {
+    color: var(--rose);
+    font-size: 11px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .opening-main {
+        padding: 21px 20px 28px;
+    }
+
+    .opening-caption {
+        font-size: 7px;
+        letter-spacing: 1.8px;
+    }
+
+    .brand-mark {
+        font-size: 25px;
+    }
+
+    .opening-scene {
+        padding-top: 95px;
+    }
+
+    .couple-names h1 {
+        letter-spacing: -2px;
+    }
+
+    .dedication {
+        padding: 22px 17px;
+    }
+
+    .love-story {
+        margin-top: 32px;
+    }
+
+    .story-message {
+        font-size: 13px;
+        line-height: 1.9;
+    }
+
+    .star-one {
+        left: 0;
+    }
+
+    .star-two {
+        right: 0;
+    }
+
+    .star-three {
+        display: none;
+    }
+
+    .opening-footer {
+        margin-top: 48px;
+        gap: 8px;
+        letter-spacing: 1.7px;
+    }
+}
+
+/* =========================================
+   EVERUS — HANDWRITTEN LOVE LETTER
+========================================= */
+
+.dedication {
+    position: relative;
+    width: min(100%, 510px);
+    margin: 38px auto 0;
+    padding: 38px 35px 34px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #fffdf9,
+            #f8e9e8
+        );
+
+    border: 1px solid rgba(244, 191, 203, 0.8);
+    border-radius: 3px;
+
+    box-shadow:
+        0 15px 45px rgba(0, 0, 0, 0.22),
+        0 0 35px rgba(244, 191, 203, 0.08);
+
+    transform: rotate(-1deg);
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.dedication:hover {
+    transform: rotate(0deg) translateY(-4px);
+
+    box-shadow:
+        0 22px 55px rgba(0, 0, 0, 0.27),
+        0 0 40px rgba(244, 191, 203, 0.13);
+}
+
+/* Small decorative heart */
+
+.dedication::before {
+    content: "♥";
+    position: absolute;
+    top: 13px;
+    right: 18px;
+    color: #D99AAA;
+    font-size: 15px;
+}
+
+/* Letter heading */
+
+.dedication-label {
+    font-family: var(--font-body);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #A66B7D;
+    margin-bottom: 23px;
+}
+
+/* Handwritten message */
+
+.dedication-message {
+    font-family: var(--font-script);
+    font-size: clamp(27px, 4vw, 36px);
+    font-weight: 500;
+    line-height: 1.5;
+    color: #593B48;
+}
+
+/* Decorative signature line */
+
+.dedication::after {
+    content: "Forever yours, ♥";
+    display: block;
+    margin-top: 20px;
+    text-align: right;
+
+    font-family: var(--font-script);
+    font-size: 23px;
+    color: #A66B7D;
+}
+
+/* MOBILE LETTER */
+
+@media (max-width: 600px) {
+    .dedication {
+        width: min(100%, 420px);
+        padding: 32px 23px 29px;
+        margin-top: 32px;
+    }
+
+    .dedication-message {
+        font-size: 29px;
+    }
+
+    .dedication-label {
+        font-size: 8px;
+        margin-bottom: 18px;
+    }
+}
